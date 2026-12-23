@@ -142,18 +142,22 @@ def wiki_photo(title, photos):
     b = fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(title.replace(" ", "_")), timeout=40)
     try:
         j = json.loads(b); src = (j.get("originalimage") or j.get("thumbnail"))["source"]
-    except Exception:
-        return None
+    except Exception as e:
+        print("  photo: no summary image for", title, repr(e), (b or b"")[:120]); return None
+    time.sleep(1.5)
     fname = urllib.parse.unquote(src.split("/")[-1])
     if "/thumb/" in src: fname = urllib.parse.unquote(src.split("/thumb/")[1].split("/")[2])
-    if not fname.lower().endswith((".jpg", ".jpeg", ".png")): return None
+    if not fname.lower().endswith((".jpg", ".jpeg", ".png")):
+        print("  photo: skipping non-photo file", fname); return None
     meta = fetch("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl&iiurlwidth=640&titles=File:" + urllib.parse.quote(fname), timeout=40)
     try:
         page = next(iter(json.loads(meta)["query"]["pages"].values())); ii = page["imageinfo"][0]; em = ii.get("extmetadata", {})
         artist = re.sub(r"<[^>]+>", "", html.unescape((em.get("Artist") or {}).get("value", ""))).strip()
         lic = (em.get("LicenseShortName") or {}).get("value", "")
         img = fetch(ii.get("thumburl") or ii["url"], timeout=60)
-        if not img or not lic: return None
+        if not img or not lic:
+            print("  photo: missing image or license for", title, bool(img), lic); return None
+        time.sleep(1.5)
         os.makedirs(os.path.join(DATA, "photos"), exist_ok=True)
         with open(os.path.join(DATA, "photos", slug + ".jpg"), "wb") as f: f.write(img)
         photos[slug] = {"file": "photos/%s.jpg" % slug, "artist": artist[:120], "license": lic, "page": ii.get("descriptionurl", "")}
