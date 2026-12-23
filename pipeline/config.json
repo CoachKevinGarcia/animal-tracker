@@ -1,0 +1,23 @@
+{
+  "adoption_date": "2026-12-25",
+  "silent_days": 30,
+  "live": [
+    {"slot": "turtle-1", "group": "Sea turtle", "source": "ocearch", "id": 3665775, "vmax_kmh": 10},
+    {"slot": "turtle-2", "group": "Sea turtle", "source": "ocearch", "id": 3552505, "vmax_kmh": 10},
+    {"slot": "shark-1", "group": "Shark", "source": "ocearch", "id": 544541, "vmax_kmh": 15},
+    {"slot": "shark-2", "group": "Shark", "source": "ocearch", "id": 2344847, "vmax_kmh": 15}
+  ],
+  "past": [
+    {"slot": "seal", "species": "Bearded seal", "sci": "Erignathus barbatus", "source": "atn", "key": "bearded-seal", "vmax_kmh": 12, "wiki": "Bearded seal"},
+    {"slot": "whale", "species": "False killer whale", "sci": "Pseudorca crassidens", "source": "atn", "key": "false-killer-whale", "vmax_kmh": 25, "wiki": "False killer whale"}
+  ],
+  "wiki": {
+    "Chelonia mydas": "Green sea turtle",
+    "Dermochelys coriacea": "Leatherback sea turtle",
+    "Caretta caretta": "Loggerhead sea turtle",
+    "Carcharodon carcharias": "Great white shark",
+    "Galeocerdo cuvier": "Tiger shark",
+    "Carcharhinus obscurus": "Dusky shark",
+    "Carcharias taurus": "Sand tiger shark"
+  }
+}

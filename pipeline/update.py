@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Daily data pull for the animal tracker. Standard library only.
+
+Live animals: pulls each animal's track, cleans it, merges it into data/tracks/.
+If an animal has been silent longer than `silent_days`, its slot moves to another
+animal of the same species and the old one is kept in the slot's history.
+Past animals: builds data/past/<slot>.json once from cached archive tracks.
+"""
+import csv, datetime as dt, glob, gzip, html, io, json, math, os, re, statistics, sys, time, urllib.parse, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+CACHE = os.path.join(ROOT, "pipeline", "cache")
+UA = "animal-tracker-gift/1.0 (personal non-commercial gift site; github.com/CoachKevinGarcia/animal-tracker)"
+NOW = dt.datetime.now(dt.timezone.utc)
+OFFLINE = os.environ.get("TRACKER_OFFLINE")  # local testing with sample files
+
+def fetch(url, timeout=120, tries=3):
+    err = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except Exception as e:  # noqa
+            err = e
+            time.sleep(4 + 6 * i)
+    print("  fetch failed:", url, repr(err), flush=True)
+    return None
+
+def jload(path, default=None):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+def jsave(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
+
+def hav_km(a, b):
+    p1, p2 = math.radians(a[0]), math.radians(b[0])
+    dl = math.radians(b[1] - a[1])
+    x = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 12742 * math.asin(min(1, math.sqrt(x)))
+
+def clean(pts, vmax_kmh, bin_s=600):
+    """pts: [t_sec, lat, lon]. Merge fixes that arrive within the same 10 minutes,
+    then drop fixes that would need an impossible swimming or flying speed."""
+    pts = sorted((p for p in pts if p[1] is not None and p[2] is not None and abs(p[1]) <= 90 and abs(p[2]) <= 180 and not (p[1] == 0 and p[2] == 0)), key=lambda p: p[0])
+    bins, cur = [], []
+    for p in pts:
+        if cur and p[0] - cur[0][0] > bin_s:
+            bins.append(cur); cur = []
+        cur.append(p)
+    if cur: bins.append(cur)
+    merged = [[int(statistics.median(q[0] for q in b)), statistics.median(q[1] for q in b), statistics.median(q[2] for q in b)] for b in bins]
+    out, skipped = [], 0
+    for p in merged:
+        if not out:
+            out.append(p); continue
+        d = hav_km(out[-1][1:], p[1:]); h = max((p[0] - out[-1][0]) / 3600.0, 1e-6)
+        if d > 4 and d / h > vmax_kmh and skipped < 4:
+            skipped += 1; continue
+        skipped = 0
+        out.append(p)
+    # remove out-and-back spikes: a fix far off the line between its neighbours
+    for _ in range(3):
+        keep, i, changed = [], 0, False
+        while i < len(out):
+            if 0 < i < len(out) - 1 and out[i + 1][0] - keep[-1][0] < 8 * 3600:
+                a, b, c = keep[-1], out[i], out[i + 1]
+                direct = hav_km(a[1:], c[1:]); detour = hav_km(a[1:], b[1:]) + hav_km(b[1:], c[1:])
+                if detour > 2.5 * direct + 3:
+                    changed = True; i += 1; continue
+            keep.append(out[i]); i += 1
+        out = keep
+        if not changed: break
+    return [[p[0], round(p[1], 4), round(p[2], 4)] for p in out]
+
+def merge(old, new):
+    seen = {p[0]: p for p in (old or [])}
+    for p in new: seen[p[0]] = p
+    return [seen[k] for k in sorted(seen)]
+
+# ---------------------------------------------------------------- OCEARCH
+OC = "https://www.mapotic.com/api/v1/maps/3413/"
+_oc_list = None
+def oc_list():
+    global _oc_list
+    if _oc_list is None:
+        if OFFLINE:
+            _oc_list = {a["id"]: a for a in jload(os.path.join(ROOT, "scan", "out2", "ocearch_animals.json"), [])}
+            return _oc_list
+        b = fetch(OC + "pois.geojson/?page_size=2000")
+        _oc_list = {}
+        try:
+            for f in json.loads(b)["features"]:
+                p = f["properties"]
+                _oc_list[p["id"]] = {"id": p["id"], "name": p.get("name"), "species": p.get("species"), "cat": (p.get("category_name") or {}).get("en"),
+                                     "last_move": p.get("last_move_datetime"), "length": p.get("length"), "weight": p.get("weight"),
+                                     "gender": p.get("gender"), "tagged": p.get("tag_location"), "stage": p.get("stage_of_life")}
+        except Exception as e:
+            print("  ocearch list unreadable:", e)
+    return _oc_list
+
+def oc_track(aid):
+    if OFFLINE:
+        name = (oc_list().get(aid) or {}).get("name", "").lower()
+        j = jload(os.path.join(ROOT, "scan", "out2", "ocearch_%s_motion-with-meta.json" % name))
+        if j is None: j = jload(os.path.join(ROOT, "scan", "out2", "ocearch_%s_motion-with-meta.json" % ("pesto" if "urtle" in ((oc_list().get(aid) or {}).get("species") or "") else "breton")))
+    else:
+        b = fetch(OC + "pois/%d/motion/with-meta/" % aid, timeout=180)
+        try: j = json.loads(b)
+        except Exception: return None
+    pts = []
+    for m in (j or {}).get("motion", []):
+        try:
+            t = dt.datetime.fromisoformat(m["dt_move"].replace("Z", "+00:00")).timestamp()
+            lon, lat = m["point"]["coordinates"][:2]
+            pts.append([t, lat, lon])
+        except Exception:
+            pass
+    return pts
+
+def split_species(s):
+    m = re.match(r"\s*(.*?)\s*\((.*?)\)\s*$", s or "")
+    return (m.group(1), m.group(2)) if m else ((s or "").strip(), "")
+
+def parse_iso(s):
+    try: return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except Exception: return None
+
+# ---------------------------------------------------------------- photos
+def wiki_photo(title, photos):
+    """Lead photo of the species' Wikipedia article, saved with its credit."""
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+    if slug in photos and os.path.exists(os.path.join(DATA, "photos", slug + ".jpg")): return slug
+    if OFFLINE: return None
+    b = fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(title.replace(" ", "_")), timeout=40)
+    try:
+        j = json.loads(b); src = (j.get("originalimage") or j.get("thumbnail"))["source"]
+    except Exception:
+        return None
+    fname = urllib.parse.unquote(src.split("/")[-1])
+    if "/thumb/" in src: fname = urllib.parse.unquote(src.split("/thumb/")[1].split("/")[2])
+    if not fname.lower().endswith((".jpg", ".jpeg", ".png")): return None
+    meta = fetch("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl&iiurlwidth=640&titles=File:" + urllib.parse.quote(fname), timeout=40)
+    try:
+        page = next(iter(json.loads(meta)["query"]["pages"].values())); ii = page["imageinfo"][0]; em = ii.get("extmetadata", {})
+        artist = re.sub(r"<[^>]+>", "", html.unescape((em.get("Artist") or {}).get("value", ""))).strip()
+        lic = (em.get("LicenseShortName") or {}).get("value", "")
+        img = fetch(ii.get("thumburl") or ii["url"], timeout=60)
+        if not img or not lic: return None
+        os.makedirs(os.path.join(DATA, "photos"), exist_ok=True)
+        with open(os.path.join(DATA, "photos", slug + ".jpg"), "wb") as f: f.write(img)
+        photos[slug] = {"file": "photos/%s.jpg" % slug, "artist": artist[:120], "license": lic, "page": ii.get("descriptionurl", "")}
+        return slug
+    except Exception as e:
+        print("  photo failed for", title, e); return None
+
+# ---------------------------------------------------------------- past (archive) animals
+def build_past(cfg_slot, adoption):
+    out_path = os.path.join(DATA, "past", cfg_slot["slot"] + ".json")
+    prev = jload(out_path)
+    if prev and prev.get("key") == cfg_slot["key"] and prev.get("v") == 4: return prev
+    segs = []
+    extra = {}
+    try:
+        with open(os.path.join(ROOT, "scan", "out3", "atn_stats.csv"), encoding="utf-8") as f:
+            for r in csv.DictReader(f): extra[r["dataset"]] = r
+    except Exception:
+        pass
+    for path in sorted(glob.glob(os.path.join(CACHE, "atn", "atn_*_%s_trajectory_*.csv.gz" % cfg_slot["key"]))):
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        # satellite fixes come graded; each day keeps its best grades and only
+        # falls back to rough ones when the day would otherwise be nearly empty
+        byday = {}
+        for r in rows:
+            lc = r.get("lc")
+            if lc in ("Z", "nan", ""): continue
+            try: p = [dt.datetime.fromisoformat(r["time"].replace("Z", "+00:00")).timestamp(), float(r["lat"]), float(r["lon"])]
+            except Exception: continue
+            byday.setdefault(int(p[0] // 86400), []).append((0 if lc in ("G", "3", "2", "1") else 1 if lc in ("0", "A") else 2, p))
+        pts = []
+        for d, lst in byday.items():
+            chosen = [p for g, p in lst if g == 0]
+            if len(chosen) < 6: chosen += [p for g, p in lst if g == 1]
+            if len(chosen) < 4: chosen += [p for g, p in lst if g == 2]
+            pts += chosen
+        pts = clean(pts, cfg_slot["vmax_kmh"])
+        if len(pts) < 30: continue
+        # keep the longest stretch with no silence longer than 4 days
+        runs, cur = [], [pts[0]]
+        for p in pts[1:]:
+            if p[0] - cur[-1][0] > 4 * 86400: runs.append(cur); cur = []
+            cur.append(p)
+        runs.append(cur)
+        run = max(runs, key=lambda r: r[-1][0] - r[0][0])
+        day0 = int(run[0][0] // 86400 * 86400) + 86400      # start at the first full day
+        run = [p for p in run if p[0] >= day0]
+        if len(run) < 30: continue
+        days = int((run[-1][0] - day0) // 86400)             # full days only
+        if days < 14: continue
+        run = [p for p in run if p[0] < day0 + days * 86400]
+        ptt = re.search(r"atn_(\d+)_", os.path.basename(path)).group(1)
+        ex = extra.get(os.path.basename(path)[:-7], {})
+        segs.append({"tag": ptt, "sex": ex.get("sex", ""), "stage": ex.get("stage", ""), "rec_start": dt.datetime.fromtimestamp(day0, dt.timezone.utc).strftime("%Y-%m-%d"), "days": days,
+                     "pts": [[int(p[0] - day0), p[1], p[2]] for p in run], "per_day": round(len(run) / days, 1)})
+    # densest long recordings first, so the first animal she meets is a good one
+    segs.sort(key=lambda s: -(s["days"] * min(s["per_day"], 6)))
+    start = 0
+    for s in segs:
+        s["start_day"] = start; start += s["days"]
+    out = {"v": 4, "slot": cfg_slot["slot"], "key": cfg_slot["key"], "species": cfg_slot["species"], "sci": cfg_slot["sci"], "total_days": start, "segments": segs}
+    jsave(out_path, out)
+    print("past", cfg_slot["slot"], "segments", len(segs), "total days", start, "first:", [(s["tag"], s["days"], s["per_day"]) for s in segs[:5]])
+    return out
+
+# ---------------------------------------------------------------- main
+def main():
+    cfg = jload(os.path.join(ROOT, "pipeline", "config.json"))
+    state = jload(os.path.join(DATA, "state.json"), {"slots": {}, "photos": {}})
+    photos = state.setdefault("photos", {})
+    adoption = cfg["adoption_date"]
+    today = NOW.strftime("%Y-%m-%d")
+    listing = oc_list() or {}
+    used = set()
+    for s in state["slots"].values():
+        used.add(s["current"]["id"]); used.update(h["id"] for h in s.get("history", []))
+    used.update(c["id"] for c in cfg["live"])
+    live_out = []
+    for c in cfg["live"]:
+        slot = state["slots"].setdefault(c["slot"], {"current": {"source": c["source"], "id": c["id"], "since": max(adoption, today) if today > adoption else adoption}, "history": [], "events": []})
+        cur = slot["current"]
+
+        def pull(aid):
+            raw = oc_track(aid)
+            path = os.path.join(DATA, "tracks", "oc-%d.json" % aid)
+            old = jload(path, {})
+            pts = merge(old.get("pts"), clean(raw, c["vmax_kmh"])) if raw else (old.get("pts") or [])
+            info = listing.get(aid) or old.get("info") or {}
+            common, sci = split_species(info.get("species"))
+            rec = {"id": "oc-%d" % aid, "name": info.get("name") or old.get("name") or "", "species": common, "sci": sci, "group": c["group"],
+                   "info": {k: info.get(k) for k in ("name", "species", "cat", "length", "weight", "gender", "tagged", "stage")},
+                   "source": "OCEARCH", "pts": pts}
+            jsave(path, rec)
+            return rec
+
+        rec = pull(cur["id"])
+        last_t = rec["pts"][-1][0] if rec["pts"] else 0
+        silent = (NOW.timestamp() - last_t) / 86400 if last_t else 9999
+        print(c["slot"], rec["name"], "points", len(rec["pts"]), "silent days", round(silent, 1), flush=True)
+        if silent > cfg["silent_days"] and listing:
+            want = (listing.get(cur["id"]) or rec["info"]).get("species"); cat = (listing.get(cur["id"]) or rec["info"]).get("cat")
+            def fresh(a):
+                t = parse_iso(a.get("last_move") or ""); return t is not None and (NOW - t).days <= 5 and a["id"] not in used
+            cands = [a for a in listing.values() if fresh(a) and a.get("species") == want] or [a for a in listing.values() if fresh(a) and a.get("cat") == cat]
+            if cands:
+                new = max(cands, key=lambda a: a["last_move"])
+                slot["history"].append({"id": cur["id"], "track": rec["id"], "name": rec["name"], "species": rec["species"], "from": cur["since"], "to": today})
+                slot["events"].append({"n": len(slot["events"]) + 1, "date": today, "from": rec["name"], "to": new["name"]})
+                slot["current"] = cur = {"source": "ocearch", "id": new["id"], "since": today}
+                used.add(new["id"])
+                rec = pull(new["id"])
+                print("  swapped to", rec["name"], flush=True)
+        photo = wiki_photo(cfg["wiki"].get(rec["sci"], rec["species"]), photos) if rec["sci"] or rec["species"] else None
+        live_out.append({"slot": c["slot"], "group": c["group"], "track": rec["id"], "name": rec["name"], "species": rec["species"], "sci": rec["sci"],
+                         "info": rec["info"], "since": cur["since"], "last": rec["pts"][-1] if rec["pts"] else None, "photo": photo,
+                         "history": slot["history"], "events": slot["events"], "source": rec["source"]})
+        time.sleep(1)
+    past_out = []
+    for c in cfg["past"]:
+        p = build_past(c, adoption)
+        photo = wiki_photo(c.get("wiki", c["species"]), photos)
+        past_out.append({"slot": c["slot"], "species": c["species"], "sci": c["sci"], "file": "past/%s.json" % c["slot"], "total_days": p["total_days"],
+                         "segments": [{"tag": s["tag"], "sex": s.get("sex", ""), "stage": s.get("stage", ""), "rec_start": s["rec_start"], "days": s["days"], "start_day": s["start_day"]} for s in p["segments"]],
+                         "photo": photo, "source": "NOAA Animal Telemetry Network"})
+    jsave(os.path.join(DATA, "state.json"), state)
+    jsave(os.path.join(DATA, "manifest.json"), {"generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "adoption_date": adoption, "silent_days": cfg["silent_days"],
+                                                "live": live_out, "past": past_out, "photos": photos})
+    print("manifest written:", len(live_out), "live,", len(past_out), "past")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b2231">
+<title>Animal Tracker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2715%27 fill=%27%230b2231%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ffc233%27 stroke=%27%23fff%27 stroke-width=%273%27/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="app" data-mode="live" data-view="globe">
+
+  <aside id="side">
+    <header id="top">
+      <h1 id="title">Animal Tracker</h1>
+      <div class="modes" role="group" aria-label="Which animals to show">
+        <button type="button" data-mode="live" aria-pressed="true">Live</button>
+        <button type="button" data-mode="past" aria-pressed="false">Past</button>
+      </div>
+      <p id="note"></p>
+    </header>
+
+    <nav id="roster" aria-label="Animals"></nav>
+
+    <section id="detail" hidden>
+      <button type="button" id="back" class="quiet">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All animals
+      </button>
+
+      <figure id="photo" hidden>
+        <img alt="">
+        <figcaption></figcaption>
+      </figure>
+
+      <div class="namerow">
+        <h2 id="name"></h2>
+        <button type="button" id="rename" class="icon" aria-label="Rename">
+          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="m3 17 1-4L14 3l3 3L7 16l-4 1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <form id="nameform" hidden>
+        <input id="nameinput" type="text" maxlength="30" autocomplete="off" aria-label="Name">
+        <button type="submit">Save</button>
+      </form>
+      <p id="species"></p>
+
+      <dl id="where">
+        <div><dt>Where</dt><dd id="place"></dd></div>
+        <div><dt>Local time</dt><dd id="ltime"></dd></div>
+        <div><dt>Weather</dt><dd id="wx"></dd></div>
+      </dl>
+
+      <dl id="stats">
+        <div><dt>Distance this day</dt><dd id="s-day"></dd></div>
+        <div><dt>Longest rest</dt><dd id="s-rest"></dd></div>
+        <div><dt id="s-total-label">Total</dt><dd id="s-total"></dd></div>
+      </dl>
+
+      <dl id="facts"></dl>
+
+      <div id="history" hidden>
+        <h3>History</h3>
+        <ul></ul>
+      </div>
+    </section>
+
+    <footer id="credits"></footer>
+  </aside>
+
+  <main id="stage">
+    <div id="globe" aria-label="Globe showing every animal"></div>
+    <div id="map" hidden></div>
+
+    <div id="deck" hidden>
+      <div class="dayrow">
+        <button type="button" id="prev" class="icon" aria-label="Earlier day">
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <label class="daylabel">
+          <span id="daytext"></span>
+          <input type="date" id="daypick" aria-label="Pick a day">
+        </label>
+        <button type="button" id="next" class="icon" aria-label="Later day">
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span id="recdate"></span>
+      </div>
+      <div class="scrubrow">
+        <button type="button" id="play" class="icon solid" aria-label="Play the day">
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path class="i-play" d="M6 4v12l10-6Z" fill="currentColor"/><path class="i-pause" d="M5 4h4v12H5zM11 4h4v12h-4z" fill="currentColor"/></svg>
+        </button>
+        <div class="scrub">
+          <div id="ticks" aria-hidden="true"></div>
+          <input type="range" id="scrub" min="0" max="1440" step="1" value="0" aria-label="Time of day">
+        </div>
+        <output id="clock" for="scrub"></output>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="swap">
+    <form method="dialog">
+      <h2 id="swap-title">Tracker died</h2>
+      <p id="swap-text"></p>
+      <label for="swap-name">Name</label>
+      <input id="swap-name" type="text" maxlength="30" autocomplete="off">
+      <button type="submit" value="save">Save</button>
+    </form>
+  </dialog>
+</div>
+
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/vendor/globe.gl.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

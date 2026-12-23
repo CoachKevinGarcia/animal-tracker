@@ -1,0 +1,57 @@
+name: Update animal tracks
+on:
+  schedule:
+    - cron: "23 4,10,16,22 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "assets/**"
+      - "pipeline/**"
+      - ".github/workflows/update.yml"
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull the latest tracks
+        env:
+          MOVEBANK_USER: ${{ secrets.MOVEBANK_USER }}
+          MOVEBANK_PASS: ${{ secrets.MOVEBANK_PASS }}
+        run: python pipeline/update.py
+      - name: Save the data
+        run: |
+          git config user.name "animal-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git commit -m "Update tracks" || echo "no changes"
+          git pull --rebase
+          git push
+      - name: Assemble the site
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
