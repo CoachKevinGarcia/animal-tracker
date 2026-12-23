@@ -259,7 +259,7 @@
         .htmlLat('lat').htmlLng('lng').htmlAltitude(0.012)
         .htmlElement((d) => {
           const b = document.createElement('button');
-          b.type = 'button'; b.className = 'pin'; b.setAttribute('aria-label', d.name);
+          b.type = 'button'; b.className = 'pin' + (d.up ? ' up' : ''); b.setAttribute('aria-label', d.name);
           b.innerHTML = `<i></i><b>${esc(d.name)}</b>`;
           b.addEventListener('click', () => select(d.sub));
           return b;
@@ -305,6 +305,8 @@
     const subs = S.subjects[S.mode].filter((s) => s.pts.length);
     const now = NOW();
     const pins = subs.map((s) => { const p = posAt(s, s.kind === 'past' ? now : lastT(s)); return { lat: p[0], lng: p[1], name: nameOf(s), sub: s }; });
+    // labels of animals that sit close together take turns below and above their dot
+    pins.forEach((p, i) => { p.up = pins.slice(0, i).some((q) => !q.up && km([p.lat, p.lng], [q.lat, q.lng]) < 700); });
     globe.htmlElementsData(pins);
     globe.pathsData(subs.map((s) => {
       const end = s.kind === 'past' ? now : lastT(s);
