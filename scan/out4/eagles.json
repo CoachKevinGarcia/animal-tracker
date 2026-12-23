@@ -1,0 +1,628 @@
+{
+ "BACA01": {
+  "last": "2019-03-29 00:00",
+  "silent_days": 2827.0,
+  "last_pos": [
+   56.6374,
+   -132.4657
+  ]
+ },
+ "BACA02": {
+  "last": "2021-01-05 18:01",
+  "silent_days": 2178.2,
+  "last_pos": [
+   56.5646,
+   -133.0556
+  ]
+ },
+ "BACA03": {
+  "last": "2023-06-24 00:00",
+  "silent_days": 1279.0,
+  "last_pos": [
+   49.0878,
+   -122.9539
+  ]
+ },
+ "BAEA24-69": {
+  "last": "2026-12-22 22:26",
+  "silent_days": 1.0,
+  "last_pos": [
+   49.0956,
+   -122.9982
+  ],
+  "recent_90d": {
+   "n": 481,
+   "raw": 481,
+   "first": "2026-09-25 02:26",
+   "last": "2026-12-22 22:26",
+   "silent_days": 1.0,
+   "days_with_fixes": 89,
+   "span_days": 88.8,
+   "median_fixes_per_day": 6,
+   "median_gap_min": 240.1,
+   "path_km": 2063,
+   "bbox_diag_km": 1522,
+   "bbox": [
+    49.094,
+    -138.311,
+    59.549,
+    -122.994
+   ],
+   "last_pos": [
+    49.0956,
+    -122.9982
+   ]
+  },
+  "whole_life_daily": {
+   "n": 547,
+   "raw": 547,
+   "first": "2024-07-30 18:58",
+   "last": "2026-12-22 04:25",
+   "silent_days": 1.8,
+   "days_with_fixes": 547,
+   "span_days": 874.4,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1454.8,
+   "path_km": 13883,
+   "bbox_diag_km": 1783,
+   "bbox": [
+    47.096,
+    -138.284,
+    59.492,
+    -121.012
+   ],
+   "last_pos": [
+    49.0942,
+    -122.9969
+   ]
+  }
+ },
+ "BAEA24-70": {
+  "last": "2026-12-23 12:28",
+  "silent_days": 0.5,
+  "last_pos": [
+   48.2,
+   -122.1418
+  ],
+  "recent_90d": {
+   "n": 485,
+   "raw": 485,
+   "first": "2026-09-25 02:27",
+   "last": "2026-12-23 12:28",
+   "silent_days": 0.5,
+   "days_with_fixes": 90,
+   "span_days": 89.4,
+   "median_fixes_per_day": 6,
+   "median_gap_min": 240.1,
+   "path_km": 1431,
+   "bbox_diag_km": 1057,
+   "bbox": [
+    48.2,
+    -131.132,
+    55.953,
+    -122.142
+   ],
+   "last_pos": [
+    48.2,
+    -122.1418
+   ]
+  },
+  "whole_life_daily": {
+   "n": 658,
+   "raw": 658,
+   "first": "2024-07-30 03:41",
+   "last": "2026-12-23 04:27",
+   "silent_days": 0.8,
+   "days_with_fixes": 658,
+   "span_days": 876.0,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1679.0,
+   "path_km": 16032,
+   "bbox_diag_km": 1695,
+   "bbox": [
+    46.833,
+    -135.391,
+    59.213,
+    -120.394
+   ],
+   "last_pos": [
+    48.2001,
+    -122.1422
+   ]
+  }
+ },
+ "BAEA26-72": {
+  "last": "2026-12-23 03:52",
+  "silent_days": 0.8,
+  "last_pos": [
+   49.0918,
+   -122.812
+  ],
+  "recent_90d": {
+   "n": 536,
+   "raw": 536,
+   "first": "2026-09-24 23:33",
+   "last": "2026-12-23 03:52",
+   "silent_days": 0.8,
+   "days_with_fixes": 91,
+   "span_days": 89.2,
+   "median_fixes_per_day": 6,
+   "median_gap_min": 240.0,
+   "path_km": 852,
+   "bbox_diag_km": 471,
+   "bbox": [
+    49.084,
+    -126.666,
+    52.054,
+    -121.908
+   ],
+   "last_pos": [
+    49.0918,
+    -122.812
+   ]
+  },
+  "whole_life_daily": {
+   "n": 169,
+   "raw": 169,
+   "first": "2026-07-02 00:09",
+   "last": "2026-12-22 23:52",
+   "silent_days": 1.0,
+   "days_with_fixes": 169,
+   "span_days": 174.0,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1441.9,
+   "path_km": 1142,
+   "bbox_diag_km": 477,
+   "bbox": [
+    49.003,
+    -126.678,
+    52.044,
+    -121.909
+   ],
+   "last_pos": [
+    49.0882,
+    -122.8246
+   ]
+  }
+ },
+ "BAEA26-73": {
+  "last": "2026-12-22 23:28",
+  "silent_days": 1.0,
+  "last_pos": [
+   47.322,
+   -123.2426
+  ],
+  "recent_90d": {
+   "n": 532,
+   "raw": 532,
+   "first": "2026-09-24 23:28",
+   "last": "2026-12-22 23:28",
+   "silent_days": 1.0,
+   "days_with_fixes": 90,
+   "span_days": 89.0,
+   "median_fixes_per_day": 6,
+   "median_gap_min": 240.0,
+   "path_km": 2039,
+   "bbox_diag_km": 1607,
+   "bbox": [
+    47.313,
+    -136.072,
+    59.568,
+    -123.032
+   ],
+   "last_pos": [
+    47.322,
+    -123.2426
+   ]
+  },
+  "whole_life_daily": {
+   "n": 160,
+   "raw": 160,
+   "first": "2026-07-02 19:48",
+   "last": "2026-12-22 15:28",
+   "silent_days": 1.3,
+   "days_with_fixes": 160,
+   "span_days": 172.8,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1678.8,
+   "path_km": 3951,
+   "bbox_diag_km": 1754,
+   "bbox": [
+    47.317,
+    -136.855,
+    60.811,
+    -122.688
+   ],
+   "last_pos": [
+    47.3232,
+    -123.2423
+   ]
+  }
+ },
+ "BAEA26-74": {
+  "last": "2026-08-14 21:44",
+  "silent_days": 131.1,
+  "last_pos": [
+   49.0706,
+   -123.0181
+  ]
+ },
+ "BETA02": {
+  "last": "2020-01-15 18:00",
+  "silent_days": 2534.2,
+  "last_pos": [
+   49.7702,
+   -124.3444
+  ]
+ },
+ "BETA03": {
+  "last": "2024-05-29 00:00",
+  "silent_days": 939.0,
+  "last_pos": [
+   49.9372,
+   -124.8028
+  ]
+ },
+ "BETA04": {
+  "last": "2025-12-10 00:01",
+  "silent_days": 379.0,
+  "last_pos": [
+   49.4532,
+   -124.7883
+  ]
+ },
+ "TERF01": {
+  "last": "2018-09-19 21:00",
+  "silent_days": 3017.1,
+  "last_pos": [
+   52.4001,
+   -126.5165
+  ]
+ },
+ "TERF02": {
+  "last": "2022-03-26 16:00",
+  "silent_days": 1733.3,
+  "last_pos": [
+   56.6209,
+   -132.4016
+  ]
+ },
+ "TERF03": {
+  "last": "2020-07-05 18:00",
+  "silent_days": 2362.2,
+  "last_pos": [
+   49.9357,
+   -124.0558
+  ]
+ },
+ "TERF04": {
+  "last": "2019-06-26 21:00",
+  "silent_days": 2737.1,
+  "last_pos": [
+   57.0115,
+   -135.8003
+  ]
+ },
+ "TERF05": {
+  "last": "2019-07-18 00:00",
+  "silent_days": 2716.0,
+  "last_pos": [
+   60.758,
+   -115.8252
+  ]
+ },
+ "TERF06": {
+  "last": "2026-10-31 18:00",
+  "silent_days": 53.2,
+  "last_pos": [
+   50.4901,
+   -125.6974
+  ]
+ },
+ "TERF07": {
+  "last": "2024-03-12 00:00",
+  "silent_days": 1017.0,
+  "last_pos": [
+   54.5914,
+   -130.4617
+  ]
+ },
+ "TERF08": {
+  "last": "2026-08-10 18:00",
+  "silent_days": 135.2,
+  "last_pos": [
+   54.1356,
+   -128.622
+  ]
+ },
+ "TERF09": {
+  "last": "2021-07-01 03:00",
+  "silent_days": 2001.8,
+  "last_pos": [
+   52.3702,
+   -126.8274
+  ]
+ },
+ "TERF10": {
+  "last": "2026-06-24 18:00",
+  "silent_days": 182.2,
+  "last_pos": [
+   50.5321,
+   -126.8687
+  ]
+ },
+ "TERF11": {
+  "last": "2024-09-08 14:01",
+  "silent_days": 836.4,
+  "last_pos": [
+   55.8276,
+   -130.1007
+  ]
+ },
+ "TERF12": {
+  "last": "2024-06-20 00:01",
+  "silent_days": 917.0,
+  "last_pos": [
+   49.0942,
+   -122.9955
+  ]
+ },
+ "TERF13": {
+  "last": "2024-05-09 14:01",
+  "silent_days": 958.4,
+  "last_pos": [
+   48.9728,
+   -123.0773
+  ]
+ },
+ "TERF14": {
+  "last": "2022-01-03 00:01",
+  "silent_days": 1816.0,
+  "last_pos": [
+   50.3244,
+   -125.9299
+  ]
+ },
+ "TERF15": {
+  "last": "2026-12-22 18:00",
+  "silent_days": 1.2,
+  "last_pos": [
+   48.8818,
+   -123.316
+  ],
+  "recent_90d": {
+   "n": 227,
+   "raw": 227,
+   "first": "2026-09-25 00:01",
+   "last": "2026-12-22 18:00",
+   "silent_days": 1.2,
+   "days_with_fixes": 86,
+   "span_days": 88.7,
+   "median_fixes_per_day": 3,
+   "median_gap_min": 360.7,
+   "path_km": 1975,
+   "bbox_diag_km": 1432,
+   "bbox": [
+    48.767,
+    -135.646,
+    59.389,
+    -123.098
+   ],
+   "last_pos": [
+    48.8818,
+    -123.316
+   ]
+  },
+  "whole_life_daily": {
+   "n": 1156,
+   "raw": 1156,
+   "first": "2021-08-18 15:44",
+   "last": "2026-12-21 19:19",
+   "silent_days": 2.2,
+   "days_with_fixes": 1156,
+   "span_days": 1951.1,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1619.7,
+   "path_km": 17421,
+   "bbox_diag_km": 1714,
+   "bbox": [
+    46.788,
+    -135.985,
+    59.685,
+    -121.66
+   ],
+   "last_pos": [
+    48.8296,
+    -123.2853
+   ]
+  }
+ },
+ "TERF17": {
+  "last": "2025-03-10 20:01",
+  "silent_days": 653.1,
+  "last_pos": [
+   50.4458,
+   -122.9113
+  ]
+ },
+ "TERF19": {
+  "last": "2026-11-08 00:01",
+  "silent_days": 46.0,
+  "last_pos": [
+   54.2308,
+   -130.1604
+  ]
+ },
+ "TERF20": {
+  "last": "2026-07-05 00:00",
+  "silent_days": 172.0,
+  "last_pos": [
+   54.3107,
+   -128.5214
+  ]
+ },
+ "TERF21": {
+  "last": "2026-12-15 18:01",
+  "silent_days": 8.2,
+  "last_pos": [
+   54.4362,
+   -128.5103
+  ],
+  "recent_90d": {
+   "n": 85,
+   "raw": 85,
+   "first": "2026-09-25 00:01",
+   "last": "2026-12-15 18:01",
+   "silent_days": 8.2,
+   "days_with_fixes": 54,
+   "span_days": 81.7,
+   "median_fixes_per_day": 2,
+   "median_gap_min": 960.5,
+   "path_km": 620,
+   "bbox_diag_km": 423,
+   "bbox": [
+    54.436,
+    -134.282,
+    56.353,
+    -128.487
+   ],
+   "last_pos": [
+    54.4362,
+    -128.5103
+   ]
+  },
+  "whole_life_daily": {
+   "n": 992,
+   "raw": 992,
+   "first": "2022-03-24 00:00",
+   "last": "2026-12-14 18:01",
+   "silent_days": 9.2,
+   "days_with_fixes": 992,
+   "span_days": 1726.8,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1800.0,
+   "path_km": 16731,
+   "bbox_diag_km": 1370,
+   "bbox": [
+    49.061,
+    -136.516,
+    58.394,
+    -122.795
+   ],
+   "last_pos": [
+    54.5141,
+    -128.67
+   ]
+  }
+ },
+ "TERF22": {
+  "last": "2022-08-18 18:00",
+  "silent_days": 1588.2,
+  "last_pos": [
+   52.3938,
+   -126.7726
+  ]
+ },
+ "TERF23": {
+  "last": "2022-05-13 21:00",
+  "silent_days": 1685.1,
+  "last_pos": [
+   49.2369,
+   -123.2205
+  ]
+ },
+ "TERF24": {
+  "last": "2024-03-07 16:01",
+  "silent_days": 1021.3,
+  "last_pos": [
+   49.2876,
+   -122.9451
+  ]
+ },
+ "TERF26": {
+  "last": "2024-03-11 20:00",
+  "silent_days": 1017.1,
+  "last_pos": [
+   49.341,
+   -123.2689
+  ]
+ },
+ "TERF27": {
+  "last": "2024-04-28 00:02",
+  "silent_days": 970.0,
+  "last_pos": [
+   48.7555,
+   -122.6236
+  ]
+ },
+ "TERF28": {
+  "last": "2026-12-23 01:49",
+  "silent_days": 0.9,
+  "last_pos": [
+   49.0967,
+   -122.9945
+  ],
+  "recent_90d": {
+   "n": 532,
+   "raw": 532,
+   "first": "2026-09-25 01:50",
+   "last": "2026-12-23 01:49",
+   "silent_days": 0.9,
+   "days_with_fixes": 90,
+   "span_days": 89.0,
+   "median_fixes_per_day": 6,
+   "median_gap_min": 240.0,
+   "path_km": 481,
+   "bbox_diag_km": 186,
+   "bbox": [
+    49.094,
+    -124.336,
+    50.522,
+    -122.99
+   ],
+   "last_pos": [
+    49.0967,
+    -122.9945
+   ]
+  },
+  "whole_life_daily": {
+   "n": 718,
+   "raw": 718,
+   "first": "2023-01-11 18:01",
+   "last": "2026-12-22 09:49",
+   "silent_days": 1.6,
+   "days_with_fixes": 718,
+   "span_days": 1440.7,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1679.3,
+   "path_km": 3984,
+   "bbox_diag_km": 206,
+   "bbox": [
+    49.003,
+    -124.336,
+    50.521,
+    -122.688
+   ],
+   "last_pos": [
+    49.0966,
+    -122.9958
+   ]
+  }
+ },
+ "TERF31": {
+  "last": "2025-03-19 14:15",
+  "silent_days": 644.4,
+  "last_pos": [
+   49.3528,
+   -123.2749
+  ]
+ },
+ "TEUS03_TERF16": {
+  "last": "2022-11-07 16:01",
+  "silent_days": 1507.3,
+  "last_pos": [
+   49.2281,
+   -122.6294
+  ]
+ }
+}

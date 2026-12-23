@@ -1,0 +1,32 @@
+[    0s] phases ['cands', 'eagles', 'storks', 'studies'] budget min 44.0
+[    1s] individuals 430263960 ok 1760 bytes 1.4 s
+[    1s] eagles listed 38
+[   62s] eagles latest 0 ok 2419 bytes 54.3 s
+[  104s] eagles latest 8 ok 2311 bytes 36.3 s
+[  172s] eagles latest 16 ok 2327 bytes 61.7 s
+[  211s] eagles latest 24 ok 2328 bytes 33.2 s
+[  255s] eagles latest 32 ok 1933 bytes 37.8 s
+[  255s] eagles fresh animals: ['BAEA24-69', 'BAEA24-70', 'BAEA26-72', 'BAEA26-73', 'TERF15', 'TERF21', 'TERF28']
+[  269s] eagles recent BAEA24-69 ok 46699 bytes 8.5 s
+[  284s] eagles recent BAEA24-70 ok 47194 bytes 8.6 s
+[  297s] eagles recent BAEA26-72 ok 52186 bytes 7.3 s
+[  308s] eagles recent BAEA26-73 ok 51697 bytes 5.3 s
+[  319s] eagles recent TERF15 ok 18510 bytes 4.9 s
+[  329s] eagles recent TERF21 ok 7059 bytes 4.1 s
+[  341s] eagles recent TERF28 ok 51815 bytes 5.9 s
+[  352s] eagles daily BAEA24-69 ok 53216 bytes 4.7 s
+[  363s] eagles daily BAEA24-70 ok 63982 bytes 4.9 s
+[  374s] eagles daily BAEA26-72 ok 16607 bytes 5.4 s
+[  385s] eagles daily BAEA26-73 ok 15705 bytes 4.7 s
+[  396s] eagles daily TERF15 ok 93413 bytes 4.9 s
+[  405s] eagles daily TERF21 ok 80192 bytes 3.3 s
+[  415s] eagles daily TERF28 ok 63931 bytes 3.2 s
+[  421s] individuals 21231406 ok 6568 bytes 0.8 s
+[  421s] storks listed 94 without a plus sign ['Angela / DER AY470 (eobs 4001)', 'Europa / DER A1A26 (eobs 4004)', 'Louis / DER AU050 (eobs 3264)', 'Muffine / DER AN922 (eobs 3921)', 'Niclas / DER AU053 (eobs 3341)', 'Sierit  / DER AN858 (eobs2561)']
+[  478s] storks latest 0 ok 1812 bytes 51.0 s
+[  478s] storks fresh animals: ['Louis / DER AU050 (eobs 3264)']
+[  485s] storks recent Louis / DER AU failed <HTTPError 503: ''> 0.6 s
+[  525s] storks recent Louis / DER AU ok 28798 bytes 10.5 s
+[  537s] storks daily Louis / DER AU ok 322865 bytes 5.6 s
+[  843s] study list failed TimeoutError('The read operation timed out') 300.3 s
+[  874s] study list failed <HTTPError 429: ''> 1.1 s

@@ -1,0 +1,96 @@
+{
+ "Angela / DER AY470 (eobs 4001)": {
+  "last": "2025-10-25 19:00",
+  "silent_days": 424.2,
+  "last_pos": [
+   37.2219,
+   -5.8864
+  ]
+ },
+ "Europa / DER A1A26 (eobs 4004)": {
+  "last": "2026-04-24 09:25",
+  "silent_days": 243.6,
+  "last_pos": [
+   47.7681,
+   8.9964
+  ]
+ },
+ "Louis / DER AU050 (eobs 3264)": {
+  "last": "2026-12-23 18:00",
+  "silent_days": 0.2,
+  "last_pos": [
+   41.6637,
+   0.934
+  ],
+  "recent_90d": {
+   "n": 358,
+   "raw": 358,
+   "first": "2026-09-25 10:30",
+   "last": "2026-12-23 18:00",
+   "silent_days": 0.2,
+   "days_with_fixes": 90,
+   "span_days": 89.3,
+   "median_fixes_per_day": 4,
+   "median_gap_min": 0.1,
+   "path_km": 296,
+   "bbox_diag_km": 11,
+   "bbox": [
+    41.64,
+    0.928,
+    41.726,
+    0.984
+   ],
+   "last_pos": [
+    41.6637,
+    0.934
+   ]
+  },
+  "whole_life_daily": {
+   "n": 4037,
+   "raw": 4037,
+   "first": "2014-06-24 13:00",
+   "last": "2026-12-23 10:30",
+   "silent_days": 0.5,
+   "days_with_fixes": 4037,
+   "span_days": 4564.9,
+   "median_fixes_per_day": 1,
+   "median_gap_min": 1440.0,
+   "path_km": 32987,
+   "bbox_diag_km": 2055,
+   "bbox": [
+    37.034,
+    -6.493,
+    50.281,
+    11.512
+   ],
+   "last_pos": [
+    41.6576,
+    0.9509
+   ]
+  }
+ },
+ "Muffine / DER AN922 (eobs 3921)": {
+  "last": "2026-05-13 14:00",
+  "silent_days": 224.4,
+  "last_pos": [
+   47.8016,
+   8.8823
+  ]
+ },
+ "Niclas / DER AU053 (eobs 3341)": {
+  "last": "2017-06-27 18:00",
+  "silent_days": 3466.2,
+  "last_pos": [
+   47.263,
+   8.7749
+  ]
+ },
+ "Sierit  / DER AN858 (eobs2561)": {
+  "last": "2021-12-30 05:40",
+  "silent_days": 1819.7,
+  "last_pos": [
+   41.5619,
+   0.56
+  ]
+ }
+}
