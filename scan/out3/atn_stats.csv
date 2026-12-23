@@ -1,0 +1,403 @@
+dataset,species,start,end,points,good_points,active_days,median_per_active_day,longest_dense_run_days,dense_run_start,animal,sex,stage,taxon,lat0,lon0
+atn_39489_bearded-seal_trajectory_20110616-20120401,bearded-seal,20110616,20120401,9698,9689,291,33,291,2011-06-16,EB2011_3000,female,sub-adult,Erignathus barbatus,66.7,-163.08
+atn_74626_bearded-seal_trajectory_20090625-20100128,bearded-seal,20090625,20100128,5660,5659,253,22,258,2009-06-25,EB2009_3001,male,adult,Erignathus barbatus,66.5,-162.7
+atn_99287_bearded-seal_trajectory_20120704-20130312,bearded-seal,20120704,20130312,9936,9930,251,41,252,2012-07-04,EB2012_3003,female,adult,Erignathus barbatus,66.55,-163.03
+atn_38553_bearded-seal_trajectory_20110618-20120314,bearded-seal,20110618,20120314,10197,10181,267,36,228,2011-06-18,EB2011_3002,male,sub-adult,Erignathus barbatus,66.64,-163.0
+atn_66971_bearded-seal_trajectory_20110617-20120131,bearded-seal,20110617,20120131,7559,7545,227,33,228,2011-06-17,EB2011_3001,female,sub-adult,Erignathus barbatus,66.6,-163.0
+atn_74630_bearded-seal_trajectory_20090626-20100213,bearded-seal,20090626,20100213,4913,4911,240,20.0,218,2009-06-26,EB2009_3002,male,sub-adult,Erignathus barbatus,66.6,-162.9
+atn_58069_bearded-seal_trajectory_20061003-20070525,bearded-seal,20061003,20070525,3204,3204,228,13.0,217,2006-10-21,EB2006_5939,not specified,juvenile,Erignathus barbatus,66.905,-162.74
+atn_53606_bearded-seal_trajectory_20050802-20060401,bearded-seal,20050802,20060401,2807,2807,188,14.0,189,2005-09-25,EB2005_5970,not specified,juvenile,Erignathus barbatus,66.901,-162.589
+atn_74627_bearded-seal_trajectory_20090623-20100318,bearded-seal,20090623,20100318,6491,6491,285,21,188,2009-06-23,EB2009_3000,male,sub-adult,Erignathus barbatus,66.38,-162.42
+atn_59972_bearded-seal_trajectory_20051004-20060328,bearded-seal,20051004,20060328,3918,3918,175,22,176,2005-10-05,EB2005_5959,not specified,juvenile,Erignathus barbatus,66.927,-162.862
+atn_58059_bearded-seal_trajectory_20061007-20070503,bearded-seal,20061007,20070503,2752,2752,194,14.0,161,2006-11-24,EB2006_5945,not specified,juvenile,Erignathus barbatus,66.974,-162.991
+atn_53607_bearded-seal_trajectory_20050802-20060207,bearded-seal,20050802,20060207,2176,2176,136,16.0,136,2005-09-25,EB2005_5952,not specified,juvenile,Erignathus barbatus,66.894,-162.593
+atn_59970_bearded-seal_trajectory_20051003-20060419,bearded-seal,20051003,20060419,4022,4022,179,21,102,2005-10-04,EB2005_5958,not specified,juvenile,Erignathus barbatus,66.925,-162.781
+atn_58060_bearded-seal_trajectory_20061022-20070118,bearded-seal,20061022,20070118,1619,1619,88,17.0,88,2006-10-23,EB2006_5946,not specified,juvenile,Erignathus barbatus,66.983,-162.915
+atn_53604_bearded-seal_trajectory_20041005-20050131,bearded-seal,20041005,20050131,1804,1804,91,21,87,2004-10-06,EB2004_5972,not specified,juvenile,Erignathus barbatus,66.879,-162.669
+atn_59971_bearded-seal_trajectory_20051002-20051227,bearded-seal,20051002,20051227,1984,1984,87,25,87,2005-10-02,EB2005_5956,not specified,juvenile,Erignathus barbatus,67.003,-162.89
+atn_53610_bearded-seal_trajectory_20051001-20060430,bearded-seal,20051001,20060430,3286,3286,185,17,86,2006-02-04,EB2005_6021,not specified,juvenile,Erignathus barbatus,66.945,-163.081
+atn_53611_bearded-seal_trajectory_20051002-20060114,bearded-seal,20051002,20060114,921,921,93,9,79,2005-10-03,EB2005_5957,not specified,juvenile,Erignathus barbatus,66.978,-162.844
+atn_59973_bearded-seal_trajectory_20051007-20060107,bearded-seal,20051007,20060107,1400,1400,81,17,79,2005-10-08,EB2005_5960,not specified,juvenile,Erignathus barbatus,66.958,-163.077
+atn_70417_bearded-seal_trajectory_20060906-20061230,bearded-seal,20060906,20061230,658,658,82,7.0,72,2006-10-21,EB2006_5943,not specified,juvenile,Erignathus barbatus,56.347,-2.796
+atn_59968_bearded-seal_trajectory_20051007-20060504,bearded-seal,20051007,20060504,2442,2442,180,14.0,70,2005-10-07,EB2005_5962,not specified,juvenile,Erignathus barbatus,67.011,-162.898
+atn_53609_bearded-seal_trajectory_20050802-20060604,bearded-seal,20050802,20060604,1709,1709,172,9.0,63,2005-10-15,EB2005_6020,not specified,juvenile,Erignathus barbatus,66.896,-162.596
+atn_65914_bearded-seal_trajectory_20061021-20061220,bearded-seal,20061021,20061220,886,886,61,14,62,2006-10-21,EB2006_5947,not specified,juvenile,Erignathus barbatus,66.941,-163.16
+atn_59976_bearded-seal_trajectory_20051007-20060124,bearded-seal,20051007,20060124,1339,1339,86,16.0,61,2005-10-08,EB2005_5964,not specified,juvenile,Erignathus barbatus,66.907,-162.755
+atn_53608_bearded-seal_trajectory_20050802-20051125,bearded-seal,20050802,20051125,829,829,59,14,58,2005-09-30,EB2005_5954,not specified,juvenile,Erignathus barbatus,66.895,-162.594
+atn_53605_bearded-seal_trajectory_20041012-20041201,bearded-seal,20041012,20041201,711,711,50,15.5,50,2004-10-13,EB2004_5973,not specified,juvenile,Erignathus barbatus,66.905,-162.575
+atn_59969_bearded-seal_trajectory_20051008-20051118,bearded-seal,20051008,20051118,704,704,40,17.5,42,2005-10-08,EB2005_5963,not specified,juvenile,Erignathus barbatus,66.867,-162.763
+atn_70416_bearded-seal_trajectory_20060906-20061218,bearded-seal,20060906,20061218,509,509,69,6,39,2006-10-03,EB2006_5942,not specified,juvenile,Erignathus barbatus,56.358,-2.786
+atn_70415_bearded-seal_trajectory_20060906-20061026,bearded-seal,20060906,20061026,166,166,23,7,17,2006-10-03,EB2006_5944,not specified,juvenile,Erignathus barbatus,56.34,-2.795
+atn_70414_bearded-seal_trajectory_20060906-20061012,bearded-seal,20060906,20061012,108,108,12,8.0,10,2006-10-03,EB2006_5941,not specified,juvenile,Erignathus barbatus,56.339,-2.786
+atn_59967_bearded-seal_trajectory_20051011-20051013,bearded-seal,20051011,20051013,70,70,3,28,3,2005-10-11,EB2005_5965,not specified,juvenile,Erignathus barbatus,67.01,-162.911
+atn_67007_bearded-seal_trajectory_20110616-20120813,bearded-seal,20110616,20120813,98,98,15,6,3,2011-07-30,EB2011_3000,female,sub-adult,Erignathus barbatus,72.477,-160.851
+atn_66983_bearded-seal_trajectory_20110618-20140626,bearded-seal,20110618,20140626,146,145,28,4.0,2,2011-11-15,EB2011_3002,male,sub-adult,Erignathus barbatus,68.451,-167.021
+atn_67004_bearded-seal_trajectory_20120704-20130618,bearded-seal,20120704,20130618,100,100,12,7.0,2,2013-05-30,EB2012_3003,female,adult,Erignathus barbatus,71.616,-156.635
+atn_64459_bearded-seal_trajectory_20090626-20120518,bearded-seal,20090626,20120518,61,59,24,2.0,1,2010-02-13,EB2009_3002,male,sub-adult,Erignathus barbatus,58.311,-178.289
+atn_64462_bearded-seal_trajectory_20090623-20120612,bearded-seal,20090623,20120612,126,125,29,3,1,2010-03-07,EB2009_3000,male,sub-adult,Erignathus barbatus,64.231,-161.26
+atn_83904_bearded-seal_trajectory_20090625-20120612,bearded-seal,20090625,20120612,98,97,23,4,1,2009-07-06,EB2009_3001,male,adult,Erignathus barbatus,63.506,-118.123
+atn_99310_bearded-seal_trajectory_20110617-20120606,bearded-seal,20110617,20120606,155,154,13,14,1,2011-06-18,EB2011_3001,female,sub-adult,Erignathus barbatus,66.433,-162.691
+atn_94821_blainvilles-beaked-whale_trajectory_20091221-20100111,blainvilles-beaked-whale,20091221,20100111,111,111,20,6.0,20,2009-12-21,HIMd168,not specified,adult,Mesoplodon densirostris,20.09,-156.031
+atn_94820_false-killer-whale_trajectory_20091219-20100403,false-killer-whale,20091219,20100403,596,596,78,8.0,90,2009-12-19,HIPc351,female,sub-adult,Pseudorca crassidens,19.305,-155.997
+atn_94811_false-killer-whale_trajectory_20091006-20100103,false-killer-whale,20091006,20100103,676,676,74,9.0,89,2009-10-06,HIPc314,not specified,sub-adult,Pseudorca crassidens,21.521,-158.504
+atn_94812_false-killer-whale_trajectory_20091015-20100122,false-killer-whale,20091015,20100122,678,678,75,9,89,2009-10-15,HIPc358,female,adult,Pseudorca crassidens,21.758,-158.583
+atn_94818_false-killer-whale_trajectory_20091211-20100320,false-killer-whale,20091211,20100320,704,704,76,9.0,89,2009-12-11,HIPc347,not specified,adult,Pseudorca crassidens,19.713,-156.521
+atn_98364_false-killer-whale_trajectory_20131023-20140223,false-killer-whale,20131023,20140223,824,823,81,10,89,2013-10-22,HIPc626,not specified,adult,Pseudorca crassidens,19.2137,-156.0558
+atn_94793_false-killer-whale_trajectory_20091018-20091227,false-killer-whale,20091018,20091227,413,413,60,7.0,72,2009-10-17,HIPc145,female,adult,Pseudorca crassidens,21.399,-158.281
+atn_85588_false-killer-whale_trajectory_20080717-20080911,false-killer-whale,20080717,20080911,727,727,57,13,57,2008-07-17,HIPc202,not specified,adult,Pseudorca crassidens,19.831,-156.063
+atn_85567_false-killer-whale_trajectory_20081211-20090203,false-killer-whale,20081211,20090203,448,448,55,8,55,2008-12-11,HIPc172,male,adult,Pseudorca crassidens,20.04,-156.045
+atn_53652_false-killer-whale_trajectory_20101023-20101213,false-killer-whale,20101023,20101213,504,504,53,10,53,2010-10-22,HIPc132,male,adult,Pseudorca crassidens,21.301,-158.15
+atn_77252_false-killer-whale_trajectory_20080727-20080915,false-killer-whale,20080727,20080915,518,518,51,10,51,2008-07-26,HIPc209,not specified,adult,Pseudorca crassidens,19.677,-156.069
+atn_53644_false-killer-whale_trajectory_20100927-20101118,false-killer-whale,20100927,20101118,362,362,49,8,49,2010-10-01,HIPc429,not specified,adult,Pseudorca crassidens,23.002,-162.243
+atn_94822_false-killer-whale_trajectory_20091219-20100129,false-killer-whale,20091219,20100129,345,345,41,8,41,2009-12-19,HIPc115,male,adult,Pseudorca crassidens,19.538,-155.999
+atn_85586_false-killer-whale_trajectory_20080717-20080821,false-killer-whale,20080717,20080821,447,447,35,13,35,2008-07-17,HIPc205,male,adult,Pseudorca crassidens,19.873,-156.062
+atn_77252_false-killer-whale_trajectory_20070816-20070917,false-killer-whale,20070816,20070917,150,150,30,5.0,33,2007-08-16,HIPc107,male,adult,Pseudorca crassidens,19.8,-156.064
+atn_94813_false-killer-whale_trajectory_20091017-20091117,false-killer-whale,20091017,20091117,287,287,31,9,31,2009-10-17,HIPc317,not specified,adult,Pseudorca crassidens,21.351,-158.433
+atn_77253_false-killer-whale_trajectory_20080727-20080824,false-killer-whale,20080727,20080824,320,320,29,11,29,2008-07-27,HIPc213,male,adult,Pseudorca crassidens,19.47,-155.999
+atn_85590_false-killer-whale_trajectory_20080717-20081001,false-killer-whale,20080717,20081001,281,281,27,11,26,2008-09-05,HIPc272,not specified,sub-adult,Pseudorca crassidens,47.677,-122.135
+atn_85587_false-killer-whale_trajectory_20080717-20080806,false-killer-whale,20080717,20080806,202,202,20,10.0,20,2008-07-17,HIPc145,female,adult,Pseudorca crassidens,19.81,-155.964
+atn_94819_false-killer-whale_trajectory_20091211-20091227,false-killer-whale,20091211,20091227,131,131,16,8.0,16,2009-12-11,HIPc365,female,adult,Pseudorca crassidens,19.67,-156.448
+atn_98365_false-killer-whale_trajectory_20131023-20131107,false-killer-whale,20131023,20131107,151,151,16,9.5,16,2013-10-23,HIPc619,female,adult,Pseudorca crassidens,19.06,-156.023
+atn_77250_false-killer-whale_trajectory_20070816-20070830,false-killer-whale,20070816,20070830,66,66,15,5,15,2007-08-16,HIPc217,male,adult,Pseudorca crassidens,19.8,-156.065
+atn_94804_false-killer-whale_trajectory_20101016-20101029,false-killer-whale,20101016,20101029,166,166,14,12.5,14,2010-10-15,HIPc200,male,adult,Pseudorca crassidens,21.248,-158.194
+atn_94808_false-killer-whale_trajectory_20091014-20091025,false-killer-whale,20091014,20091025,108,108,12,9.0,12,2009-10-13,HIPc357,female,adult,Pseudorca crassidens,21.454,-158.381
+atn_85589_false-killer-whale_trajectory_20080717-20080723,false-killer-whale,20080717,20080723,63,63,8,9.5,8,2008-07-16,HIPc179,male,adult,Pseudorca crassidens,19.546,-155.996
+atn_77250_false-killer-whale_trajectory_20080422-20080513,false-killer-whale,20080422,20080513,10,10,5,2,6,2008-04-22,Not Provided,not specified,adult,Pseudorca crassidens,19.307,-156.915
+atn_53631_false-killer-whale_trajectory_20100927-20101001,false-killer-whale,20100927,20101001,35,35,5,8,5,2010-09-27,HIPc420,not specified,adult,Pseudorca crassidens,22.919,-162.394
+atn_77251_false-killer-whale_trajectory_20070816-20070818,false-killer-whale,20070816,20070818,16,16,3,6,3,2007-08-16,HIPc276,not specified,adult,Pseudorca crassidens,19.827,-156.05
+atn_58054_harbor-seal_trajectory_20050915-20060804,harbor-seal,20050915,20060804,2748,2748,305,9,324,2005-09-15,PV2005_0258,not specified,not specified,Phoca vitulina,59.688,-153.445
+atn_58041_harbor-seal_trajectory_20050919-20060614,harbor-seal,20050919,20060614,2519,2519,265,9,267,2005-09-20,PV2005_0270,not specified,not specified,Phoca vitulina,59.171,-154.13
+atn_41835_harbor-seal_trajectory_20040828-20041231,harbor-seal,20040828,20041231,1845,1845,244,7.0,256,2004-08-29,PV2004_0208,not specified,not specified,Phoca vitulina,59.731,-151.238
+atn_58033_harbor-seal_trajectory_20050916-20060527,harbor-seal,20050916,20060527,3613,3613,254,15.0,254,2005-09-16,PV2005_0260,not specified,not specified,Phoca vitulina,59.688,-153.426
+atn_58067_harbor-seal_trajectory_20050913-20060523,harbor-seal,20050913,20060523,4076,4076,252,16.0,252,2005-09-14,PV2005_0252,not specified,not specified,Phoca vitulina,59.78,-151.085
+atn_58051_harbor-seal_trajectory_20050921-20060626,harbor-seal,20050921,20060626,1747,1747,245,7,234,2005-11-04,PV2005_0277,not specified,not specified,Phoca vitulina,59.87,-152.839
+atn_58043_harbor-seal_trajectory_20050913-20060421,harbor-seal,20050913,20060421,1272,1272,213,5,219,2005-09-15,PV2005_0253,not specified,not specified,Phoca vitulina,59.542,-151.587
+atn_58037_harbor-seal_trajectory_20050919-20060519,harbor-seal,20050919,20060519,2768,2768,232,12.0,188,2005-09-20,PV2005_0268,not specified,not specified,Phoca vitulina,59.192,-154.139
+atn_58029_harbor-seal_trajectory_20050918-20060413,harbor-seal,20050918,20060413,1198,1198,197,5,177,2005-09-19,PV2005_0262,not specified,not specified,Phoca vitulina,59.642,-153.407
+atn_58047_harbor-seal_trajectory_20050916-20060725,harbor-seal,20050916,20060725,1809,1809,240,8.0,174,2005-11-16,PV2005_0261,not specified,not specified,Phoca vitulina,59.736,-153.429
+atn_58065_harbor-seal_trajectory_20050919-20060619,harbor-seal,20050919,20060619,2010,2010,247,8,162,2005-10-27,PV2005_0269,not specified,not specified,Phoca vitulina,59.088,-154.147
+atn_58056_harbor-seal_trajectory_20050915-20060619,harbor-seal,20050915,20060619,1382,1382,230,6.0,151,2006-01-20,PV2005_0257,not specified,not specified,Phoca vitulina,59.616,-153.447
+atn_41824_harbor-seal_trajectory_20050929-20051124,harbor-seal,20050929,20051124,986,986,184,5.0,139,2005-11-28,PV2005_0110,not specified,not specified,Phoca vitulina,58.913,-137.115
+atn_58049_harbor-seal_trajectory_20050918-20060614,harbor-seal,20050918,20060614,1539,1539,219,7,135,2005-10-12,PV2005_0264,not specified,not specified,Phoca vitulina,59.61,-153.418
+atn_58057_harbor-seal_trajectory_20050918-20060614,harbor-seal,20050918,20060614,1355,1355,228,5.0,134,2005-09-19,PV2005_0263,not specified,not specified,Phoca vitulina,59.735,-153.429
+atn_58045_harbor-seal_trajectory_20050919-20060606,harbor-seal,20050919,20060606,1695,1695,230,7.0,131,2005-10-23,PV2005_0267,not specified,not specified,Phoca vitulina,59.124,-154.187
+atn_41832_harbor-seal_trajectory_20040827-20050102,harbor-seal,20040827,20050102,1413,1413,128,11.0,128,2004-08-28,PV2004_0201,not specified,not specified,Phoca vitulina,59.718,-151.284
+atn_58044_harbor-seal_trajectory_20050921-20060529,harbor-seal,20050921,20060529,1154,1154,211,5,128,2006-01-22,PV2005_0271,not specified,not specified,Phoca vitulina,59.845,-152.988
+atn_58034_harbor-seal_trajectory_20050919-20060527,harbor-seal,20050919,20060527,1251,1251,185,5,122,2005-09-20,PV2005_0266,not specified,not specified,Phoca vitulina,59.225,-154.005
+atn_58035_harbor-seal_trajectory_20050913-20060128,harbor-seal,20050913,20060128,1171,1171,131,8,119,2005-09-14,PV2005_0254,not specified,not specified,Phoca vitulina,59.795,-151.011
+atn_58055_harbor-seal_trajectory_20050915-20060521,harbor-seal,20050915,20060521,847,847,191,4,111,2005-11-27,PV2005_0259,not specified,not specified,Phoca vitulina,59.64,-153.444
+atn_58050_harbor-seal_trajectory_20050915-20060610,harbor-seal,20050915,20060610,1659,1659,231,7,110,2006-02-22,PV2005_0255,not specified,not specified,Phoca vitulina,59.62,-153.395
+atn_41830_harbor-seal_trajectory_20040830-20041230,harbor-seal,20040830,20041230,738,738,136,5.0,104,2004-10-18,PV2004_0223,not specified,not specified,Phoca vitulina,59.945,-153.513
+atn_41836_harbor-seal_trajectory_20040830-20041231,harbor-seal,20040830,20041231,1501,1501,237,6,104,2005-03-30,PV2004_0219,not specified,not specified,Phoca vitulina,59.758,-153.363
+atn_58062_harbor-seal_trajectory_20050915-20060811,harbor-seal,20050915,20060811,2634,2634,287,9,98,2005-09-15,PV2005_0256,not specified,not specified,Phoca vitulina,59.479,-153.265
+atn_58040_harbor-seal_trajectory_20050921-20060701,harbor-seal,20050921,20060701,1873,1873,245,7,93,2005-09-22,PV2005_0273,not specified,not specified,Phoca vitulina,59.863,-153.085
+atn_58058_harbor-seal_trajectory_20050921-20060614,harbor-seal,20050921,20060614,1175,1175,167,6,87,2006-03-20,PV2005_0274,not specified,not specified,Phoca vitulina,59.85,-153.172
+atn_58053_harbor-seal_trajectory_20060504-20060727,harbor-seal,20060504,20060727,1085,1085,83,13,84,2006-05-05,PV2006_0289,not specified,not specified,Phoca vitulina,59.788,-151.041
+atn_41833_harbor-seal_trajectory_20040830-20041231,harbor-seal,20040830,20041231,1461,1461,207,8,81,2005-06-08,PV2004_0214,not specified,not specified,Phoca vitulina,59.623,-153.404
+atn_58066_harbor-seal_trajectory_20050921-20060808,harbor-seal,20050921,20060808,1840,1840,261,7,79,2006-05-21,PV2005_0275,not specified,not specified,Phoca vitulina,59.84,-152.997
+atn_41841_harbor-seal_trajectory_20040827-20050103,harbor-seal,20040827,20050103,748,748,121,5,78,2004-10-17,PV2004_0206,not specified,not specified,Phoca vitulina,59.668,-151.144
+atn_41820_harbor-seal_trajectory_20040830-20041229,harbor-seal,20040830,20041229,1292,1292,258,4.0,77,2005-04-16,PV2004_0217,not specified,not specified,Phoca vitulina,59.741,-153.354
+atn_58026_harbor-seal_trajectory_20060426-20060705,harbor-seal,20060426,20060705,944,944,70,13.0,70,2006-04-27,PV2006_0279,not specified,not specified,Phoca vitulina,59.397,-151.762
+atn_58030_harbor-seal_trajectory_20060426-20060722,harbor-seal,20060426,20060722,960,960,78,12.0,70,2006-04-26,PV2006_0280,not specified,not specified,Phoca vitulina,59.499,-151.545
+atn_58020_harbor-seal_trajectory_20050509-20050717,harbor-seal,20050509,20050717,514,514,60,8.5,69,2005-05-10,PV2005_0243,not specified,not specified,Phoca vitulina,59.713,-153.437
+atn_53584_harbor-seal_trajectory_20040831-20050103,harbor-seal,20040831,20050103,446,446,58,7.0,68,2004-09-01,PV2004_0233,not specified,not specified,Phoca vitulina,59.84,-152.98
+atn_58027_harbor-seal_trajectory_20060426-20060709,harbor-seal,20060426,20060709,868,868,70,12.0,68,2006-04-27,PV2006_0278,not specified,not specified,Phoca vitulina,59.63,-151.215
+atn_58061_harbor-seal_trajectory_20060429-20060818,harbor-seal,20060429,20060818,1366,1366,99,14,63,2006-04-30,PV2006_0286,not specified,not specified,Phoca vitulina,60.265,-152.275
+atn_58046_harbor-seal_trajectory_20050921-20060203,harbor-seal,20050921,20060203,808,808,109,7,62,2005-09-22,PV2005_0272,not specified,not specified,Phoca vitulina,59.843,-153.005
+atn_58015_harbor-seal_trajectory_20050430-20050626,harbor-seal,20050430,20050626,463,463,58,8.0,58,2005-04-30,PV2005_0237,not specified,not specified,Phoca vitulina,59.753,-151.15
+atn_58013_harbor-seal_trajectory_20050510-20050704,harbor-seal,20050510,20050704,480,480,54,9.0,56,2005-05-11,PV2005_0251,not specified,not specified,Phoca vitulina,59.725,-152.785
+atn_58028_harbor-seal_trajectory_20060430-20060703,harbor-seal,20060430,20060703,799,799,58,14.5,56,2006-05-09,PV2006_0288,not specified,not specified,Phoca vitulina,59.845,-152.825
+atn_58032_harbor-seal_trajectory_20050919-20060611,harbor-seal,20050919,20060611,1227,1227,191,6,56,2006-04-17,PV2005_0265,not specified,not specified,Phoca vitulina,59.14,-154.092
+atn_58039_harbor-seal_trajectory_20060505-20060628,harbor-seal,20060505,20060628,1084,1084,56,20.0,56,2006-05-05,PV2006_0292,not specified,not specified,Phoca vitulina,59.704,-151.144
+atn_41823_harbor-seal_trajectory_20040831-20041229,harbor-seal,20040831,20041229,545,545,132,4.0,55,2004-09-01,PV2004_0230,not specified,not specified,Phoca vitulina,59.834,-153.126
+atn_58018_harbor-seal_trajectory_20060429-20060624,harbor-seal,20060429,20060624,666,666,53,12,53,2006-04-30,PV2006_0282,not specified,not specified,Phoca vitulina,60.358,-151.906
+atn_58036_harbor-seal_trajectory_20060505-20060626,harbor-seal,20060505,20060626,890,890,53,16,53,2006-05-05,PV2006_0293,not specified,not specified,Phoca vitulina,59.697,-151.142
+atn_41842_harbor-seal_trajectory_20050509-20050701,harbor-seal,20050509,20050701,399,399,49,8,52,2005-05-10,PV2005_0249,not specified,not specified,Phoca vitulina,59.7,-153.189
+atn_41853_harbor-seal_trajectory_20040901-20041231,harbor-seal,20040901,20041231,758,758,164,4.0,50,2004-11-12,PV2004_0234,not specified,not specified,Phoca vitulina,60.193,-152.536
+atn_41825_harbor-seal_trajectory_20040831-20050130,harbor-seal,20040831,20050130,684,684,120,5.0,49,2004-10-16,PV2004_0226,not specified,not specified,Phoca vitulina,59.835,-153.001
+atn_58017_harbor-seal_trajectory_20060429-20060624,harbor-seal,20060429,20060624,740,740,51,15,48,2006-05-08,PV2006_0281,not specified,not specified,Phoca vitulina,60.267,-152.005
+atn_58042_harbor-seal_trajectory_20060504-20060620,harbor-seal,20060504,20060620,735,735,47,15,48,2006-05-05,PV2006_0290,not specified,not specified,Phoca vitulina,59.66,-151.155
+atn_58022_harbor-seal_trajectory_20050509-20050625,harbor-seal,20050509,20050625,377,377,44,8.5,46,2005-05-10,PV2005_0246,not specified,not specified,Phoca vitulina,59.642,-153.444
+atn_58023_harbor-seal_trajectory_20060429-20060614,harbor-seal,20060429,20060614,605,605,45,14,46,2006-04-30,PV2006_0284,not specified,not specified,Phoca vitulina,60.348,-151.845
+atn_58024_harbor-seal_trajectory_20060429-20060608,harbor-seal,20060429,20060608,711,711,39,20,41,2006-04-29,PV2006_0287,not specified,not specified,Phoca vitulina,60.141,-152.182
+atn_58025_harbor-seal_trajectory_20060505-20060614,harbor-seal,20060505,20060614,919,919,41,23,41,2006-05-05,PV2006_0291,not specified,not specified,Phoca vitulina,59.908,-151.041
+atn_41829_harbor-seal_trajectory_20040830-20041229,harbor-seal,20040830,20041229,991,991,180,5.0,40,2004-08-31,PV2004_0216,not specified,not specified,Phoca vitulina,59.764,-153.411
+atn_41851_harbor-seal_trajectory_20050508-20050708,harbor-seal,20050508,20050708,338,338,52,5.5,40,2005-05-09,PV2005_0241,not specified,not specified,Phoca vitulina,59.69,-153.425
+atn_58019_harbor-seal_trajectory_20050509-20050618,harbor-seal,20050509,20050618,315,315,37,8,40,2005-05-10,PV2005_0244,not specified,not specified,Phoca vitulina,59.703,-153.552
+atn_41821_harbor-seal_trajectory_20040831-20041012,harbor-seal,20040831,20041012,129,129,38,3.0,36,2004-09-01,PV2004_0224,not specified,not specified,Phoca vitulina,59.86,-152.951
+atn_58016_harbor-seal_trajectory_20050505-20050630,harbor-seal,20050505,20050630,314,314,43,7,36,2005-05-05,PV2005_0240,not specified,not specified,Phoca vitulina,59.622,-153.358
+atn_58031_harbor-seal_trajectory_20060429-20060618,harbor-seal,20060429,20060618,607,607,44,13.5,36,2006-05-14,PV2006_0285,not specified,not specified,Phoca vitulina,60.181,-151.928
+atn_58048_harbor-seal_trajectory_20050921-20060602,harbor-seal,20050921,20060602,1005,1005,142,7.0,35,2006-04-24,PV2005_0276,not specified,not specified,Phoca vitulina,59.866,-153.127
+atn_58021_harbor-seal_trajectory_20050509-20050718,harbor-seal,20050509,20050718,382,382,53,7,34,2005-05-10,PV2005_0247,not specified,not specified,Phoca vitulina,59.723,-153.39
+atn_41843_harbor-seal_trajectory_20050430-20050711,harbor-seal,20050430,20050711,358,358,55,6,31,2005-04-30,PV2005_0238,not specified,not specified,Phoca vitulina,59.409,-151.644
+atn_41838_harbor-seal_trajectory_20040830-20041231,harbor-seal,20040830,20041231,343,343,82,4.0,30,2004-08-31,PV2004_0221,not specified,not specified,Phoca vitulina,59.648,-153.643
+atn_58004_harbor-seal_trajectory_20050510-20050605,harbor-seal,20050510,20050605,180,180,23,8,26,2005-05-11,PV2005_0250,not specified,not specified,Phoca vitulina,59.84,-153.15
+atn_41839_harbor-seal_trajectory_20050930-20051026,harbor-seal,20050930,20051026,124,124,23,5,23,2005-10-04,PV2005_0112,not specified,not specified,Phoca vitulina,58.864,-137.114
+atn_41852_harbor-seal_trajectory_20050509-20050708,harbor-seal,20050509,20050708,167,167,36,4.0,23,2005-05-10,PV2005_0248,not specified,not specified,Phoca vitulina,59.734,-153.448
+atn_53583_harbor-seal_trajectory_20040915-20050225,harbor-seal,20040915,20050225,318,318,68,4.0,23,2005-01-08,PV2004_0001,not specified,not specified,Phoca vitulina,59.887,-152.695
+atn_41831_harbor-seal_trajectory_20040831-20041028,harbor-seal,20040831,20041028,167,167,37,4,20,2004-10-03,PV2004_0227,not specified,not specified,Phoca vitulina,59.75,-152.84
+atn_41855_harbor-seal_trajectory_20050509-20050617,harbor-seal,20050509,20050617,215,215,34,5.5,18,2005-05-10,PV2005_0245,not specified,not specified,Phoca vitulina,59.764,-153.332
+atn_64719_harbor-seal_trajectory_20060429-20080213,harbor-seal,20060429,20080213,100,100,37,2,18,2006-08-06,PV2006_0281,not specified,not specified,Phoca vitulina,60.556,-151.782
+atn_64752_harbor-seal_trajectory_20060429-20060822,harbor-seal,20060429,20060822,66,66,17,3,18,2006-08-06,PV2006_0286,not specified,not specified,Phoca vitulina,60.214,-152.073
+atn_41827_harbor-seal_trajectory_20040831-20041230,harbor-seal,20040831,20041230,399,399,96,4.0,17,2004-09-01,PV2004_0231,not specified,not specified,Phoca vitulina,59.835,-152.996
+atn_41840_harbor-seal_trajectory_20050430-20050516,harbor-seal,20050430,20050516,113,113,17,6,17,2005-04-30,PV2005_0239,not specified,not specified,Phoca vitulina,59.671,-151.117
+atn_64721_harbor-seal_trajectory_20060429-20070314,harbor-seal,20060429,20070314,50,50,18,3.0,17,2006-08-05,PV2006_0283,not specified,not specified,Phoca vitulina,59.824,-152.975
+atn_64729_harbor-seal_trajectory_20060429-20070818,harbor-seal,20060429,20070818,102,102,33,3,17,2006-08-07,PV2006_0284,not specified,not specified,Phoca vitulina,58.727,-153.255
+atn_64724_harbor-seal_trajectory_20060426-20060819,harbor-seal,20060426,20060819,23,23,14,1.0,15,2006-08-07,PV2006_0279,not specified,not specified,Phoca vitulina,59.771,-150.898
+atn_64720_harbor-seal_trajectory_20060504-20061014,harbor-seal,20060504,20061014,44,44,17,2,13,2006-08-07,PV2006_0290,not specified,not specified,Phoca vitulina,59.321,-153.432
+atn_41850_harbor-seal_trajectory_20050430-20050510,harbor-seal,20050430,20050510,85,85,12,7.5,12,2005-04-30,PV2005_0236,not specified,not specified,Phoca vitulina,58.145,-153.578
+atn_64730_harbor-seal_trajectory_20060426-20060815,harbor-seal,20060426,20060815,29,29,12,2.0,12,2006-08-06,PV2006_0278,not specified,not specified,Phoca vitulina,60.258,-152.048
+atn_64725_harbor-seal_trajectory_20060505-20070514,harbor-seal,20060505,20070514,45,45,16,2.0,10,2006-08-06,PV2006_0292,not specified,not specified,Phoca vitulina,59.7,-151.037
+atn_41834_harbor-seal_trajectory_20040901-20040908,harbor-seal,20040901,20040908,57,57,7,9,7,2004-09-02,PV2004_0235,not specified,not specified,Phoca vitulina,60.181,-152.718
+atn_64727_harbor-seal_trajectory_20060426-20060821,harbor-seal,20060426,20060821,32,32,13,3,7,2006-08-07,PV2006_0280,not specified,not specified,Phoca vitulina,59.631,-153.388
+atn_64738_harbor-seal_trajectory_20060430-20061016,harbor-seal,20060430,20061016,27,27,12,2.0,7,2006-08-15,PV2006_0288,not specified,not specified,Phoca vitulina,60.672,-151.825
+atn_41828_harbor-seal_trajectory_20040831-20040903,harbor-seal,20040831,20040903,26,26,3,10,3,2004-09-01,PV2004_0229,not specified,not specified,Phoca vitulina,59.793,-153.004
+atn_64722_harbor-seal_trajectory_20060505-20060808,harbor-seal,20060505,20060808,15,15,4,3.0,3,2006-08-07,PV2006_0293,not specified,not specified,Phoca vitulina,59.706,-151.105
+atn_64723_harbor-seal_trajectory_20060505-20060607,harbor-seal,20060505,20060607,5,5,2,2.5,2,2006-05-14,PV2006_0291,not specified,not specified,Phoca vitulina,59.795,-151.041
+atn_64726_harbor-seal_trajectory_20060504-20060614,harbor-seal,20060504,20060614,12,12,3,3,2,2006-05-14,PV2006_0289,not specified,not specified,Phoca vitulina,59.833,-151.106
+atn_64728_harbor-seal_trajectory_20060429-20060516,harbor-seal,20060429,20060516,6,6,1,6,1,2006-05-15,PV2006_0282,not specified,not specified,Phoca vitulina,58.99,-153.428
+atn_85863_ribbon-seal_trajectory_20090602-20100127,ribbon-seal,20090602,20100127,3682,3682,220,17.0,220,2009-06-02,HF2009_1018,male,young-of-year,Histriophoca fasciata,60.9335,-173.4053
+atn_64481_ribbon-seal_trajectory_20090604-20091221,ribbon-seal,20090604,20091221,1219,1218,183,6,200,2009-06-04,HF2009_2028,male,sub-adult,Histriophoca fasciata,61.9092,-174.5458
+atn_99283_ribbon-seal_trajectory_20100509-20110518,ribbon-seal,20100509,20110518,5637,5632,369,15,186,2010-11-13,HF2010_2006,female,sub-adult,Histriophoca fasciata,59.741,-175.7175
+atn_64492_ribbon-seal_trajectory_20090602-20100116,ribbon-seal,20090602,20100116,1685,1672,199,7,148,2009-06-02,HF2009_2025,male,sub-adult,Histriophoca fasciata,61.1715,-174.3466
+atn_64482_ribbon-seal_trajectory_20090603-20100514,ribbon-seal,20090603,20100514,2567,2561,303,7,122,2010-01-12,HF2009_1019,male,adult,Histriophoca fasciata,61.2264,-174.1821
+atn_85853_ribbon-seal_trajectory_20090605-20100318,ribbon-seal,20090605,20100318,2706,2685,236,10.0,91,2009-11-24,HF2009_2030,male,adult,Histriophoca fasciata,61.745,-175.001
+atn_58005_ribbon-seal_trajectory_20050601-20060508,ribbon-seal,20050601,20060508,877,877,173,5,66,2005-09-08,HF2005_5882,male,pup,Histriophoca fasciata,57.219,163.298
+atn_40857_ribbon-seal_trajectory_20100523-20110408,ribbon-seal,20100523,20110408,1420,1408,201,4,58,2010-07-26,HF2010_2023,female,adult,Histriophoca fasciata,59.111,-176.159
+atn_99277_ribbon-seal_trajectory_20140412-20140503,ribbon-seal,20140412,20140503,2531,2489,49,44,49,2014-04-12,HF2014_1001,male,sub-adult,Histriophoca fasciata,60.6455,-177.9324
+atn_85870_ribbon-seal_trajectory_20090609-20091228,ribbon-seal,20090609,20091228,961,953,121,5,46,2009-11-15,HF2009_2041,female,sub-adult,Histriophoca fasciata,61.9681,-171.0208
+atn_85872_ribbon-seal_trajectory_20090607-20091204,ribbon-seal,20090607,20091204,774,770,86,7.0,46,2009-10-12,HF2009_2035,male,adult,Histriophoca fasciata,61.3745,-174.3132
+atn_39486_ribbon-seal_trajectory_20100517-20100917,ribbon-seal,20100517,20100917,722,712,86,5.0,45,2010-05-17,HF2010_2015,female,sub-adult,Histriophoca fasciata,59.4326,-175.4569
+atn_64479_ribbon-seal_trajectory_20090607-20100126,ribbon-seal,20090607,20100126,878,877,116,5.5,45,2009-11-12,HF2009_1026,male,adult,Histriophoca fasciata,61.4238,-174.1678
+atn_160973_ribbon-seal_trajectory_20160423-20170615,ribbon-seal,20160423,20170615,451,449,86,5.0,43,2016-04-23,HF2016_1018,male,adult,Histriophoca fasciata,60.5206,-177.1149
+atn_85861_ribbon-seal_trajectory_20090602-20090925,ribbon-seal,20090602,20090925,490,490,91,4,42,2009-08-15,HF2009_2023,male,adult,Histriophoca fasciata,60.998,-173.437
+atn_39490_ribbon-seal_trajectory_20140426-20140526,ribbon-seal,20140426,20140526,1339,1325,37,32,38,2014-04-26,HF2014_1015,female,adult,Histriophoca fasciata,60.6318,-178.1023
+atn_160969_ribbon-seal_trajectory_20160416-20161230,ribbon-seal,20160416,20161230,341,324,56,6.0,37,2016-04-16,HF2016_1009,female,sub-adult,Histriophoca fasciata,63.0708,-160.0634
+atn_74629_ribbon-seal_trajectory_20070529-20080404,ribbon-seal,20070529,20080404,855,855,106,5.5,35,2008-02-29,HF2007_6109,male,sub-adult,Histriophoca fasciata,60.8781,-175.3088
+atn_74636_ribbon-seal_trajectory_20090528-20100209,ribbon-seal,20090528,20100209,536,533,98,3.0,32,2009-11-19,HF2009_1009,female,adult,Histriophoca fasciata,60.8365,-171.1588
+atn_74643_ribbon-seal_trajectory_20070525-20080502,ribbon-seal,20070525,20080502,739,739,145,5,32,2008-04-04,HF2007_6089,female,sub-adult,Histriophoca fasciata,61.172,-175.913
+atn_160955_ribbon-seal_trajectory_20160413-20170605,ribbon-seal,20160413,20170605,472,471,75,5,31,2017-04-21,HF2016_1002,male,sub-adult,Histriophoca fasciata,60.0048,-177.3578
+atn_58012_ribbon-seal_trajectory_20050607-20060421,ribbon-seal,20050607,20060421,1014,1014,191,4,31,2006-01-31,HF2005_5896,male,adult,Histriophoca fasciata,57.09,163.351
+atn_64489_ribbon-seal_trajectory_20090529-20100502,ribbon-seal,20090529,20100502,434,431,77,5,31,2010-03-11,HF2009_2012,female,sub-adult,Histriophoca fasciata,60.8565,-171.1401
+atn_66949_ribbon-seal_trajectory_20140415-20140503,ribbon-seal,20140415,20140503,1289,1283,31,48,31,2014-04-15,HF2014_1003,female,sub-adult,Histriophoca fasciata,60.41,-177.0081
+atn_85874_ribbon-seal_trajectory_20090602-20090812,ribbon-seal,20090602,20090812,249,247,48,4.0,31,2009-07-13,HF2009_1017,male,adult,Histriophoca fasciata,61.046,-173.553
+atn_85873_ribbon-seal_trajectory_20100503-20100601,ribbon-seal,20100503,20100601,253,253,28,8.0,29,2010-05-03,HF2010_1001,male,young-of-year,Histriophoca fasciata,59.8041,-177.0502
+atn_39496_ribbon-seal_trajectory_20100523-20101216,ribbon-seal,20100523,20101216,617,612,76,4.5,27,2010-05-23,HF2010_1017,female,sub-adult,Histriophoca fasciata,59.164,-176.155
+atn_64490_ribbon-seal_trajectory_20090531-20100105,ribbon-seal,20090531,20100105,870,869,138,5.0,27,2009-05-31,HF2009_1016,female,sub-adult,Histriophoca fasciata,60.528,-171.493
+atn_65928_ribbon-seal_trajectory_20070517-20080402,ribbon-seal,20070517,20080402,628,628,95,6,27,2007-05-17,HF2007_6048,male,young-of-year,Histriophoca fasciata,60.049,-175.139
+atn_160965_ribbon-seal_trajectory_20160416-20160725,ribbon-seal,20160416,20160725,164,164,31,5,26,2016-05-19,HF2016_1011,female,adult,Histriophoca fasciata,59.8506,-176.1833
+atn_85881_ribbon-seal_trajectory_20090604-20100330,ribbon-seal,20090604,20100330,576,573,94,5.0,25,2009-12-16,HF2009_2029,male,young-of-year,Histriophoca fasciata,61.924,-174.738
+atn_64484_ribbon-seal_trajectory_20090530-20100326,ribbon-seal,20090530,20100326,533,532,84,7.0,23,2010-03-04,HF2009_2018,female,young-of-year,Histriophoca fasciata,60.8313,-171.181
+atn_131373_ribbon-seal_trajectory_20140428-20141213,ribbon-seal,20140428,20141213,1215,1206,57,15,22,2014-04-28,HF2014_1022,male,young-of-year,Histriophoca fasciata,60.6117,-178.0619
+atn_85879_ribbon-seal_trajectory_20100509-20100630,ribbon-seal,20100509,20100630,244,244,27,11,22,2010-05-09,HF2010_2007,female,young-of-year,Histriophoca fasciata,59.7328,-175.754
+atn_40862_ribbon-seal_trajectory_20140420-20140428,ribbon-seal,20140420,20140428,898,896,21,43,21,2014-04-20,HF2014_1007,male,sub-adult,Histriophoca fasciata,60.3858,-177.8241
+atn_65927_ribbon-seal_trajectory_20070522-20080107,ribbon-seal,20070522,20080107,376,376,71,3,21,2007-05-22,HF2007_6068,male,young-of-year,Histriophoca fasciata,60.701,-177.01
+atn_160948_ribbon-seal_trajectory_20160421-20170519,ribbon-seal,20160421,20170519,371,360,77,4,20,2016-05-29,HF2016_1013,female,adult,Histriophoca fasciata,59.971,-172.7536
+atn_58008_ribbon-seal_trajectory_20050602-20060508,ribbon-seal,20050602,20060508,558,558,94,6.0,20,2005-12-24,HF2005_5890,female,pup,Histriophoca fasciata,57.199,163.522
+atn_64483_ribbon-seal_trajectory_20100505-20100928,ribbon-seal,20100505,20100928,244,244,21,11,20,2010-05-05,HF2010_2001,female,young-of-year,Histriophoca fasciata,60.333,-176.807
+atn_85868_ribbon-seal_trajectory_20090603-20100223,ribbon-seal,20090603,20100223,356,355,48,7.0,20,2009-12-11,HF2009_2026,female,young-of-year,Histriophoca fasciata,60.6825,-174.8068
+atn_144017_ribbon-seal_trajectory_20160425-20160512,ribbon-seal,20160425,20160512,417,417,19,20,19,2016-04-25,HF2016_1019,female,adult,Histriophoca fasciata,60.4466,-177.8732
+atn_160968_ribbon-seal_trajectory_20160425-20160726,ribbon-seal,20160425,20160726,199,199,38,5.0,19,2016-05-21,HF2016_1019,female,adult,Histriophoca fasciata,60.4555,-177.8087
+atn_58009_ribbon-seal_trajectory_20050606-20051215,ribbon-seal,20050606,20051215,180,180,39,4,19,2005-06-07,HF2005_5892,female,adult,Histriophoca fasciata,57.359,163.007
+atn_64491_ribbon-seal_trajectory_20090529-20090617,ribbon-seal,20090529,20090617,282,282,20,14.5,19,2009-05-30,HF2009_2017,female,young-of-year,Histriophoca fasciata,60.9976,-171.2706
+atn_85854_ribbon-seal_trajectory_20090607-20090926,ribbon-seal,20090607,20090926,281,281,54,4.0,19,2009-06-07,HF2009_2037,male,adult,Histriophoca fasciata,61.3861,-174.2649
+atn_85865_ribbon-seal_trajectory_20100517-20110204,ribbon-seal,20100517,20110204,528,527,57,8,19,2010-05-17,HF2010_1010,female,young-of-year,Histriophoca fasciata,59.394,-175.398
+atn_143982_ribbon-seal_trajectory_20160423-20160510,ribbon-seal,20160423,20160510,392,392,17,26,18,2016-04-24,HF2016_1018,male,adult,Histriophoca fasciata,60.5482,-178.1288
+atn_99279_ribbon-seal_trajectory_20140426-20140513,ribbon-seal,20140426,20140513,484,472,18,26.5,18,2014-04-26,HF2014_1013,female,adult,Histriophoca fasciata,60.6305,-178.1174
+atn_99280_ribbon-seal_trajectory_20140428-20140506,ribbon-seal,20140428,20140506,731,725,15,50,17,2014-04-28,HF2014_1023,male,adult,Histriophoca fasciata,60.644,-178.098
+atn_99282_ribbon-seal_trajectory_20140428-20140514,ribbon-seal,20140428,20140514,507,496,17,29,17,2014-04-28,HF2014_1025,female,adult,Histriophoca fasciata,60.6615,-178.0684
+atn_144001_ribbon-seal_trajectory_20160413-20160427,ribbon-seal,20160413,20160427,513,504,16,33.5,16,2016-04-13,HF2016_1002,male,sub-adult,Histriophoca fasciata,60.1963,-177.2685
+atn_57998_ribbon-seal_trajectory_20050525-20060508,ribbon-seal,20050525,20060508,1469,1468,268,4.0,16,2005-12-05,HF2005_5898,male,sub-adult,Histriophoca fasciata,47.678,-122.134
+atn_64486_ribbon-seal_trajectory_20090601-20100426,ribbon-seal,20090601,20100426,357,356,44,7.0,16,2010-04-11,HF2009_2022,female,young-of-year,Histriophoca fasciata,60.9678,-173.4576
+atn_74634_ribbon-seal_trajectory_20090602-20100222,ribbon-seal,20090602,20100222,174,174,24,7.5,16,2010-01-24,HF2009_2024,male,young-of-year,Histriophoca fasciata,61.095,-173.697
+atn_74638_ribbon-seal_trajectory_20100510-20100605,ribbon-seal,20100510,20100605,158,158,16,11.5,16,2010-05-11,HF2010_1007,male,young-of-year,Histriophoca fasciata,49.8187,-124.2852
+atn_85876_ribbon-seal_trajectory_20090527-20100325,ribbon-seal,20090527,20100325,578,578,64,9.0,16,2009-10-22,HF2009_2009,male,sub-adult,Histriophoca fasciata,60.774,-171.1339
+atn_65931_ribbon-seal_trajectory_20070522-20080130,ribbon-seal,20070522,20080130,163,163,25,7,15,2007-05-22,HF2007_6066,male,sub-adult,Histriophoca fasciata,60.384,-176.416
+atn_74639_ribbon-seal_trajectory_20070524-20070902,ribbon-seal,20070524,20070902,148,148,24,7.0,15,2007-05-24,HF2007_6075,male,adult,Histriophoca fasciata,60.513,-176.914
+atn_85880_ribbon-seal_trajectory_20100514-20101224,ribbon-seal,20100514,20101224,261,260,34,7.5,15,2010-06-13,HF2010_2009,female,young-of-year,Histriophoca fasciata,59.4407,-177.7062
+atn_65926_ribbon-seal_trajectory_20060503-20060516,ribbon-seal,20060503,20060516,101,101,16,6.0,14,2006-05-03,HF2006_5982,female,adult,Histriophoca fasciata,59.474,-177.896
+atn_160975_ribbon-seal_trajectory_20160426-20170513,ribbon-seal,20160426,20170513,318,308,64,5.0,13,2016-05-12,HF2016_1023,female,sub-adult,Histriophoca fasciata,61.5728,179.5335
+atn_39498_ribbon-seal_trajectory_20140427-20140509,ribbon-seal,20140427,20140509,617,617,13,48,13,2014-04-27,HF2014_1018,male,sub-adult,Histriophoca fasciata,60.673,-178.1431
+atn_65924_ribbon-seal_trajectory_20060502-20060618,ribbon-seal,20060502,20060618,149,149,22,7.0,13,2006-06-07,HF2006_5978,female,adult,Histriophoca fasciata,59.6,-176.652
+atn_58000_ribbon-seal_trajectory_20050601-20060403,ribbon-seal,20050601,20060403,166,166,40,3.5,12,2006-03-08,HF2005_5880,female,pup,Histriophoca fasciata,57.265,163.327
+atn_58006_ribbon-seal_trajectory_20050602-20060220,ribbon-seal,20050602,20060220,133,133,27,4,12,2005-11-30,HF2005_5884,female,adult,Histriophoca fasciata,57.497,163.313
+atn_143966_ribbon-seal_trajectory_20160416-20160430,ribbon-seal,20160416,20160430,247,247,13,22,11,2016-04-16,HF2016_1011,female,adult,Histriophoca fasciata,60.0469,-177.4504
+atn_39499_ribbon-seal_trajectory_20140419-20140428,ribbon-seal,20140419,20140428,588,588,11,53,11,2014-04-19,HF2014_1005,female,adult,Histriophoca fasciata,60.606,-176.913
+atn_65925_ribbon-seal_trajectory_20060505-20060525,ribbon-seal,20060505,20060525,67,67,10,7.0,10,2006-05-16,HF2006_5989,female,adult,Histriophoca fasciata,60.594,-176.774
+atn_74640_ribbon-seal_trajectory_20070529-20071022,ribbon-seal,20070529,20071022,136,136,26,5.0,10,2007-05-29,HF2007_6110,female,adult,Histriophoca fasciata,60.895,-175.302
+atn_74641_ribbon-seal_trajectory_20070527-20071103,ribbon-seal,20070527,20071103,109,109,23,2,10,2007-05-27,HF2007_6102,male,sub-adult,Histriophoca fasciata,61.094,-174.201
+atn_85860_ribbon-seal_trajectory_20090604-20090801,ribbon-seal,20090604,20090801,148,148,21,4,10,2009-06-04,HF2009_2027,female,young-of-year,Histriophoca fasciata,62.004,-174.647
+atn_66928_ribbon-seal_trajectory_20140426-20140518,ribbon-seal,20140426,20140518,526,524,13,46,8,2014-04-26,HF2014_1011,female,adult,Histriophoca fasciata,60.617,-178.092
+atn_74653_ribbon-seal_trajectory_20070518-20100426,ribbon-seal,20070518,20100426,94,92,30,3.0,8,2009-05-25,HF2007_6049,female,adult,Histriophoca fasciata,58.166,-170.935
+atn_40858_ribbon-seal_trajectory_20140421-20140426,ribbon-seal,20140421,20140426,371,370,7,52,7,2014-04-21,HF2014_1008,female,sub-adult,Histriophoca fasciata,60.432,-177.918
+atn_58010_ribbon-seal_trajectory_20050607-20051213,ribbon-seal,20050607,20051213,58,58,10,5.5,7,2005-12-07,HF2005_5894,male,adult,Histriophoca fasciata,57.28,162.769
+atn_74646_ribbon-seal_trajectory_20070528-20100529,ribbon-seal,20070528,20100529,102,102,41,2,5,2008-05-05,HF2007_6103,female,adult,Histriophoca fasciata,61.234,-174.237
+atn_74650_ribbon-seal_trajectory_20070525-20080617,ribbon-seal,20070525,20080617,54,54,19,2,5,2008-06-25,HF2007_6085,female,adult,Histriophoca fasciata,60.981,-177.567
+atn_74682_ribbon-seal_trajectory_20070526-20080610,ribbon-seal,20070526,20080610,54,54,17,3,5,2008-05-17,HF2007_6090,male,adult,Histriophoca fasciata,61.461,-175.278
+atn_137506_ribbon-seal_trajectory_20140421-20140421,ribbon-seal,20140421,20140421,66,66,4,15.5,4,2014-04-25,HF2014_1008,female,sub-adult,Histriophoca fasciata,60.655,-177.986
+atn_144004_ribbon-seal_trajectory_20160421-20160424,ribbon-seal,20160421,20160424,105,105,4,24.5,4,2016-04-21,HF2016_1013,female,adult,Histriophoca fasciata,60.4374,-178.2405
+atn_144015_ribbon-seal_trajectory_20160416-20160418,ribbon-seal,20160416,20160418,58,58,4,13.5,4,2016-04-16,HF2016_1009,female,sub-adult,Histriophoca fasciata,60.051,-177.335
+atn_74645_ribbon-seal_trajectory_20070524-20070605,ribbon-seal,20070524,20070605,22,22,4,5.5,4,2007-05-29,HF2007_6075,male,adult,Histriophoca fasciata,60.483,-177.025
+atn_74647_ribbon-seal_trajectory_20070520-20080612,ribbon-seal,20070520,20080612,61,61,20,2.5,4,2007-05-29,HF2007_6056,male,adult,Histriophoca fasciata,60.248,-175.76
+atn_74648_ribbon-seal_trajectory_20070523-20080402,ribbon-seal,20070523,20080402,24,24,5,5,4,2007-05-29,HF2007_6070,female,adult,Histriophoca fasciata,60.821,-177.461
+atn_74649_ribbon-seal_trajectory_20070524-20070614,ribbon-seal,20070524,20070614,21,21,6,4.5,4,2007-05-29,HF2007_6082,male,adult,Histriophoca fasciata,60.527,-177.047
+atn_74651_ribbon-seal_trajectory_20070516-20080613,ribbon-seal,20070516,20080613,66,66,21,3,4,2008-05-29,HF2007_6047,male,sub-adult,Histriophoca fasciata,60.152,-175.112
+atn_74652_ribbon-seal_trajectory_20070523-20080502,ribbon-seal,20070523,20080502,27,27,8,2.5,4,2007-05-29,HF2007_6069,female,adult,Histriophoca fasciata,64.08,167.9
+atn_74657_ribbon-seal_trajectory_20070518-20070608,ribbon-seal,20070518,20070608,28,28,6,5.0,4,2007-05-29,HF2007_6050,female,sub-adult,Histriophoca fasciata,60.217,-174.574
+atn_74662_ribbon-seal_trajectory_20070527-20070626,ribbon-seal,20070527,20070626,33,33,7,4,4,2007-05-29,HF2007_6100,female,adult,Histriophoca fasciata,61.197,-175.076
+atn_74664_ribbon-seal_trajectory_20070518-20080621,ribbon-seal,20070518,20080621,59,59,21,3,4,2007-05-29,HF2007_6051,female,adult,Histriophoca fasciata,58.961,-173.033
+atn_74665_ribbon-seal_trajectory_20070522-20080614,ribbon-seal,20070522,20080614,40,40,14,2.5,4,2007-05-29,HF2007_6067,male,adult,Histriophoca fasciata,60.604,-174.685
+atn_74672_ribbon-seal_trajectory_20070527-20080622,ribbon-seal,20070527,20080622,58,58,21,2,4,2007-05-29,HF2007_6101,female,adult,Histriophoca fasciata,60.942,-175.63
+atn_74673_ribbon-seal_trajectory_20070510-20070611,ribbon-seal,20070510,20070611,37,37,8,4.5,4,2007-05-29,HF2007_6044,female,adult,Histriophoca fasciata,59.374,-173.127
+atn_74677_ribbon-seal_trajectory_20070523-20090522,ribbon-seal,20070523,20090522,106,106,34,3.0,4,2007-05-29,HF2007_6071,female,adult,Histriophoca fasciata,60.625,-177.137
+atn_74698_ribbon-seal_trajectory_20070522-20070605,ribbon-seal,20070522,20070605,12,12,3,4,4,2007-05-29,HF2007_6065,male,adult,Histriophoca fasciata,60.422,-176.525
+atn_83881_ribbon-seal_trajectory_20080429-20080514,ribbon-seal,20080429,20080514,52,52,11,4,4,2008-05-29,HF2008_1001,male,sub-adult,Histriophoca fasciata,59.492,-174.974
+atn_39491_ribbon-seal_trajectory_20100516-20100518,ribbon-seal,20100516,20100518,44,44,3,13,3,2010-05-16,HF2010_2011,female,adult,Histriophoca fasciata,59.2495,-177.8803
+atn_58007_ribbon-seal_trajectory_20050602-20050603,ribbon-seal,20050602,20050603,18,18,3,8,3,2005-06-02,HF2005_5888,female,pup,Histriophoca fasciata,57.264,163.513
+atn_74670_ribbon-seal_trajectory_20090609-20100607,ribbon-seal,20090609,20100607,87,86,12,5.5,3,2009-07-30,HF2009_2040,male,adult,Histriophoca fasciata,61.978,-171.556
+atn_137494_ribbon-seal_trajectory_20140426-20140426,ribbon-seal,20140426,20140426,23,23,2,11.5,2,2014-04-26,HF2014_1011,female,adult,Histriophoca fasciata,60.6317,-178.0899
+atn_137495_ribbon-seal_trajectory_20140426-20140427,ribbon-seal,20140426,20140427,55,55,2,27.5,2,2014-04-26,HF2014_1015,female,adult,Histriophoca fasciata,60.6358,-178.1188
+atn_137516_ribbon-seal_trajectory_20140420-20140420,ribbon-seal,20140420,20140420,60,60,2,30.0,2,2014-04-21,HF2014_1007,male,sub-adult,Histriophoca fasciata,60.3,-178.0422
+atn_64461_ribbon-seal_trajectory_20090607-20100524,ribbon-seal,20090607,20100524,67,66,12,6.5,2,2010-04-06,HF2009_2037,male,adult,Histriophoca fasciata,61.022,-177.961
+atn_64464_ribbon-seal_trajectory_20090531-20100506,ribbon-seal,20090531,20100506,49,49,11,5,2,2010-04-24,HF2009_2021,female,adult,Histriophoca fasciata,61.267,-174.207
+atn_64467_ribbon-seal_trajectory_20090606-20100531,ribbon-seal,20090606,20100531,62,62,12,5.0,2,2010-03-19,HF2009_1023,male,adult,Histriophoca fasciata,61.496,-174.588
+atn_64469_ribbon-seal_trajectory_20090607-20110526,ribbon-seal,20090607,20110526,155,155,20,7.5,2,2011-04-12,HF2009_1026,male,adult,Histriophoca fasciata,76.768,85.773
+atn_64471_ribbon-seal_trajectory_20090605-20100522,ribbon-seal,20090605,20100522,158,157,18,7.5,2,2010-04-06,HF2009_2030,male,adult,Histriophoca fasciata,61.725,-174.525
+atn_64476_ribbon-seal_trajectory_20090528-20100603,ribbon-seal,20090528,20100603,88,88,16,4.5,2,2010-04-24,HF2009_1009,female,adult,Histriophoca fasciata,60.578,-171.611
+atn_83912_ribbon-seal_trajectory_20090530-20100520,ribbon-seal,20090530,20100520,113,113,21,4,2,2010-03-19,HF2009_1015,female,adult,Histriophoca fasciata,61.0987,-171.166
+atn_83918_ribbon-seal_trajectory_20090606-20100308,ribbon-seal,20090606,20100308,31,31,8,4.0,2,2010-03-07,HF2009_2031,male,adult,Histriophoca fasciata,61.287,-174.151
+atn_99298_ribbon-seal_trajectory_20100517-20120530,ribbon-seal,20100517,20120530,199,199,23,7,2,2011-04-24,HF2010_2015,female,sub-adult,Histriophoca fasciata,59.746,-175.278
+atn_99300_ribbon-seal_trajectory_20100517-20110513,ribbon-seal,20100517,20110513,50,50,8,4.5,2,2011-05-12,HF2010_1012,female,sub-adult,Histriophoca fasciata,59.602,-175.592
+atn_99308_ribbon-seal_trajectory_20100517-20110607,ribbon-seal,20100517,20110607,29,28,7,2,2,2011-05-24,HF2010_1011,male,adult,Histriophoca fasciata,59.656,-175.668
+atn_137487_ribbon-seal_trajectory_20140412-20140413,ribbon-seal,20140412,20140413,17,17,1,17,1,2014-04-12,HF2014_1001,male,sub-adult,Histriophoca fasciata,60.6688,-177.9202
+atn_137500_ribbon-seal_trajectory_20140426-20140427,ribbon-seal,20140426,20140427,19,19,1,19,1,2014-04-26,HF2014_1013,female,adult,Histriophoca fasciata,60.583,-178.342
+atn_137514_ribbon-seal_trajectory_20140419-20140420,ribbon-seal,20140419,20140420,17,17,1,17,1,2014-04-19,HF2014_1005,female,adult,Histriophoca fasciata,60.6772,-177.0971
+atn_58011_ribbon-seal_trajectory_20050602-20050604,ribbon-seal,20050602,20050604,6,6,1,6,1,2005-06-03,HF2005_5886,female,adult,Histriophoca fasciata,57.326,163.17
+atn_64453_ribbon-seal_trajectory_20090606-20090612,ribbon-seal,20090606,20090612,11,11,2,5.5,1,2009-06-06,HF2009_1024,male,adult,Histriophoca fasciata,61.412,-174.61
+atn_64457_ribbon-seal_trajectory_20090603-20090613,ribbon-seal,20090603,20090613,11,11,2,5.5,1,2009-06-06,HF2009_1019,male,adult,Histriophoca fasciata,61.106,-174.24
+atn_64465_ribbon-seal_trajectory_20090602-20090607,ribbon-seal,20090602,20090607,4,4,1,4,1,2009-06-06,HF2009_2025,male,sub-adult,Histriophoca fasciata,61.053,-172.956
+atn_64472_ribbon-seal_trajectory_20090602-20090607,ribbon-seal,20090602,20090607,6,6,1,6,1,2009-06-06,HF2009_1017,male,adult,Histriophoca fasciata,61.175,-174.208
+atn_64478_ribbon-seal_trajectory_20090531-20091230,ribbon-seal,20090531,20091230,4,4,1,4,1,2010-01-01,HF2009_1016,female,sub-adult,Histriophoca fasciata,60.735,-169.956
+atn_64706_ribbon-seal_trajectory_20060427-20060520,ribbon-seal,20060427,20060520,16,16,3,6,1,2006-04-29,HF2006_5975,male,adult,Histriophoca fasciata,58.372,-171.183
+atn_64707_ribbon-seal_trajectory_20060502-20060505,ribbon-seal,20060502,20060505,3,3,1,3,1,2006-05-06,HF2006_5978,female,adult,Histriophoca fasciata,59.044,-177.23
+atn_64708_ribbon-seal_trajectory_20060503-20060527,ribbon-seal,20060503,20060527,21,21,4,6.0,1,2006-05-06,HF2006_5982,female,adult,Histriophoca fasciata,59.816,-176.765
+atn_64709_ribbon-seal_trajectory_20060502-20060511,ribbon-seal,20060502,20060511,9,9,2,4.5,1,2006-05-06,HF2006_5980,female,pup,Histriophoca fasciata,59.541,-178.397
+atn_64710_ribbon-seal_trajectory_20060503-20060520,ribbon-seal,20060503,20060520,12,12,3,2,1,2006-05-06,HF2006_5981,male,pup,Histriophoca fasciata,59.381,-178.336
+atn_64715_ribbon-seal_trajectory_20060503-20060527,ribbon-seal,20060503,20060527,16,16,4,4.5,1,2006-05-06,HF2006_5988,female,pup,Histriophoca fasciata,59.236,-177.657
+atn_64899_ribbon-seal_trajectory_20090604-20090612,ribbon-seal,20090604,20090612,10,10,2,5.0,1,2009-06-06,HF2009_2028,male,sub-adult,Histriophoca fasciata,64.542,-155.419
+atn_65922_ribbon-seal_trajectory_20060506-20060508,ribbon-seal,20060506,20060508,4,4,1,4,1,2006-05-08,HF2006_5991,female,adult,Histriophoca fasciata,57.951,-177.12
+atn_66989_ribbon-seal_trajectory_20140428-20140518,ribbon-seal,20140428,20140518,154,154,8,18.0,1,2014-04-30,HF2014_1023,male,adult,Histriophoca fasciata,61.031,-178.4371
+atn_66990_ribbon-seal_trajectory_20140428-20140501,ribbon-seal,20140428,20140501,13,13,1,13,1,2014-04-30,HF2014_1025,female,adult,Histriophoca fasciata,60.979,-177.917
+atn_67003_ribbon-seal_trajectory_20140428-20140519,ribbon-seal,20140428,20140519,112,112,5,23,1,2014-04-30,HF2014_1026,male,sub-adult,Histriophoca fasciata,61.0497,-178.2229
+atn_67026_ribbon-seal_trajectory_20140427-20141108,ribbon-seal,20140427,20141108,123,123,7,15,1,2014-04-30,HF2014_1018,male,sub-adult,Histriophoca fasciata,61.0236,-178.4727
+atn_74679_ribbon-seal_trajectory_20070523-20070613,ribbon-seal,20070523,20070613,25,25,5,6,1,2007-05-25,HF2007_6073,female,adult,Histriophoca fasciata,61.401,-176.338
+atn_74688_ribbon-seal_trajectory_20070527-20071115,ribbon-seal,20070527,20071115,18,18,4,4.5,1,2007-05-29,HF2007_6099,female,adult,Histriophoca fasciata,60.921,-175.137
+atn_74690_ribbon-seal_trajectory_20070505-20070521,ribbon-seal,20070505,20070521,16,16,4,4.0,1,2007-05-09,HF2007_6039,male,sub-adult,Histriophoca fasciata,60.527,-176.309
+atn_83902_ribbon-seal_trajectory_20090602-20100101,ribbon-seal,20090602,20100101,18,18,1,18,1,2010-01-01,HF2009_1018,male,young-of-year,Histriophoca fasciata,62.369,-179.699
+atn_83905_ribbon-seal_trajectory_20090602-20090607,ribbon-seal,20090602,20090607,7,7,1,7,1,2009-06-06,HF2009_2023,male,adult,Histriophoca fasciata,60.992,-173.328
+atn_83923_ribbon-seal_trajectory_20090604-20090609,ribbon-seal,20090604,20090609,13,12,3,3,1,2009-06-06,HF2009_1021,female,adult,Histriophoca fasciata,73.016,-107.406
+atn_99292_ribbon-seal_trajectory_20100523-20100612,ribbon-seal,20100523,20100612,19,19,4,4.0,1,2010-05-24,HF2010_2022,male,adult,Histriophoca fasciata,59.474,-175.873
+atn_99293_ribbon-seal_trajectory_20100509-20100801,ribbon-seal,20100509,20100801,49,48,5,5,1,2010-05-12,HF2010_2006,female,sub-adult,Histriophoca fasciata,59.917,-176.894
+atn_99297_ribbon-seal_trajectory_20100515-20100530,ribbon-seal,20100515,20100530,13,13,2,6.5,1,2010-05-24,HF2010_1009,female,adult,Histriophoca fasciata,58.517,165.721
+atn_99299_ribbon-seal_trajectory_20100505-20100605,ribbon-seal,20100505,20100605,39,39,6,5.0,1,2010-05-06,HF2010_2000,female,sub-adult,Histriophoca fasciata,60.606,-176.315
+atn_99301_ribbon-seal_trajectory_20100523-20110201,ribbon-seal,20100523,20110201,33,32,4,7.5,1,2010-05-24,HF2010_1017,female,sub-adult,Histriophoca fasciata,59.227,-176.01
+atn_99306_ribbon-seal_trajectory_20100523-20100530,ribbon-seal,20100523,20100530,8,8,2,4.0,1,2010-05-24,HF2010_2023,female,adult,Histriophoca fasciata,59.213,-175.734
+atn_99309_ribbon-seal_trajectory_20100514-20101215,ribbon-seal,20100514,20101215,28,28,4,5.0,1,2010-05-18,HF2010_2010,male,sub-adult,Histriophoca fasciata,59.397,-177.818
+atn_99312_ribbon-seal_trajectory_20100516-20100718,ribbon-seal,20100516,20100718,53,53,6,8.0,1,2010-05-18,HF2010_2011,female,adult,Histriophoca fasciata,59.177,-177.691
+atn_85568_short-finned-pilot-whale_trajectory_20080705-20080802,short-finned-pilot-whale,20080705,20080802,397,397,29,14,29,2008-07-05,HIGm0471,female,adult,Globicephala macrorhynchus,19.425,-155.96
+atn_37515_spotted-seal_trajectory_20100522-20110423,spotted-seal,20100522,20110423,7589,7583,337,22,337,2010-05-22,PL2010_2021,male,sub-adult,Phoca largha,59.1311,-176.1783
+atn_85878_spotted-seal_trajectory_20090608-20100320,spotted-seal,20090608,20100320,5689,5687,279,20,286,2009-06-08,PL2009_2038,female,sub-adult,Phoca largha,64.4524,-157.6348
+atn_64488_spotted-seal_trajectory_20090606-20100310,spotted-seal,20090606,20100310,4567,4566,277,17,278,2009-06-06,PL2009_1025,male,sub-adult,Phoca largha,61.3856,-174.3621
+atn_66973_spotted-seal_trajectory_20140427-20141222,spotted-seal,20140427,20141222,6857,6841,238,28.0,241,2014-04-27,PL2014_1017,male,young-of-year,Phoca largha,60.6701,-178.0947
+atn_57999_spotted-seal_trajectory_20050925-20060521,spotted-seal,20050925,20060521,4632,4632,239,19,239,2005-09-25,PL2005_5966,female,pup,Phoca largha,66.865,-162.782
+atn_85857_spotted-seal_trajectory_20090607-20100130,spotted-seal,20090607,20100130,4932,4931,228,22.0,228,2009-06-07,PL2009_2034,female,sub-adult,Phoca largha,61.383,-174.338
+atn_66978_spotted-seal_trajectory_20140429-20141201,spotted-seal,20140429,20141201,7325,7312,219,30,219,2014-04-29,PL2014_1027,male,young-of-year,Phoca largha,61.0111,-177.5817
+atn_85871_spotted-seal_trajectory_20090523-20100228,spotted-seal,20090523,20100228,4134,4121,268,14.0,209,2009-08-03,PL2009_2006,female,young-of-year,Phoca largha,62.2985,-174.883
+atn_85864_spotted-seal_trajectory_20090519-20091216,spotted-seal,20090519,20091216,3781,3778,200,19.0,201,2009-05-19,PL2009_2003,male,young-of-year,Phoca largha,61.1302,-173.8805
+atn_85859_spotted-seal_trajectory_20090531-20100201,spotted-seal,20090531,20100201,2504,2503,228,11.0,185,2009-05-31,PL2009_2020,male,sub-adult,Phoca largha,72.7784,-97.4485
+atn_39482_spotted-seal_trajectory_20140427-20141022,spotted-seal,20140427,20141022,4984,4977,174,26.0,179,2014-04-27,PL2014_1019,male,young-of-year,Phoca largha,60.6502,-178.1183
+atn_74635_spotted-seal_trajectory_20090523-20091028,spotted-seal,20090523,20091028,1996,1995,156,12.0,159,2009-05-23,PL2009_2005,female,young-of-year,Phoca largha,62.3204,-174.847
+atn_58014_spotted-seal_trajectory_20050929-20060329,spotted-seal,20050929,20060329,1971,1971,158,12.0,157,2005-10-25,PL2005_5971,male,adult,Phoca largha,66.904,-163.316
+atn_37909_spotted-seal_trajectory_20140427-20140921,spotted-seal,20140427,20140921,4396,4394,148,27.5,148,2014-04-27,PL2014_1020,female,young-of-year,Phoca largha,60.6527,-178.1069
+atn_64485_spotted-seal_trajectory_20090603-20091023,spotted-seal,20090603,20091023,2889,2888,143,21,143,2009-06-03,PL2009_1020,male,young-of-year,Phoca largha,61.2097,-174.2135
+atn_74637_spotted-seal_trajectory_20100506-20110410,spotted-seal,20100506,20110410,5477,5475,283,19,131,2010-05-08,PL2010_1003,female,young-of-year,Phoca largha,60.8196,-177.5755
+atn_74631_spotted-seal_trajectory_20090606-20100504,spotted-seal,20090606,20100504,2805,2804,256,10.0,120,2010-01-04,PL2009_2033,female,young-of-year,Phoca largha,61.3893,-174.2245
+atn_85855_spotted-seal_trajectory_20100508-20101031,spotted-seal,20100508,20101031,2743,2743,168,17.0,117,2010-05-09,PL2010_2005,female,young-of-year,Phoca largha,59.7672,-175.6938
+atn_85867_spotted-seal_trajectory_20090609-20090929,spotted-seal,20090609,20090929,1164,1162,90,11.0,103,2009-06-09,PL2009_2039,male,young-of-year,Phoca largha,62.0024,-170.997
+atn_85858_spotted-seal_trajectory_20100505-20110214,spotted-seal,20100505,20110214,4459,4456,238,19.0,98,2010-05-05,PL2010_1002,female,young-of-year,Phoca largha,60.4721,-177.421
+atn_85869_spotted-seal_trajectory_20100506-20110108,spotted-seal,20100506,20110108,3842,3842,228,16.0,92,2010-05-06,PL2010_2004,female,young-of-year,Phoca largha,60.5492,-177.4523
+atn_85862_spotted-seal_trajectory_20090519-20090810,spotted-seal,20090519,20090810,1282,1281,84,16.0,84,2009-05-19,PL2009_2004,female,young-of-year,Phoca largha,61.129,-173.83
+atn_58001_spotted-seal_trajectory_20050926-20051215,spotted-seal,20050926,20051215,1907,1907,82,24.5,82,2005-09-26,PL2005_5967,female,pup,Phoca largha,66.877,-162.632
+atn_85877_spotted-seal_trajectory_20100506-20100626,spotted-seal,20100506,20100626,1649,1648,82,21.0,82,2010-05-06,PL2010_2002,male,young-of-year,Phoca largha,60.559,-177.389
+atn_85875_spotted-seal_trajectory_20090531-20090921,spotted-seal,20090531,20090921,908,907,91,10,79,2009-05-31,PL2009_2019,male,sub-adult,Phoca largha,60.5439,-171.6185
+atn_74644_spotted-seal_trajectory_20070507-20080303,spotted-seal,20070507,20080303,1712,1712,216,8.0,77,2007-12-20,PL2007_6040,male,young-of-year,Phoca largha,58.325,-171.301
+atn_58002_spotted-seal_trajectory_20050926-20051223,spotted-seal,20050926,20051223,1627,1627,81,20,74,2005-09-26,PL2005_5968,female,pup,Phoca largha,47.679,-122.135
+atn_174787_spotted-seal_trajectory_20180410-20180610,spotted-seal,20180410,20180610,1841,1827,130,12.0,73,2018-07-09,PL2018_1002,female,adult,Phoca largha,62.5173,-169.3325
+atn_137490_spotted-seal_trajectory_20160414-20160414,spotted-seal,20160414,20160414,267,215,63,4,70,2016-04-06,PL2016_1004,female,adult,Phoca largha,52.0281,-174.7254
+atn_160966_spotted-seal_trajectory_20160423-20170120,spotted-seal,20160423,20170120,342,342,73,4,53,2016-04-23,PL2016_1016,female,adult,Phoca largha,60.5092,-177.1762
+atn_74633_spotted-seal_trajectory_20090518-20090731,spotted-seal,20090518,20090731,824,824,70,12.0,50,2009-06-13,PL2009_2002,female,young-of-year,Phoca largha,64.3265,-145.944
+atn_174785_spotted-seal_trajectory_20180420-20180605,spotted-seal,20180420,20180605,2318,2318,49,52,49,2018-04-20,PL2018_1027,female,adult,Phoca largha,63.9763,-166.0152
+atn_38549_spotted-seal_trajectory_20140429-20140613,spotted-seal,20140429,20140613,2881,2881,47,65,47,2014-04-29,PL2014_1028,female,adult,Phoca largha,61.002,-177.44
+atn_65932_spotted-seal_trajectory_20060506-20060620,spotted-seal,20060506,20060620,754,754,46,16.0,46,2006-05-06,PL2006_5990,female,pup,Phoca largha,59.53,-177.682
+atn_137497_spotted-seal_trajectory_20160412-20170721,spotted-seal,20160412,20170721,484,475,134,3.0,42,2016-05-09,PL2016_1001,male,adult,Phoca largha,61.1391,179.5029
+atn_174790_spotted-seal_trajectory_20180418-20180527,spotted-seal,20180418,20180527,1308,1308,41,32,41,2018-04-18,PL2018_1016,female,adult,Phoca largha,63.6222,-165.0651
+atn_85866_spotted-seal_trajectory_20090529-20090704,spotted-seal,20090529,20090704,529,526,33,17,37,2009-05-29,PL2009_2016,male,sub-adult,Phoca largha,60.856,-172.227
+atn_174805_spotted-seal_trajectory_20180420-20180523,spotted-seal,20180420,20180523,1495,1495,36,42.0,36,2018-04-20,PL2018_1022,female,adult,Phoca largha,63.9871,-165.9781
+atn_143947_spotted-seal_trajectory_20160414-20160623,spotted-seal,20160414,20160623,139,139,35,4,32,2016-05-12,PL2016_1003,male,adult,Phoca largha,60.1132,-178.3344
+atn_160977_spotted-seal_trajectory_20160425-20161009,spotted-seal,20160425,20161009,250,222,69,4,30,2016-06-05,PL2016_1021,female,adult,Phoca largha,60.4489,-177.8503
+atn_174786_spotted-seal_trajectory_20180414-20180511,spotted-seal,20180414,20180511,943,943,30,30.5,30,2018-04-14,PL2018_1009,female,adult,Phoca largha,63.5705,-166.3513
+atn_58003_spotted-seal_trajectory_20050928-20060428,spotted-seal,20050928,20060428,514,514,35,14,28,2006-04-01,PL2005_5969,male,adult,Phoca largha,66.855,-162.899
+atn_144009_spotted-seal_trajectory_20160414-20160510,spotted-seal,20160414,20160510,616,616,27,21,27,2016-04-15,PL2016_1004,female,adult,Phoca largha,60.1373,-177.4857
+atn_143991_spotted-seal_trajectory_20160415-20160509,spotted-seal,20160415,20160509,559,559,26,20.5,26,2016-04-15,PL2016_1007,female,adult,Phoca largha,60.172,-177.0864
+atn_143994_spotted-seal_trajectory_20160423-20160516,spotted-seal,20160423,20160516,574,574,25,22,25,2016-04-23,PL2016_1016,female,adult,Phoca largha,60.5157,-177.1447
+atn_160956_spotted-seal_trajectory_20160415-20160622,spotted-seal,20160415,20160622,241,238,50,5.0,25,2016-05-11,PL2016_1007,female,adult,Phoca largha,60.0963,-177.2557
+atn_74642_spotted-seal_trajectory_20070508-20071123,spotted-seal,20070508,20071123,367,367,92,3.0,22,2007-07-07,PL2007_6042,male,young-of-year,Phoca largha,58.661,-169.097
+atn_160951_spotted-seal_trajectory_20160817-20170828,spotted-seal,20160817,20170828,518,515,116,4.0,21,2017-05-07,PL2016_9003,male,adult,Phoca largha,77.1741,-123.887
+atn_141929_spotted-seal_trajectory_20160425-20160514,spotted-seal,20160425,20160514,480,480,20,21.0,20,2016-04-25,PL2016_1021,female,adult,Phoca largha,60.454,-177.88
+atn_62755_spotted-seal_trajectory_20060424-20060506,spotted-seal,20060424,20060506,45,45,14,3.0,15,2008-02-12,PL2006_5974,male,pup,Phoca largha,57.924,-170.315
+atn_137491_spotted-seal_trajectory_20180418-20180526,spotted-seal,20180418,20180526,107,103,17,6,14,2018-05-13,PL2018_1016,female,adult,Phoca largha,63.6222,-165.0651
+atn_143956_spotted-seal_trajectory_20180410-20180901,spotted-seal,20180410,20180901,315,312,54,4.5,14,2018-07-02,PL2018_1002,female,adult,Phoca largha,62.5165,-169.3289
+atn_164869_spotted-seal_trajectory_20180420-20180514,spotted-seal,20180420,20180514,47,47,10,5.0,14,2018-04-20,PL2018_1027,female,adult,Phoca largha,63.9763,-166.0152
+atn_174821_spotted-seal_trajectory_20180420-20180618,spotted-seal,20180420,20180618,164,161,32,5.0,14,2018-06-05,PL2018_1022,female,adult,Phoca largha,63.9915,-165.9456
+atn_65933_spotted-seal_trajectory_20060427-20060511,spotted-seal,20060427,20060511,153,153,14,11.0,14,2006-04-28,PL2006_5976,female,yearling,Phoca largha,58.627,-171.246
+atn_160960_spotted-seal_trajectory_20160817-20170729,spotted-seal,20160817,20170729,470,465,94,5.0,13,2017-05-31,PL2016_9002,female,adult,Phoca largha,70.2868,-161.305
+atn_62756_spotted-seal_trajectory_20060427-20060513,spotted-seal,20060427,20060513,44,44,13,3,12,2008-02-15,PL2006_5976,female,yearling,Phoca largha,47.672,-122.14
+atn_174822_spotted-seal_trajectory_20180414-20181103,spotted-seal,20180414,20181103,263,261,62,4.0,11,2018-09-07,PL2018_1009,female,adult,Phoca largha,63.5062,-166.3052
+atn_143979_spotted-seal_trajectory_20160414-20160422,spotted-seal,20160414,20160422,205,205,10,21.0,10,2016-04-14,PL2016_1003,male,adult,Phoca largha,60.2291,-177.2551
+atn_144006_spotted-seal_trajectory_20160412-20160420,spotted-seal,20160412,20160420,201,201,10,20.5,10,2016-04-12,PL2016_1001,male,adult,Phoca largha,60.1545,-177.764
+atn_137495_spotted-seal_trajectory_20170809-20180607,spotted-seal,20170809,20180607,362,362,55,5,9,2018-05-22,PL2017_9001,female,young-of-year,Phoca largha,64.5369,-163.0331
+atn_160954_spotted-seal_trajectory_20160814-20161219,spotted-seal,20160814,20161219,94,94,22,4.0,8,2016-10-11,PL2016_9001,male,yearling,Phoca largha,70.9812,-155.7735
+atn_160957_spotted-seal_trajectory_20170816-20171125,spotted-seal,20170816,20171125,79,79,16,4.0,6,2017-10-31,PL2017_9003,female,yearling,Phoca largha,70.3278,-151.2138
+atn_74655_spotted-seal_trajectory_20070526-20080619,spotted-seal,20070526,20080619,58,58,22,2.0,5,2008-05-17,PL2007_6091,male,adult,Phoca largha,61.164,-174.465
+atn_74674_spotted-seal_trajectory_20070521-20090601,spotted-seal,20070521,20090601,80,79,35,2,5,2008-05-17,PL2007_6064,female,sub-adult,Phoca largha,60.336,-175.046
+atn_160972_spotted-seal_trajectory_20170816-20171121,spotted-seal,20170816,20171121,92,92,14,4.5,4,2017-08-23,PL2017_9002,male,sub-adult,Phoca largha,70.3641,-151.2946
+atn_74654_spotted-seal_trajectory_20070520-20070713,spotted-seal,20070520,20070713,24,24,5,4,4,2007-05-29,PL2007_6055,female,sub-adult,Phoca largha,60.355,-175.272
+atn_74656_spotted-seal_trajectory_20070524-20070613,spotted-seal,20070524,20070613,22,22,6,4.0,4,2007-05-29,PL2007_6081,female,adult,Phoca largha,60.469,-176.994
+atn_74658_spotted-seal_trajectory_20070520-20070613,spotted-seal,20070520,20070613,24,24,7,3,4,2007-05-29,PL2007_6061,male,sub-adult,Phoca largha,60.324,-175.375
+atn_74689_spotted-seal_trajectory_20070507-20070901,spotted-seal,20070507,20070901,28,28,9,3,4,2007-05-29,PL2007_6041,male,sub-adult,Phoca largha,58.643,-170.809
+atn_74693_spotted-seal_trajectory_20070526-20080301,spotted-seal,20070526,20080301,26,26,9,3,4,2007-05-29,PL2007_6097,male,adult,Phoca largha,47.677,-122.135
+atn_74681_spotted-seal_trajectory_20070424-20070701,spotted-seal,20070424,20070701,46,46,11,4,3,2007-04-29,PL2007_6037,female,adult,Phoca largha,59.55,-171.089
+atn_64455_spotted-seal_trajectory_20090517-20100430,spotted-seal,20090517,20100430,74,74,11,5,2,2010-04-30,PL2009_1001,female,adult,Phoca largha,59.396,-171.491
+atn_99295_spotted-seal_trajectory_20100523-20110730,spotted-seal,20100523,20110730,169,167,22,8.0,2,2011-06-12,PL2010_1018,male,adult,Phoca largha,55.607,162.817
+atn_64451_spotted-seal_trajectory_20090518-20090612,spotted-seal,20090518,20090612,21,21,4,4.5,1,2009-05-24,PL2009_2001,male,adult,Phoca largha,61.097,-170.938
+atn_64452_spotted-seal_trajectory_20090528-20090612,spotted-seal,20090528,20090612,19,19,3,7,1,2009-05-30,PL2009_1011,male,sub-adult,Phoca largha,60.933,-171.21
+atn_64460_spotted-seal_trajectory_20090518-20090618,spotted-seal,20090518,20090618,22,22,5,4,1,2009-05-18,PL2009_1002,female,sub-adult,Phoca largha,59.452,-171.467
+atn_64463_spotted-seal_trajectory_20090528-20090620,spotted-seal,20090528,20090620,13,13,2,6.5,1,2009-06-18,PL2009_2010,female,adult,Phoca largha,65.716,-168.154
+atn_64473_spotted-seal_trajectory_20090518-20090618,spotted-seal,20090518,20090618,31,31,6,5.5,1,2009-05-18,PL2009_1003,female,sub-adult,Phoca largha,59.445,-171.054
+atn_64477_spotted-seal_trajectory_20090528-20100422,spotted-seal,20090528,20100422,11,11,3,2,1,2009-05-30,PL2009_2011,female,adult,Phoca largha,61.213,-170.97
+atn_64712_spotted-seal_trajectory_20060503-20060506,spotted-seal,20060503,20060506,6,6,2,3.0,1,2006-01-24,PL2006_5984,male,pup,Phoca largha,47.677,-122.134
+atn_64713_spotted-seal_trajectory_20060503-20060518,spotted-seal,20060503,20060518,5,5,1,5,1,2006-05-20,PL2006_5987,male,pup,Phoca largha,60.987,-176.334
+atn_64714_spotted-seal_trajectory_20060501-20060513,spotted-seal,20060501,20060513,4,4,1,4,1,2006-05-06,PL2006_5977,male,pup,Phoca largha,58.648,-174.297
+atn_64717_spotted-seal_trajectory_20060503-20060516,spotted-seal,20060503,20060516,11,11,2,5.5,1,2006-05-06,PL2006_5986,male,pup,Phoca largha,59.062,-177.444
+atn_67000_spotted-seal_trajectory_20140429-20140721,spotted-seal,20140429,20140721,148,148,7,17,1,2014-05-18,PL2014_1028,female,adult,Phoca largha,62.504,-166.33
+atn_74666_spotted-seal_trajectory_20070524-20070629,spotted-seal,20070524,20070629,9,9,2,4.5,1,2007-05-25,PL2007_6078,male,sub-adult,Phoca largha,60.461,-177.016
+atn_74685_spotted-seal_trajectory_20070424-20070625,spotted-seal,20070424,20070625,12,12,6,2.0,1,2007-05-21,PL2007_6038,male,adult,Phoca largha,61.666,-166.421
+atn_83885_spotted-seal_trajectory_20090606-20100612,spotted-seal,20090606,20100612,178,177,22,9.0,1,2009-08-15,PL2009_1025,male,sub-adult,Phoca largha,67.003,-174.73
+atn_83901_spotted-seal_trajectory_20090531-20090707,spotted-seal,20090531,20090707,7,7,2,3.5,1,2009-06-06,PL2009_2020,male,sub-adult,Phoca largha,61.834,-168.801
+atn_83908_spotted-seal_trajectory_20090414-20100507,spotted-seal,20090414,20100507,16,15,8,1.5,1,2009-06-06,PL2009_9024,female,adult,Phoca largha,64.499,-129.984
+atn_83913_spotted-seal_trajectory_20090606-20090902,spotted-seal,20090606,20090902,25,25,5,5,1,2009-06-12,PL2009_2032,male,adult,Phoca largha,61.551,-174.132
+atn_83916_spotted-seal_trajectory_20090529-20090707,spotted-seal,20090529,20090707,6,6,2,3.0,1,2009-05-30,PL2009_2014,female,sub-adult,Phoca largha,60.969,-171.208
+atn_83922_spotted-seal_trajectory_20090414-20120528,spotted-seal,20090414,20120528,54,54,23,2,1,2009-06-24,PL2009_9027,female,adult,Phoca largha,52.013,158.262
+atn_83926_spotted-seal_trajectory_20090414-20100512,spotted-seal,20090414,20100512,21,21,10,1.5,1,2009-05-06,PL2009_9026,female,adult,Phoca largha,51.577,157.52
+atn_99288_spotted-seal_trajectory_20100522-20100901,spotted-seal,20100522,20100901,27,27,7,4,1,2010-05-24,PL2010_2020,female,adult,Phoca largha,59.625,-175.63
+atn_99305_spotted-seal_trajectory_20100522-20100730,spotted-seal,20100522,20100730,55,55,6,9.0,1,2010-05-24,PL2010_2021,male,sub-adult,Phoca largha,59.419,-176.305
