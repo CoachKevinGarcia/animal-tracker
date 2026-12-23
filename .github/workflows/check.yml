@@ -1,0 +1,18 @@
+name: check
+on:
+  push:
+    paths: [".github/workflows/check.yml"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/11/846/563" \
+            "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/12/1654/1150" \
+            "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/12/1640/1205" \
+            "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/8/108/70" \
+            "https://api.open-meteo.com/v1/forecast?latitude=24.7&longitude=-80.9&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max&start_date=2026-12-22&end_date=2026-12-22&timezone=auto&temperature_unit=fahrenheit&wind_speed_unit=mph" \
+            "https://archive-api.open-meteo.com/v1/archive?latitude=66.5&longitude=-162.7&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max&start_date=2009-06-24&end_date=2009-06-24&timezone=auto&temperature_unit=fahrenheit&wind_speed_unit=mph"; do
+            echo "== $u"; curl -s -m 40 -o /tmp/o -w "status=%{http_code} type=%{content_type} bytes=%{size_download}\n" -H "Origin: https://coachkevingarcia.github.io" -D /tmp/h "$u"; grep -i "access-control-allow-origin" /tmp/h || echo "no CORS header"; case "$u" in *open-meteo*) head -c 700 /tmp/o; echo;; esac
+          done
