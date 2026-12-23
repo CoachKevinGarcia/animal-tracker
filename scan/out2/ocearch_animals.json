@@ -1,0 +1,8128 @@
+[
+{
+"id": 3665775,
+"name": "Pesto",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2026-12-23T18:18:30.700000Z",
+"zping": "2026-12-23T17:27:16.213000+00:00",
+"lonlat": [
+-80.94215,
+24.69568
+],
+"length": "3 ft. 10 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 544541,
+"name": "Breton",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-23T18:12:39.519000Z",
+"zping": "2026-12-23T17:27:47.173000+00:00",
+"lonlat": [
+-74.19307,
+34.16859
+],
+"length": "13 ft 3 in.",
+"weight": "1,437 lbs",
+"gender": "Male",
+"tagged": "Scatarie Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 3552505,
+"name": "Priscilla",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2026-12-23T17:03:52.848000Z",
+"zping": "2026-12-23T15:26:33.369000+00:00",
+"lonlat": [
+-79.67154,
+32.7695
+],
+"length": "5 ft. 7 in.",
+"weight": "840 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 3958440,
+"name": "JTS#2",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2026-12-23T16:32:38.535000Z",
+"zping": "2026-12-23T18:27:45.903000+00:00",
+"lonlat": [
+55.00679,
+-22.17472
+],
+"length": "6 ft. 8 in.",
+"weight": "95 lbs.",
+"gender": "Male",
+"tagged": "Saint Gilles (Reunion Island)",
+"stage": "Juvenile"
+},
+{
+"id": 3551617,
+"name": "Tupelo",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2026-12-23T12:51:39.010000Z",
+"zping": "2026-12-23T11:22:55.490000+00:00",
+"lonlat": [
+-75.30539,
+36.21876
+],
+"length": "4 ft. 11 in.",
+"weight": "630 lbs.",
+"gender": "Female",
+"tagged": "Jupiter Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 3552504,
+"name": "Tallulah",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2026-12-23T08:10:36.346000Z",
+"zping": "2026-12-23T06:09:10.820000+00:00",
+"lonlat": [
+-70.20338,
+29.02661
+],
+"length": "5 ft. 3 in.",
+"weight": "990 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2789925,
+"name": "Jason",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-23T03:15:17Z",
+"zping": "2026-12-19T10:34:32+00:00",
+"lonlat": [
+-83.58814,
+26.44848
+],
+"length": "9 ft. 4 in.",
+"weight": "510 lbs.",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 3922015,
+"name": "Hopper",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-23T01:37:11.478000Z",
+"zping": "2026-12-22T10:44:49.910000+00:00",
+"lonlat": [
+-75.72524,
+34.95905
+],
+"length": "7 ft. 7 in.",
+"weight": "203 lbs.",
+"gender": "Male",
+"tagged": "Near Topsail, North Carolina",
+"stage": "Juvenile"
+},
+{
+"id": 2886165,
+"name": "Cross",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-22T14:17:01Z",
+"zping": "2026-12-18T08:43:46+00:00",
+"lonlat": [
+-78.04747,
+33.21655
+],
+"length": "9 ft. 1 in.",
+"weight": "377",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 2548468,
+"name": "Mira",
+"species": "Dusky Shark (Carcharhinus obscurus)",
+"cat": "Sharks",
+"last_move": "2026-12-20T17:46:02.539000Z",
+"zping": "2026-12-20T14:27:43.325000+00:00",
+"lonlat": [
+-86.12455,
+29.44555
+],
+"length": "9 ft. 8 in.",
+"weight": "327 lbs.",
+"gender": "Female",
+"tagged": "Jacksonville, FL",
+"stage": "Adult"
+},
+{
+"id": 3958202,
+"name": "Beau",
+"species": "Dusky Shark (Carcharhinus obscurus)",
+"cat": "Sharks",
+"last_move": "2026-12-19T20:19:21.200000Z",
+"zping": "",
+"lonlat": [
+-76.28651,
+34.22199
+],
+"length": "10 ft. 5 in.",
+"weight": "353 lbs.",
+"gender": "Male",
+"tagged": "Off Topsail Beach, North Carolina",
+"stage": "Adult"
+},
+{
+"id": 3921771,
+"name": "Anne",
+"species": "Sand Tiger Shark (Carcharias taurus)",
+"cat": "Sharks",
+"last_move": "2026-12-19T11:16:14.696000Z",
+"zping": "2026-12-22T12:10:27.911000+00:00",
+"lonlat": [
+-76.42295,
+34.72251
+],
+"length": "8 ft. 10 in.",
+"weight": "227 lbs.",
+"gender": "Female",
+"tagged": "Off Atlantic Beach, North Carolina",
+"stage": "Adult"
+},
+{
+"id": 2884021,
+"name": "Ripple",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-18T21:32:40Z",
+"zping": "2026-12-08T06:52:13+00:00",
+"lonlat": [
+-77.38777,
+33.96737
+],
+"length": "11 ft. 6 in.",
+"weight": "778 lbs.",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 2344847,
+"name": "Contender",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-18T18:36:25.540000Z",
+"zping": "2026-12-18T16:47:59.411000+00:00",
+"lonlat": [
+-79.86806,
+31.24851
+],
+"length": "13 ft. 9 in.",
+"weight": "1653 lbs.",
+"gender": "Male",
+"tagged": "Offshore of FL/GA border",
+"stage": "Adult"
+},
+{
+"id": 2790722,
+"name": "Baker",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-18T17:11:35.463000Z",
+"zping": "2026-12-22T18:22:24.058000+00:00",
+"lonlat": [
+-79.03172,
+32.20763
+],
+"length": "12 ft. 10 in.",
+"weight": "1,429 lbs",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 2886164,
+"name": "Ernst",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-18T11:07:11Z",
+"zping": "2026-12-07T02:09:30+00:00",
+"lonlat": [
+-87.07947,
+30.17168
+],
+"length": "12 ft.",
+"weight": "1,009 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 3470603,
+"name": "To\u00f1o",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2026-12-17T22:45:02.202000Z",
+"zping": "2026-12-16T22:48:53.075000+00:00",
+"lonlat": [
+-86.74474,
+21.43152
+],
+"length": "9 ft. 4 in.",
+"weight": "265 lbs.",
+"gender": "Male",
+"tagged": "East of Isla Mujeres",
+"stage": "Adult"
+},
+{
+"id": 1480119,
+"name": "Ormond",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-16T11:33:34.946000Z",
+"zping": "2026-12-16T08:38:48.868000+00:00",
+"lonlat": [
+-77.74375,
+33.83486
+],
+"length": "9 ft. 11 in.",
+"weight": "637 lbs.",
+"gender": "Male",
+"tagged": "St. Simon's Island, GA",
+"stage": "Sub-Adult"
+},
+{
+"id": 1561937,
+"name": "Penny",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-15T20:21:36.916000Z",
+"zping": "2026-12-23T16:38:37.953000+00:00",
+"lonlat": [
+-79.9369,
+31.37881
+],
+"length": "10 ft. 3 in.",
+"weight": "522 lbs.",
+"gender": "Female",
+"tagged": "Off Ocracoke, North Carolina",
+"stage": "Juvenile"
+},
+{
+"id": 2812382,
+"name": "Cayo",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-15T06:30:55Z",
+"zping": "2026-12-22T20:26:27+00:00",
+"lonlat": [
+-76.63088,
+34.06541
+],
+"length": "10 ft. 3 in.",
+"weight": "689 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 2883372,
+"name": "Webster",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-14T09:58:03Z",
+"zping": "2026-12-22T10:55:58+00:00",
+"lonlat": [
+-80.62721,
+31.42462
+],
+"length": "12 ft. 2 in.",
+"weight": "1008 lbs",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 2885826,
+"name": "Goodall",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-14T09:57:58Z",
+"zping": "2026-12-13T18:26:49+00:00",
+"lonlat": [
+-81.20444,
+30.07573
+],
+"length": "13 ft. 1 in.",
+"weight": "1,393 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 3922016,
+"name": "Topper",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-14T06:31:28.141000Z",
+"zping": "2026-12-23T03:12:45.257000+00:00",
+"lonlat": [
+-77.53543,
+34.0035
+],
+"length": "9 ft. 1 in.",
+"weight": "387 lbs.",
+"gender": "Male",
+"tagged": "Near Topsail, North Carolina",
+"stage": "Juvenile"
+},
+{
+"id": 3922394,
+"name": "Magnus",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-10T17:25:54.123000Z",
+"zping": "2026-12-13T17:21:45.540000+00:00",
+"lonlat": [
+-78.1381,
+33.17272
+],
+"length": "15 ft. 11 in.",
+"weight": "2,215 lbs.",
+"gender": "Male",
+"tagged": "10 miles off Surf City, North Carolina",
+"stage": "Adult"
+},
+{
+"id": 3920277,
+"name": "JTS#1",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2026-12-09T20:23:34.241000Z",
+"zping": "2026-12-09T01:21:38.961000+00:00",
+"lonlat": [
+55.19056,
+-20.99334
+],
+"length": "6 ft. 11 in.",
+"weight": "97 lbs.",
+"gender": "Female",
+"tagged": "Saint Gilles (Reunion Island)",
+"stage": "Juvenile"
+},
+{
+"id": 3923413,
+"name": "Rain",
+"species": "Sand Tiger Shark (Carcharias taurus)",
+"cat": "Sharks",
+"last_move": "2026-12-09T03:08:26.695000Z",
+"zping": "2026-12-10T09:13:37.441000+00:00",
+"lonlat": [
+-77.36408,
+34.0732
+],
+"length": "8 ft. 8 in.",
+"weight": "267 lbs.",
+"gender": "Female",
+"tagged": "Off Ocean City Beach, North Carolina",
+"stage": "Adult"
+},
+{
+"id": 2885995,
+"name": "Nori",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-07T16:28:12Z",
+"zping": "2026-12-15T04:47:46+00:00",
+"lonlat": [
+-78.93857,
+32.63371
+],
+"length": "8 ft. 10 in.",
+"weight": "423 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 2803818,
+"name": "Percy",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-07T10:25:26Z",
+"zping": "2026-12-11T10:12:04+00:00",
+"lonlat": [
+-75.73589,
+35.0182
+],
+"length": "9 ft. 9 in.",
+"weight": "432 lbs.",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 2881663,
+"name": "Brookes",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-07T10:24:44Z",
+"zping": "2026-12-21T09:37:12+00:00",
+"lonlat": [
+-77.973,
+33.41383
+],
+"length": "8 ft. 10 in.",
+"weight": "456 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 2886160,
+"name": "Brass Bed",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-12-07T09:45:08Z",
+"zping": "2026-11-25T15:15:33+00:00",
+"lonlat": [
+-79.46327,
+32.71573
+],
+"length": "9 ft. 2 in.",
+"weight": "433 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 2790721,
+"name": "Bella",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-11-27T09:04:50Z",
+"zping": "2026-12-18T17:55:07+00:00",
+"lonlat": [
+-75.37117,
+35.96524
+],
+"length": "10 ft. 2 in.",
+"weight": "729 lbs.",
+"gender": "Female",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 3665866,
+"name": "Elsa",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2026-11-14T21:27:34.624000Z",
+"zping": "2026-11-14T21:27:34.624000+00:00",
+"lonlat": [
+-80.13866,
+27.70442
+],
+"length": "3 ft.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 3800603,
+"name": "Theresa",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2026-11-01T00:07:19.352000Z",
+"zping": "2026-12-02T08:06:21.461000+00:00",
+"lonlat": [
+-97.14182,
+23.66374
+],
+"length": "27 ft. 11 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Isla Mujeres, Mexico",
+"stage": "Adult"
+},
+{
+"id": 3665757,
+"name": "Brie",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2026-09-29T13:49:48.621000Z",
+"zping": "2026-11-28T02:07:24.231000+00:00",
+"lonlat": [
+-81.88276,
+24.46733
+],
+"length": "3 ft. 9 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 867210,
+"name": "Bob",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-08-10T01:31:31Z",
+"zping": "2026-12-23T03:26:08.726000+00:00",
+"lonlat": [
+-65.94765,
+43.61982
+],
+"length": "13 ft. 4 in.",
+"weight": "1,308 lbs.",
+"gender": "Male",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 3665776,
+"name": "Parm",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2026-08-08T10:53:54.512000Z",
+"zping": "2026-08-01T01:00:27.679000+00:00",
+"lonlat": [
+-80.67089,
+24.87303
+],
+"length": "3 ft. 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2794989,
+"name": "Quint",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-08-06T15:09:54Z",
+"zping": "2026-12-16T14:27:10+00:00",
+"lonlat": [
+-58.16777,
+50.93888
+],
+"length": "9 ft. 8 in.",
+"weight": "587 lbs.",
+"gender": "Male",
+"tagged": "Mahone Bay, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 3467308,
+"name": "LYS",
+"species": "Great Hammerhead (Sphyrna mokarran)",
+"cat": "Sharks",
+"last_move": "2026-07-26T01:58:11.834000Z",
+"zping": "2026-08-22T04:47:54.275000+00:00",
+"lonlat": [
+-86.9702,
+21.84347
+],
+"length": "11 ft. 7 in.",
+"weight": "364 lbs",
+"gender": "Female",
+"tagged": "East of Isla Mujeres",
+"stage": "Adult"
+},
+{
+"id": 2812557,
+"name": "Wassaw Will",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2026-07-21T00:49:40.760000Z",
+"zping": "2026-12-02T19:40:03.147000+00:00",
+"lonlat": [
+-75.26635,
+39.06648
+],
+"length": "3 ft. 3 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Wassaw National Wildlife Refuge",
+"stage": "Adult"
+},
+{
+"id": 3665777,
+"name": "Mozzarella",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2026-06-25T00:39:09Z",
+"zping": "2026-11-15T10:49:49.995000+00:00",
+"lonlat": [
+-80.15198,
+27.16401
+],
+"length": "3 ft. 7 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2344838,
+"name": "Danny",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2026-04-17T01:09:38Z",
+"zping": "2026-06-04T04:07:29+00:00",
+"lonlat": [
+-74.14088,
+37.15412
+],
+"length": "9 ft. 6 in.",
+"weight": "462 lbs.",
+"gender": "Male",
+"tagged": "Offshore of FL/GA border",
+"stage": "Sub-Adult"
+},
+{
+"id": 2812567,
+"name": "Kegan-Magnolia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2026-03-26T02:12:08Z",
+"zping": "2026-09-29T12:32:49.177000+00:00",
+"lonlat": [
+-77.02222,
+33.78484
+],
+"length": "3 ft. 5 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Wassaw National Wildlife Refuge",
+"stage": "Adult"
+},
+{
+"id": 2108458,
+"name": "Bootes",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2025-11-28T03:40:23Z",
+"zping": "2025-11-22T20:46:22+00:00",
+"lonlat": [
+-64.82951,
+41.20416
+],
+"length": "5 ft. 4 in.",
+"weight": "987 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 422455,
+"name": "Katya",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2025-11-26T13:10:48Z",
+"zping": "2026-01-15T11:09:34+00:00",
+"lonlat": [
+153.041112901,
+-26.390162807
+],
+"length": "10 ft 10 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 2431784,
+"name": "Hanna",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2025-11-16T04:34:05Z",
+"zping": "2025-11-14T12:24:02+00:00",
+"lonlat": [
+-88.1724,
+29.14872
+],
+"length": "11 ft. 11 in.",
+"weight": "722 lbs.",
+"gender": "Female",
+"tagged": "30 nm off Jacksonville, Florida",
+"stage": "Adult"
+},
+{
+"id": 858430,
+"name": "Scot",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-11-14T10:47:52Z",
+"zping": "2026-03-03T17:45:11+00:00",
+"lonlat": [
+-75.48831,
+36.24427
+],
+"length": "12.30 ft.",
+"weight": "1,644 lbs.",
+"gender": "Male",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 2893202,
+"name": "Serena",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2025-11-09T21:29:49Z",
+"zping": "2026-09-28T14:38:03.549000+00:00",
+"lonlat": [
+-80.20578,
+29.58298
+],
+"length": "11 ft. 2 in.",
+"weight": "708 lbs.",
+"gender": "Female",
+"tagged": "Jacksonville, FL",
+"stage": "Adult"
+},
+{
+"id": 2812565,
+"name": "Lillian-Hazel",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2025-10-19T11:40:24Z",
+"zping": "2025-10-18T00:35:42+00:00",
+"lonlat": [
+-74.97781,
+35.37051
+],
+"length": "3 ft. 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Wassaw National Wildlife Refuge",
+"stage": "Adult"
+},
+{
+"id": 2361676,
+"name": "Dold",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-09-15T03:58:38Z",
+"zping": "2026-08-19T04:57:29.931000+00:00",
+"lonlat": [
+-55.65901,
+50.846
+],
+"length": "11 ft. 2 in.",
+"weight": "761 lbs.",
+"gender": "Male",
+"tagged": "Offshore of FL/GA border",
+"stage": "Sub-Adult"
+},
+{
+"id": 2431093,
+"name": "Morada",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2025-08-22T12:09:01Z",
+"zping": "2026-10-02T12:41:16.165000+00:00",
+"lonlat": [
+-93.96011,
+28.80634
+],
+"length": "11 ft. 2 in.",
+"weight": "761 lbs.",
+"gender": "Female",
+"tagged": "Islamorada, Florida",
+"stage": "Adult"
+},
+{
+"id": 2832241,
+"name": "Niabi",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2025-08-19T09:10:49Z",
+"zping": "2025-12-24T17:34:43+00:00",
+"lonlat": [
+-86.6193,
+21.588789
+],
+"length": "26 ft.",
+"weight": null,
+"gender": "Male",
+"tagged": "Northeast Isla Mujeres, Mexico",
+"stage": "Adult"
+},
+{
+"id": 2108894,
+"name": "Dolly2",
+"species": "Loggerhead x Hawksbill Hybrid (Caretta caretta x Eretmochelys imbricata)",
+"cat": "Turtles",
+"last_move": "2025-05-12T05:45:37Z",
+"zping": "2025-04-23T15:35:59+00:00",
+"lonlat": [
+-77.06719,
+26.56452
+],
+"length": "3 ft. 3 in.",
+"weight": "219 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 552908,
+"name": "Mahone",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-04-28T23:38:44Z",
+"zping": "2026-07-25T23:54:04.247000+00:00",
+"lonlat": [
+-51.49499,
+40.35783
+],
+"length": "13 ft 7 in",
+"weight": "1,701",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 2106508,
+"name": "Buffett",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2025-04-09T16:48:30Z",
+"zping": "2025-04-07T10:01:00+00:00",
+"lonlat": [
+-76.84198,
+34.36353
+],
+"length": "3 ft. 1 in.",
+"weight": "250 lbs.",
+"gender": "Female",
+"tagged": "Wassaw National Wildlife Refuge",
+"stage": "Adult"
+},
+{
+"id": 2344827,
+"name": "Kando",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2025-04-09T10:32:28Z",
+"zping": "2025-04-07T09:58:17+00:00",
+"lonlat": [
+-64.36464,
+40.80992
+],
+"length": "10 ft.",
+"weight": "405 lbs",
+"gender": "Female",
+"tagged": "Offshore of FL/GA border",
+"stage": "Adult"
+},
+{
+"id": 1561596,
+"name": "Anne Bonny",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-02-04T14:17:55Z",
+"zping": "2025-09-01T16:45:31+00:00",
+"lonlat": [
+-78.09522,
+33.28564
+],
+"length": "9 ft. 3 in.",
+"weight": "425 lbs.",
+"gender": "Female",
+"tagged": "Off Ocracoke, North Carolina",
+"stage": "Juvenile"
+},
+{
+"id": 2015262,
+"name": "B.P. Armstrong",
+"species": "Great Hammerhead (Sphyrna mokarran)",
+"cat": "Sharks",
+"last_move": "2025-01-21T03:18:17Z",
+"zping": "2025-01-24T05:29:27+00:00",
+"lonlat": [
+-86.71571,
+21.17569
+],
+"length": "8 ft. 10 in.",
+"weight": "192 lbs",
+"gender": "Male",
+"tagged": "East of Isla Mujeres",
+"stage": "Sub-Adult"
+},
+{
+"id": 2108876,
+"name": "Eleanor",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2025-01-16T03:47:40Z",
+"zping": "2025-01-09T02:21:42+00:00",
+"lonlat": [
+-78.23106,
+23.1745
+],
+"length": "3 ft. 4 in.",
+"weight": "292 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 867481,
+"name": "Keji",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-01-04T12:54:13Z",
+"zping": "2025-05-28T22:51:10+00:00",
+"lonlat": [
+-84.7094,
+26.00569
+],
+"length": "9 ft. 7 in.",
+"weight": "578 lbs.",
+"gender": "Male",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 1167289,
+"name": "Crystal",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2025-01-04T00:35:49Z",
+"zping": "2026-12-23T18:18:04.880000+00:00",
+"lonlat": [
+-85.80932,
+27.21717
+],
+"length": "10 ft.",
+"weight": "460 lbs.",
+"gender": "Female",
+"tagged": "Lookout Shoals (outer), North Carolina",
+"stage": "Juvenile"
+},
+{
+"id": 2108922,
+"name": "Cecil",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-12-13T12:39:08Z",
+"zping": "2024-12-11T22:38:18+00:00",
+"lonlat": [
+-77.50464,
+22.54608
+],
+"length": "3 ft. 1 in.",
+"weight": "201 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2108890,
+"name": "Lemon Drop",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-12-11T17:14:09Z",
+"zping": "2024-11-30T11:50:16+00:00",
+"lonlat": [
+-77.37913,
+34.02267
+],
+"length": "3 ft. 6 in.",
+"weight": "323 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 288359,
+"name": "Miss May",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-11-09T15:36:50Z",
+"zping": "2025-04-20T22:35:33+00:00",
+"lonlat": [
+-75.15485,
+36.53861
+],
+"length": "10 ft 2 in.",
+"weight": "est. 846 lbs.",
+"gender": "Female",
+"tagged": "Fernandina Beach, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 2107356,
+"name": "Windy",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2024-11-09T14:09:53Z",
+"zping": "2026-07-30T19:42:11+00:00",
+"lonlat": [
+-69.97175,
+27.05065
+],
+"length": "5 ft. 2 in.",
+"weight": "916 lbs.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 288402,
+"name": "Caroline",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-11-04T23:11:48Z",
+"zping": "2025-01-26T04:00:21+00:00",
+"lonlat": [
+-76.26251,
+25.93247
+],
+"length": "12 ft 9 in.",
+"weight": "1,435 lb",
+"gender": "Female",
+"tagged": "Hilton Head, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 2141156,
+"name": "F\u00e9lix",
+"species": "Great Hammerhead (Sphyrna mokarran)",
+"cat": "Sharks",
+"last_move": "2024-11-03T02:12:07Z",
+"zping": "2026-02-01T12:33:33+00:00",
+"lonlat": [
+-86.41199,
+21.10192
+],
+"length": "8 ft. 10 in.",
+"weight": "257 lbs.",
+"gender": "Male",
+"tagged": "East of Isla Mujeres",
+"stage": "Adult"
+},
+{
+"id": 2108895,
+"name": "Pearl",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-10-13T23:42:17Z",
+"zping": "2024-10-24T02:26:46+00:00",
+"lonlat": [
+-75.29905,
+35.8819
+],
+"length": "3 ft. 4 in.",
+"weight": "259 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2108767,
+"name": "Patricia",
+"species": "Leatherback Sea Turtle (Dermochelys coriacea)",
+"cat": "Turtles",
+"last_move": "2024-10-11T00:52:50Z",
+"zping": "2024-08-29T03:26:37+00:00",
+"lonlat": [
+-57.26216,
+35.7783
+],
+"length": "5 ft. 5 in.",
+"weight": "1318 lbs.",
+"gender": "Female",
+"tagged": "Jupiter Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2108935,
+"name": "Brianna",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-09-16T17:41:42Z",
+"zping": "2025-02-11T21:22:03+00:00",
+"lonlat": [
+-74.99869,
+38.29692
+],
+"length": "3 ft. 5 in.",
+"weight": "295 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2108932,
+"name": "Marie",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-09-01T00:25:40Z",
+"zping": "2024-08-29T03:21:41+00:00",
+"lonlat": [
+-74.04498,
+38.49396
+],
+"length": "3 ft. 5 in.",
+"weight": "294 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 2139731,
+"name": "Urdintxo",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2024-08-17T21:02:13Z",
+"zping": "2024-08-07T11:47:23+00:00",
+"lonlat": [
+-9.49694,
+43.80788
+],
+"length": "10 ft. 6 in.",
+"weight": "247 lbs.",
+"gender": "Male",
+"tagged": "Lastre Canyon, Northern Spain",
+"stage": "Adult"
+},
+{
+"id": 2108901,
+"name": "Therese",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2024-07-02T05:33:32Z",
+"zping": "2025-02-16T02:19:07+00:00",
+"lonlat": [
+-79.66195,
+32.49053
+],
+"length": "3 ft. 1 in.",
+"weight": "216 lb.",
+"gender": "Female",
+"tagged": "Juno Beach, Florida, USA",
+"stage": "Adult"
+},
+{
+"id": 1561597,
+"name": "Ocracoke",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-05-26T15:50:32Z",
+"zping": "2026-12-10T23:59:53.163000+00:00",
+"lonlat": [
+-75.97948,
+34.56662
+],
+"length": "9 ft. 7 in.",
+"weight": "430 lbs.",
+"gender": "Male",
+"tagged": "Off Ocracoke, North Carolina",
+"stage": "Sub-Adult"
+},
+{
+"id": 530006,
+"name": "Andromache",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-04-23T03:14:04Z",
+"zping": "2024-09-18T13:48:48+00:00",
+"lonlat": [
+-73.36489,
+35.98675
+],
+"length": "10 ft 8 in.",
+"weight": "341 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Juvenile"
+},
+{
+"id": 1479798,
+"name": "Simon",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-04-16T00:42:56Z",
+"zping": "2024-06-24T21:21:29+00:00",
+"lonlat": [
+-75.54679,
+37.06628
+],
+"length": "9 ft. 6 in.",
+"weight": "434 lbs.",
+"gender": "Male",
+"tagged": "St. Simons Island, GA",
+"stage": "Juvenile"
+},
+{
+"id": 552909,
+"name": "Rose",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-04-15T10:16:41Z",
+"zping": "2024-05-24T00:59:30+00:00",
+"lonlat": [
+-90.43099,
+28.49059
+],
+"length": "10 ft 5 in.",
+"weight": "600 lbs.",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 1480814,
+"name": "Jekyll",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-02-16T04:20:35Z",
+"zping": "2024-07-26T00:46:57+00:00",
+"lonlat": [
+-83.37349,
+24.5453
+],
+"length": "8 ft. 8 in.",
+"weight": "395 lbs.",
+"gender": "Male",
+"tagged": "Jekyll Island, GA",
+"stage": "Juvenile"
+},
+{
+"id": 985813,
+"name": "Ali",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2024-01-15T07:14:50Z",
+"zping": "2024-02-20T09:35:21+00:00",
+"lonlat": [
+147.3248,
+-18.42566
+],
+"length": "600 cm",
+"weight": "1325 kg",
+"gender": "Female",
+"tagged": "Henry Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 865303,
+"name": "Ulysses",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-01-10T00:34:46Z",
+"zping": "2024-09-13T10:52:12+00:00",
+"lonlat": [
+-78.36973,
+33.88198
+],
+"length": "12 ft. 4 in.",
+"weight": "990 lbs.",
+"gender": "Male",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 1483470,
+"name": "Frosty",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2024-01-07T02:45:35Z",
+"zping": "2024-02-25T01:33:06+00:00",
+"lonlat": [
+-77.236,
+34.2366
+],
+"length": "9 ft. 2 in.",
+"weight": "393 lbs.",
+"gender": "Male",
+"tagged": "St. Simon's Island, GA",
+"stage": "Juvenile"
+},
+{
+"id": 2106696,
+"name": "Caroline (Sea Turtle)",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2023-12-29T12:33:04Z",
+"zping": "2025-05-10T13:09:50+00:00",
+"lonlat": [
+-76.942,
+34.0101
+],
+"length": "3 ft. 3 in.",
+"weight": "250 lbs.",
+"gender": "Female",
+"tagged": "Wassaw National Wildlife Refuge",
+"stage": "Adult"
+},
+{
+"id": 288389,
+"name": "Cabot",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-12-27T02:22:16Z",
+"zping": "2024-08-20T00:53:50+00:00",
+"lonlat": [
+-77.9517,
+32.89016
+],
+"length": "9 ft 9 in.",
+"weight": "551 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 865246,
+"name": "Sarah",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-12-18T02:32:20Z",
+"zping": "2026-04-12T00:40:19+00:00",
+"lonlat": [
+-82.42169,
+24.30108
+],
+"length": "10 ft. 4 in.",
+"weight": "632 lbs.",
+"gender": "Female",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 550002,
+"name": "Gladee",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-12-16T05:27:32Z",
+"zping": "2024-05-01T15:53:27+00:00",
+"lonlat": [
+-80.79537,
+30.78162
+],
+"length": "8 ft 8 in.",
+"weight": "396 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 308724,
+"name": "Ironbound",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-05-18T15:19:47Z",
+"zping": "2024-07-15T02:32:16+00:00",
+"lonlat": [
+-79.1687,
+32.21494
+],
+"length": "12 ft 4 in.",
+"weight": "1,189 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 985814,
+"name": "Blancpain",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2023-05-16T09:02:14Z",
+"zping": "2024-02-17T10:05:42+00:00",
+"lonlat": [
+145.52417,
+-13.79733
+],
+"length": "600 cm",
+"weight": "1325kg",
+"gender": "Female",
+"tagged": "Henry Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 865112,
+"name": "Hali",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-05-11T00:58:32Z",
+"zping": "2023-06-04T02:39:52+00:00",
+"lonlat": [
+-67.47601,
+43.144
+],
+"length": "10.17 ft.",
+"weight": "est. 697 lbs.",
+"gender": "Female",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 865390,
+"name": "Maple",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-05-04T12:21:16Z",
+"zping": "2023-09-03T08:33:11+00:00",
+"lonlat": [
+-75.14209,
+37.77639
+],
+"length": "11 ft. 7 in.",
+"weight": "est. 1,264 lbs.",
+"gender": "Female",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288332,
+"name": "Miss Costa",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-04-29T11:58:10Z",
+"zping": "2023-05-01T22:25:24+00:00",
+"lonlat": [
+-70.489,
+35.07092
+],
+"length": "12 ft 2 in.",
+"weight": "1,001 lbs",
+"gender": "Female",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 1104738,
+"name": "Tigger",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-04-15T21:35:57Z",
+"zping": "2023-04-02T09:58:38+00:00",
+"lonlat": [
+167.48235,
+-29.84872
+],
+"length": "13 ft. 5 in.",
+"weight": "970 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1100935,
+"name": "Kimmy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-04-09T05:43:00Z",
+"zping": "2024-12-13T06:07:56+00:00",
+"lonlat": [
+167.53343,
+-28.96001
+],
+"length": "13 ft. 1in.",
+"weight": "906 lbs",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 867480,
+"name": "Tancook",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-04-09T01:53:15Z",
+"zping": "2023-10-16T10:00:40+00:00",
+"lonlat": [
+-75.44013,
+34.7449
+],
+"length": "9 ft. 9 in.",
+"weight": "715 lbs.",
+"gender": "Male",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 1101388,
+"name": "Robert",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-04-03T20:36:00Z",
+"zping": "2023-03-28T22:40:18+00:00",
+"lonlat": [
+167.55739,
+-32.01686
+],
+"length": "13 ft. 8 in.",
+"weight": "970 lbs.",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 535571,
+"name": "Martha",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-03-29T09:21:51Z",
+"zping": "2023-03-29T02:53:20+00:00",
+"lonlat": [
+-75.47224,
+35.08003
+],
+"length": "7 ft.",
+"weight": "188 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Juvenile"
+},
+{
+"id": 859287,
+"name": "Sable",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-01-27T13:22:09Z",
+"zping": "2024-03-31T03:12:21+00:00",
+"lonlat": [
+-85.65909,
+29.05238
+],
+"length": "10 ft. 6 in.",
+"weight": "807 lbs.",
+"gender": "Female",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 1101543,
+"name": "Theodosia",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-01-24T10:53:50Z",
+"zping": "2023-04-09T06:06:29+00:00",
+"lonlat": [
+167.91389,
+-29.14758
+],
+"length": "12 ft. 6 in.",
+"weight": "664 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1106959,
+"name": "Ali-Bel",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-01-23T08:38:34Z",
+"zping": "2023-01-10T18:35:31+00:00",
+"lonlat": [
+167.68152,
+-28.71486
+],
+"length": "14 ft. 8 in.",
+"weight": "1259 lbs.",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 655117,
+"name": "Nomad",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-01-19T11:01:25Z",
+"zping": "2023-01-19T10:55:45+00:00",
+"lonlat": [
+167.63225,
+-29.06354
+],
+"length": "12.47 ft. (3.8m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 658443,
+"name": "Freya",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2023-01-18T00:55:10Z",
+"zping": "2024-02-05T15:02:27+00:00",
+"lonlat": [
+-77.97054,
+33.38451
+],
+"length": "11 ft. 8 in.",
+"weight": "883 lbs.",
+"gender": "Female",
+"tagged": "Onslow Bay",
+"stage": "Sub-Adult"
+},
+{
+"id": 1100943,
+"name": "Tinka",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2023-01-12T08:40:44Z",
+"zping": "2023-01-20T20:10:33+00:00",
+"lonlat": [
+167.91756,
+-29.04458
+],
+"length": "11 ft. 3 in.",
+"weight": "494 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1101254,
+"name": "Aatuti",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-12-23T10:10:40Z",
+"zping": "2022-12-15T18:24:27+00:00",
+"lonlat": [
+179.44496,
+-31.74023
+],
+"length": "13 ft. 3 in.",
+"weight": "828 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 407072,
+"name": "Fletcher",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-12-14T06:37:39Z",
+"zping": "2024-11-23T00:17:22+00:00",
+"lonlat": [
+162.4512,
+-26.21091
+],
+"length": "13 ft 4 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 305548,
+"name": "Ferg",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-12-11T04:41:29Z",
+"zping": "2022-12-14T23:08:23+00:00",
+"lonlat": [
+-74.97369,
+36.44696
+],
+"length": "11 ft 8 in.",
+"weight": "1,621 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 885626,
+"name": "Pete",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-11-21T19:17:34Z",
+"zping": "2026-04-24T07:05:52+00:00",
+"lonlat": [
+152.66795,
+-23.99892
+],
+"length": "9.08 ft.",
+"weight": "unknown",
+"gender": "Male",
+"tagged": "Lady Elliot Island, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 1101252,
+"name": "Rocket",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-11-16T20:48:57Z",
+"zping": "2023-02-07T19:56:50+00:00",
+"lonlat": [
+168.4237,
+-16.35667
+],
+"length": "13 ft. 6 in.",
+"weight": "1088 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1100952,
+"name": "Suki",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-10-19T18:43:47Z",
+"zping": "2022-11-16T21:19:15+00:00",
+"lonlat": [
+169.50055,
+-28.75647
+],
+"length": "12 ft. 5 in.",
+"weight": "739 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 885795,
+"name": "Z-River",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-10-19T09:12:43Z",
+"zping": "2024-09-10T03:48:26+00:00",
+"lonlat": [
+148.92603,
+-18.49168
+],
+"length": "11.55 ft.",
+"weight": "unknown",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 1100989,
+"name": "Birgit",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-10-03T18:08:49Z",
+"zping": "2023-09-06T23:09:07+00:00",
+"lonlat": [
+169.72317,
+-20.11951
+],
+"length": "14 ft. 1 in.",
+"weight": "1048 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1101589,
+"name": "Nate",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-09-20T19:17:30Z",
+"zping": "2023-02-04T00:42:57+00:00",
+"lonlat": [
+168.25725,
+-22.81147
+],
+"length": "12 ft. 4 in.",
+"weight": "701 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 894870,
+"name": "Chloe",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-09-18T07:26:42Z",
+"zping": "2022-09-18T00:37:49+00:00",
+"lonlat": [
+152.03656,
+-23.35949
+],
+"length": "9.84 ft.",
+"weight": "unknown",
+"gender": "Female",
+"tagged": "Lady Elliot Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 663081,
+"name": "Isla Belle",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-08-31T22:32:17Z",
+"zping": "2022-12-09T11:33:51+00:00",
+"lonlat": [
+167.39704,
+-22.97199
+],
+"length": "13.78 ft. (4.2m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 288411,
+"name": "Brunswick",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-07-30T14:44:01Z",
+"zping": "2023-03-08T15:18:01+00:00",
+"lonlat": [
+-66.56389,
+40.68386
+],
+"length": "8 ft 9 in.",
+"weight": "441 lbs",
+"gender": "Male",
+"tagged": "Hilton Head, SC",
+"stage": "Juvenile"
+},
+{
+"id": 509160,
+"name": "Junonia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2022-06-09T12:20:38Z",
+"zping": "2022-06-12T04:02:18+00:00",
+"lonlat": [
+-82.04524,
+26.40286
+],
+"length": "3 ft 7in",
+"weight": null,
+"gender": "Female",
+"tagged": "Sanibel Island, FL",
+"stage": "Adult"
+},
+{
+"id": 657935,
+"name": "Phillip",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-06-09T06:09:48Z",
+"zping": "2022-06-21T23:38:26+00:00",
+"lonlat": [
+167.81306,
+-29.01837
+],
+"length": "13.78 ft. (4.2m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 714085,
+"name": "Nehsi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-06-07T21:46:50Z",
+"zping": "2022-06-06T05:25:23+00:00",
+"lonlat": [
+-178.35747,
+-17.82232
+],
+"length": "13.12 ft. (4m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 987168,
+"name": "Alexios",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2022-05-12T21:25:00Z",
+"zping": "2022-05-08T19:39:35+00:00",
+"lonlat": [
+155.46993,
+-17.87828
+],
+"length": "600 cm",
+"weight": "1325 kg",
+"gender": "Male",
+"tagged": "Henry Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 885628,
+"name": "Zozo",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-05-04T20:28:10Z",
+"zping": "2022-09-30T12:20:47+00:00",
+"lonlat": [
+149.07301,
+-20.16832
+],
+"length": "12.3 ft.",
+"weight": "unknown",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 1100966,
+"name": "Jess",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-04-19T05:33:17Z",
+"zping": "2022-04-20T18:56:38+00:00",
+"lonlat": [
+167.97685,
+-29.228
+],
+"length": "13 ft. 1 in.",
+"weight": "1139 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 308731,
+"name": "Vimy",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-04-10T14:12:06Z",
+"zping": "2022-05-25T02:58:49+00:00",
+"lonlat": [
+-79.53588,
+29.78866
+],
+"length": "12 ft 7 in.",
+"weight": "1,637 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 663219,
+"name": "Laureen",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2022-04-06T16:08:35Z",
+"zping": "2022-04-01T01:45:31+00:00",
+"lonlat": [
+-97.06509,
+25.86182
+],
+"length": "7.9 ft.",
+"weight": "est. 215 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 842512,
+"name": "Tuck",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-04-04T15:35:51Z",
+"zping": "2022-09-21T23:24:49+00:00",
+"lonlat": [
+-80.34196,
+24.08214
+],
+"length": "8 ft. 7 in.",
+"weight": "283 lbs.",
+"gender": "Male",
+"tagged": "Monomoy",
+"stage": "Juvenile"
+},
+{
+"id": 663201,
+"name": "Fast Ball",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2022-04-02T03:16:47Z",
+"zping": "2023-12-29T21:03:54+00:00",
+"lonlat": [
+-96.18794,
+28.33019
+],
+"length": "8.2 ft.",
+"weight": "est. 215 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 842511,
+"name": "Olympia",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-03-29T13:10:03Z",
+"zping": "2022-05-22T01:02:18+00:00",
+"lonlat": [
+-73.89527,
+35.29932
+],
+"length": "7.15 ft.",
+"weight": "est. 187.10 lbs.",
+"gender": "Female",
+"tagged": "Monomoy",
+"stage": "Juvenile"
+},
+{
+"id": 1100946,
+"name": "Sharky McShark Face",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-03-28T19:50:39Z",
+"zping": "2022-03-27T20:46:45+00:00",
+"lonlat": [
+158.83904,
+-19.94452
+],
+"length": "13 ft. 5 in.",
+"weight": "1048 lbs.",
+"gender": "Female",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 1101253,
+"name": "Lacky",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-03-28T10:07:08Z",
+"zping": "2022-04-03T19:56:19+00:00",
+"lonlat": [
+165.64654,
+-28.65236
+],
+"length": "11 ft. 6 in.",
+"weight": "595 lbs.",
+"gender": "Male",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 655105,
+"name": "Kate",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-03-15T11:12:25Z",
+"zping": "2022-04-06T22:07:57+00:00",
+"lonlat": [
+151.3752,
+-23.47536
+],
+"length": "12.57 ft.",
+"weight": "est. 963.42 lbs.",
+"gender": "Female",
+"tagged": "North West Island",
+"stage": "Adult"
+},
+{
+"id": 1100944,
+"name": "Jens",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-03-07T09:55:42Z",
+"zping": "2022-08-08T11:18:04+00:00",
+"lonlat": [
+167.96183,
+-28.86855
+],
+"length": "11 ft. 8 in.",
+"weight": "568 lbs.",
+"gender": "Male",
+"tagged": "Norfolk Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 288301,
+"name": "Zuza",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-02-22T06:44:40Z",
+"zping": "2022-02-28T06:56:05+00:00",
+"lonlat": [
+147.04291,
+-9.43102
+],
+"length": "8 ft",
+"weight": "181 lb",
+"gender": "Female",
+"tagged": "Batt Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 550003,
+"name": "Hirtle",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-02-09T13:44:43Z",
+"zping": "2022-03-08T02:08:34+00:00",
+"lonlat": [
+-76.01448,
+34.02302
+],
+"length": "10 ft 9 in.",
+"weight": "966 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 813615,
+"name": "Saki",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-01-26T19:56:09Z",
+"zping": "2022-01-26T19:53:21+00:00",
+"lonlat": [
+149.46749,
+-19.50762
+],
+"length": "13.45 ft.",
+"weight": "est. 1228 lbs.",
+"gender": "Female",
+"tagged": "Great Barrier Reef",
+"stage": "Adult"
+},
+{
+"id": 843214,
+"name": "Santiago",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2022-01-20T15:37:41Z",
+"zping": "2022-07-14T00:27:39+00:00",
+"lonlat": [
+-76.21698,
+34.44355
+],
+"length": "6 ft. 5 in.",
+"weight": "139 lbs.",
+"gender": "Male",
+"tagged": "Monomoy",
+"stage": "Juvenile"
+},
+{
+"id": 663199,
+"name": "Buc-ee",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2022-01-14T03:57:23Z",
+"zping": "2022-01-02T02:56:15+00:00",
+"lonlat": [
+-89.74875,
+28.56425
+],
+"length": "6.8 ft.",
+"weight": "est. 200 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 985851,
+"name": "Fifty Fathoms",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2022-01-11T23:11:26Z",
+"zping": "2022-01-10T09:24:56+00:00",
+"lonlat": [
+146.39769,
+-12.97915
+],
+"length": "700 cm",
+"weight": "2013 kg",
+"gender": "Male",
+"tagged": "Henry Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 655106,
+"name": "Collette",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2022-01-05T10:14:30Z",
+"zping": "2021-12-30T11:52:10+00:00",
+"lonlat": [
+151.76426,
+-23.26873
+],
+"length": "12.34 ft.",
+"weight": "est. 901.61 lbs.",
+"gender": "Female",
+"tagged": "North West Island",
+"stage": "Adult"
+},
+{
+"id": 662714,
+"name": "Charlotte",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-12-27T13:13:35Z",
+"zping": "2022-06-10T11:30:41+00:00",
+"lonlat": [
+-78.41144,
+33.0265
+],
+"length": "8.1 ft.",
+"weight": "est. 338 lbs.",
+"gender": "Female",
+"tagged": "Onslow Bay",
+"stage": "Juvenile"
+},
+{
+"id": 817675,
+"name": "Perla",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-12-05T10:27:55Z",
+"zping": "2022-02-23T23:22:01+00:00",
+"lonlat": [
+-66.0585,
+18.58549
+],
+"length": "8 ft.",
+"weight": "178 lbs.",
+"gender": "Female",
+"tagged": "San Juan, Puerto Rico",
+"stage": "Juvenile"
+},
+{
+"id": 538048,
+"name": "Norfolk",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-12-04T21:38:00Z",
+"zping": "2021-12-06T13:16:29+00:00",
+"lonlat": [
+147.56946,
+-19.14075
+],
+"length": "13 ft 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 663822,
+"name": "Jap",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-11-25T08:10:37Z",
+"zping": "2022-06-19T14:56:47+00:00",
+"lonlat": [
+167.53895,
+-29.08456
+],
+"length": "12.14 ft.",
+"weight": null,
+"gender": "Male",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 867785,
+"name": "Flower",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-11-20T14:59:06Z",
+"zping": "2021-11-23T23:56:56+00:00",
+"lonlat": [
+-70.07631,
+42.05701
+],
+"length": "10 ft. 1 in.",
+"weight": "528 lbs.",
+"gender": "Female",
+"tagged": "Ironbound Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 711247,
+"name": "Scotty 2",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-11-17T18:03:31Z",
+"zping": "2021-12-01T21:38:13+00:00",
+"lonlat": [
+168.28475,
+-15.44805
+],
+"length": "14.44 ft. (4.4m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 847691,
+"name": "Lil' Smack",
+"species": "Great Hammerhead (Sphyrna mokarran)",
+"cat": "Sharks",
+"last_move": "2021-11-15T10:58:00Z",
+"zping": "",
+"lonlat": [
+-88.2246,
+29.9272
+],
+"length": "8.41 ft.",
+"weight": "unknown",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Sub-Adult"
+},
+{
+"id": 288403,
+"name": "Helena",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-11-10T00:39:11Z",
+"zping": "2021-12-18T00:31:15+00:00",
+"lonlat": [
+-77.26285,
+31.97531
+],
+"length": "12 ft 5 in.",
+"weight": "1,928 lb",
+"gender": "Female",
+"tagged": "Hilton Head, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 663218,
+"name": "Slinger",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-10-14T05:32:12Z",
+"zping": "2022-03-01T02:18:47+00:00",
+"lonlat": [
+-96.43677,
+24.95622
+],
+"length": "8.0 ft (2.45 m)",
+"weight": "est. 215 lb",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 657952,
+"name": "Nepean",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-08-17T11:04:20Z",
+"zping": "2021-12-06T09:22:01+00:00",
+"lonlat": [
+167.94088,
+-23.01449
+],
+"length": "13.12 ft.",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 367202,
+"name": "Bluenose",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-08-03T22:48:48Z",
+"zping": "2022-02-26T22:51:51+00:00",
+"lonlat": [
+-66.47653,
+43.84546
+],
+"length": "11 ft 7 in.",
+"weight": "789 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 553910,
+"name": "Monomoy",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-07-22T13:38:28Z",
+"zping": "2021-08-16T02:19:29+00:00",
+"lonlat": [
+-59.13873,
+47.55984
+],
+"length": "6 ft 11 in.",
+"weight": "267 lbs",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Juvenile"
+},
+{
+"id": 866912,
+"name": "Sail",
+"species": "Great Hammerhead (Sphyrna mokarran)",
+"cat": "Sharks",
+"last_move": "2021-07-19T11:13:27Z",
+"zping": "",
+"lonlat": [
+-85.4125,
+29.54479
+],
+"length": "7.75 ft.",
+"weight": "unknown",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Juvenile"
+},
+{
+"id": 412932,
+"name": "Tintoela",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-06-28T22:07:05Z",
+"zping": "2021-06-18T09:26:33+00:00",
+"lonlat": [
+169.94919,
+-25.11385
+],
+"length": "10 ft 7 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 663200,
+"name": "BobHayes",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-06-27T12:00:08Z",
+"zping": "2022-01-14T01:37:45+00:00",
+"lonlat": [
+-96.99052,
+27.53746
+],
+"length": "9.2 ft.",
+"weight": "est. 330 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 658080,
+"name": "Freidi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-06-06T06:55:40Z",
+"zping": "2021-06-11T21:28:28+00:00",
+"lonlat": [
+164.77375,
+-20.31601
+],
+"length": "12.8 ft. (3.9m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 630211,
+"name": "Sterling",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-05-30T15:49:39Z",
+"zping": "2021-05-19T02:04:56+00:00",
+"lonlat": [
+-96.12625,
+28.0095
+],
+"length": "11.2 ft (3.42 m)",
+"weight": "est. 700 lbs.",
+"gender": "Female",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 406534,
+"name": "Fitzy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-05-13T20:52:30Z",
+"zping": "2021-05-21T06:09:10+00:00",
+"lonlat": [
+164.97344,
+-29.5334
+],
+"length": "13 ft 5 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 406793,
+"name": "Emma",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-05-13T10:47:48Z",
+"zping": "2022-12-04T10:56:03+00:00",
+"lonlat": [
+167.87292,
+-29.15229
+],
+"length": "10 ft 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 812697,
+"name": "Alan",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-05-13T00:08:18Z",
+"zping": "",
+"lonlat": [
+-87.71644,
+17.369
+],
+"length": "10 ft.",
+"weight": "est. 275 lbs.",
+"gender": "Male",
+"tagged": "Gladden Spit, Belize",
+"stage": "Adult"
+},
+{
+"id": 406535,
+"name": "Headstone",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-05-07T19:40:05Z",
+"zping": "2021-05-07T05:57:51+00:00",
+"lonlat": [
+170.40375,
+-22.32009
+],
+"length": "12 ft 5 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 663738,
+"name": "Nancy",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-05-04T04:20:31Z",
+"zping": "2021-04-23T00:14:46+00:00",
+"lonlat": [
+-90.56466,
+28.03991
+],
+"length": "7.8 ft.",
+"weight": "est. 220 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 655054,
+"name": "Bubba-3",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-05-03T15:35:11Z",
+"zping": "2021-04-22T03:14:32+00:00",
+"lonlat": [
+-97.37299,
+23.51216
+],
+"length": "8.4 ft.",
+"weight": "est. 230 lbs.",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 553908,
+"name": "Edithe",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-04-22T10:58:08Z",
+"zping": "2024-05-28T06:24:50+00:00",
+"lonlat": [
+-82.86585,
+24.93336
+],
+"length": "11 ft 8 in.",
+"weight": "1,185 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 551127,
+"name": "Nukumi",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-04-11T13:03:07Z",
+"zping": "2021-10-11T02:47:09+00:00",
+"lonlat": [
+-40.05211,
+29.22372
+],
+"length": "17 ft 2 in.",
+"weight": "3,541 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 662567,
+"name": "Geoff",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-04-04T18:24:48Z",
+"zping": "2021-03-27T20:47:59+00:00",
+"lonlat": [
+167.97542,
+-29.06058
+],
+"length": "12.14 ft. (3.7m)",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 655110,
+"name": "Bryce",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2021-03-06T13:09:42Z",
+"zping": "2021-04-08T04:35:00+00:00",
+"lonlat": [
+-96.40886,
+27.1627
+],
+"length": "7.2 ft (2.02 m)",
+"weight": "est. 160 lb",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 552910,
+"name": "Acadia",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2021-02-28T02:27:46Z",
+"zping": "2024-12-25T21:51:58+00:00",
+"lonlat": [
+-94.37436,
+27.24325
+],
+"length": "12 ft 7 in.",
+"weight": "1,601 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 413146,
+"name": "Koru",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-02-22T20:07:04Z",
+"zping": "2021-12-19T04:10:12+00:00",
+"lonlat": [
+167.87709,
+-28.9979
+],
+"length": "12 ft.",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 406789,
+"name": "David",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2021-01-28T18:55:50Z",
+"zping": "2021-01-26T19:23:52+00:00",
+"lonlat": [
+165.89508,
+-25.91906
+],
+"length": "12 ft 6 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 288689,
+"name": "Sydney",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-12-01T12:24:30Z",
+"zping": "2021-08-07T02:21:37+00:00",
+"lonlat": [
+-76.9273,
+29.48835
+],
+"length": "12 ft 2 in.",
+"weight": "1,305 lbs",
+"gender": "Male",
+"tagged": "Scatarie Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 535575,
+"name": "Beacon",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-11-30T00:49:57Z",
+"zping": "2021-11-18T15:39:30+00:00",
+"lonlat": [
+-78.05084,
+33.53853
+],
+"length": "8 ft 6 in.",
+"weight": "360 lbs",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Juvenile"
+},
+{
+"id": 305550,
+"name": "Teazer",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-11-19T22:44:00Z",
+"zping": "2021-02-07T02:32:45+00:00",
+"lonlat": [
+-78.5385,
+33.30427
+],
+"length": "10 ft 9 in.",
+"weight": "764 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288354,
+"name": "Jefferson",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-11-18T23:03:12Z",
+"zping": "2020-11-29T14:27:23+00:00",
+"lonlat": [
+-69.08434,
+42.44287
+],
+"length": "12 ft 8 in.",
+"weight": "1,644 lbs.",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 288333,
+"name": "Katharine",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-11-18T14:38:38Z",
+"zping": "2020-11-23T01:10:07+00:00",
+"lonlat": [
+-70.64163,
+35.82764
+],
+"length": "14 ft 2 in.",
+"weight": "1,804 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 290985,
+"name": "Unama'ki",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-11-11T02:06:17Z",
+"zping": "2021-03-12T01:27:06+00:00",
+"lonlat": [
+-83.84066,
+24.73094
+],
+"length": "15 ft 5 in.",
+"weight": "2,195 lbs",
+"gender": "Female",
+"tagged": "Scatarie Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 812698,
+"name": "Belekin",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2020-10-21T15:06:54Z",
+"zping": "2024-12-19T10:54:09+00:00",
+"lonlat": [
+-87.97675,
+17.3254
+],
+"length": "5 ft.",
+"weight": null,
+"gender": "Male",
+"tagged": "Lighthouse Reef, Belize",
+"stage": "Sub-Adult"
+},
+{
+"id": 288344,
+"name": "Sero",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-10-20T23:39:11Z",
+"zping": "2021-01-07T23:33:09+00:00",
+"lonlat": [
+148.01763,
+-19.82987
+],
+"length": "11 ft. 2 in.",
+"weight": "631 lbs",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 303708,
+"name": "Caper",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-10-15T22:33:32Z",
+"zping": "2024-10-22T21:09:27+00:00",
+"lonlat": [
+-69.92228,
+40.77273
+],
+"length": "8 ft 8 in.",
+"weight": "366 lbs",
+"gender": "Female",
+"tagged": "Scatarie Island, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 309149,
+"name": "Simone",
+"species": "Broadbill Swordfish (Xiphias gladius)",
+"cat": "Swordfish",
+"last_move": "2020-10-03T08:22:14Z",
+"zping": "2020-10-05T09:02:08+00:00",
+"lonlat": [
+-61.16091,
+43.38056
+],
+"length": "4 ft 11 in.",
+"weight": "90 lbs.",
+"gender": "N/A",
+"tagged": "Fort Lauderdale, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 485395,
+"name": "Evelyn",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2020-09-22T15:21:32Z",
+"zping": "2020-09-10T13:54:12+00:00",
+"lonlat": [
+-93.72239,
+27.75808
+],
+"length": "6 ft 3 in",
+"weight": "110 lbs",
+"gender": "Female",
+"tagged": "Gulf Of Mexico",
+"stage": "Sub-Adult"
+},
+{
+"id": 288342,
+"name": "Sereia",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-09-16T14:35:06Z",
+"zping": "2021-06-22T02:57:18+00:00",
+"lonlat": [
+47.89498,
+-25.13901
+],
+"length": "10 ft 4 in.",
+"weight": "478 lb",
+"gender": "Female",
+"tagged": "Pinnacles, Mozambique",
+"stage": "Adult"
+},
+{
+"id": 812695,
+"name": "Stann",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2020-09-08T14:33:44Z",
+"zping": "",
+"lonlat": [
+-87.80346,
+16.13744
+],
+"length": "7 ft.",
+"weight": null,
+"gender": "Male",
+"tagged": "Lighthouse Reef, Belize",
+"stage": "Adult"
+},
+{
+"id": 288258,
+"name": "Hal",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-08-14T14:59:54Z",
+"zping": "2021-02-21T13:14:30+00:00",
+"lonlat": [
+-64.21729,
+44.39384
+],
+"length": "13 ft 1 in.",
+"weight": "1,376 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 288475,
+"name": "Oscar",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2020-08-07T09:38:48Z",
+"zping": "2021-03-17T01:31:40+00:00",
+"lonlat": [
+-69.43986,
+41.73879
+],
+"length": "7 ft 8 in.",
+"weight": "320 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288410,
+"name": "Pico",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2020-08-06T01:41:17Z",
+"zping": "2021-09-14T02:03:02+00:00",
+"lonlat": [
+-75.82987,
+31.91072
+],
+"length": "7 ft 5 in.",
+"weight": "181 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288330,
+"name": "Hobbs",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-08-01T15:16:53Z",
+"zping": "2021-05-23T16:21:02+00:00",
+"lonlat": [
+39.82102,
+-27.3254
+],
+"length": "11 ft 3 in.",
+"weight": "848 lb",
+"gender": "Male",
+"tagged": "Pinnacles, Mozambique",
+"stage": "Adult"
+},
+{
+"id": 405769,
+"name": "Grizz",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-07-18T08:00:03Z",
+"zping": "2020-08-24T23:14:32+00:00",
+"lonlat": [
+158.26368,
+-18.58432
+],
+"length": "10 ft 10 in.",
+"weight": "564 lbs.",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 305547,
+"name": "Shaw",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-07-13T11:27:35Z",
+"zping": "2024-05-05T17:34:27+00:00",
+"lonlat": [
+-74.99439,
+37.57296
+],
+"length": "10 ft 3 in.",
+"weight": "636 lbs",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 812696,
+"name": "El Tigre",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-07-13T03:20:34Z",
+"zping": "2025-06-11T17:02:05+00:00",
+"lonlat": [
+-87.98103,
+16.28227
+],
+"length": "10 ft.",
+"weight": "607 lbs.",
+"gender": "Male",
+"tagged": "Glover\u2019s Reef, Belize",
+"stage": "Adult"
+},
+{
+"id": 288443,
+"name": "Gareth",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-06-24T18:52:22Z",
+"zping": "2021-03-21T20:14:40+00:00",
+"lonlat": [
+174.52207,
+-26.27086
+],
+"length": "10 ft 4 in.",
+"weight": "485 lbs.",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 406742,
+"name": "Miamiti",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-25T17:49:53Z",
+"zping": "2020-09-27T11:06:45+00:00",
+"lonlat": [
+168.13574,
+-23.36864
+],
+"length": "14 ft. 1in",
+"weight": null,
+"gender": "Female",
+"tagged": "Norfolk Island",
+"stage": "Adult"
+},
+{
+"id": 288315,
+"name": "Bevan",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2020-05-22T20:17:26Z",
+"zping": "2021-04-19T11:38:32+00:00",
+"lonlat": [
+148.93779,
+-20.40811
+],
+"length": "9 ft 3 in",
+"weight": null,
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288309,
+"name": "Emily",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2020-05-21T13:40:34Z",
+"zping": "2020-03-18T10:04:33+00:00",
+"lonlat": [
+-82.05962,
+24.61426
+],
+"length": "4 ft 1 in",
+"weight": null,
+"gender": "Female",
+"tagged": "Keewaydin Island, FL",
+"stage": "Adult"
+},
+{
+"id": 384777,
+"name": "Holly",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-19T22:36:25Z",
+"zping": "2021-12-07T11:33:41+00:00",
+"lonlat": [
+149.41372,
+-19.44543
+],
+"length": "9i ft 10 in.",
+"weight": "403 lbs",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 406820,
+"name": "Amy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-17T11:35:36Z",
+"zping": "2020-06-14T22:47:22+00:00",
+"lonlat": [
+152.65316,
+-24.11419
+],
+"length": "11 ft 6 in.",
+"weight": "699 lbs",
+"gender": "Female",
+"tagged": "Great Barrier Reef",
+"stage": "Adult"
+},
+{
+"id": 288425,
+"name": "Erica",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-17T08:20:58Z",
+"zping": "2022-06-10T00:28:07+00:00",
+"lonlat": [
+145.83076,
+-16.36726
+],
+"length": "7 ft 6 in.",
+"weight": "158 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 405770,
+"name": "Hanna Marie",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-15T08:42:32Z",
+"zping": "2020-05-15T07:08:09+00:00",
+"lonlat": [
+147.3212,
+-18.9049
+],
+"length": "11 ft 10 in.",
+"weight": "771",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288230,
+"name": "ACK",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-05-14T15:36:24Z",
+"zping": "2020-10-09T10:55:21+00:00",
+"lonlat": [
+-75.22155,
+35.54893
+],
+"length": "12 ft.",
+"weight": "1,079 lbs.",
+"gender": "Female",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288378,
+"name": "Siegi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-13T23:46:17Z",
+"zping": "2021-05-07T08:15:26+00:00",
+"lonlat": [
+147.88027,
+-18.62344
+],
+"length": "8 ft 7 in.",
+"weight": "249 lb",
+"gender": "Female",
+"tagged": "Batt Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 384779,
+"name": "Alara",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-05-05T20:12:30Z",
+"zping": "2022-06-13T06:03:25+00:00",
+"lonlat": [
+149.20159,
+-19.85407
+],
+"length": "10 ft 11 in.",
+"weight": "590",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288463,
+"name": "Sally",
+"species": "American alligator (Alligator mississippiensis)",
+"cat": "Alligators",
+"last_move": "2020-04-29T08:00:00Z",
+"zping": "",
+"lonlat": [
+-82.272446,
+31.056442
+],
+"length": "8 ft 9 in.",
+"weight": "180 lb",
+"gender": "Female",
+"tagged": "Waycross, GA",
+"stage": "Adult"
+},
+{
+"id": 288457,
+"name": "Laura",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-04-25T20:21:47Z",
+"zping": "2023-08-15T00:16:53+00:00",
+"lonlat": [
+149.022,
+-20.191
+],
+"length": "9 ft 3 in",
+"weight": "335 lbs.",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288476,
+"name": "Nova",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2020-04-16T22:18:18Z",
+"zping": "2020-07-30T12:46:21+00:00",
+"lonlat": [
+-75.64988,
+34.4434
+],
+"length": "11 ft 2 in.",
+"weight": "1,088 lb",
+"gender": "Male",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288217,
+"name": "Chancellor Shark",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2020-04-11T01:51:37Z",
+"zping": "2020-09-06T10:02:46+00:00",
+"lonlat": [
+-96.55284,
+25.82747
+],
+"length": "6 ft 4 in.",
+"weight": "135 lb",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Sub-Adult"
+},
+{
+"id": 303707,
+"name": "Mario",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-04-09T16:05:22Z",
+"zping": "2020-07-27T00:17:37+00:00",
+"lonlat": [
+-86.76052,
+18.97049
+],
+"length": "8 ft 4 in.",
+"weight": "498 lbs",
+"gender": "Male",
+"tagged": "Isla Mujeres, Mexico",
+"stage": "Adult"
+},
+{
+"id": 303706,
+"name": "Doug",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-03-27T23:19:37Z",
+"zping": "2020-04-05T11:53:17+00:00",
+"lonlat": [
+-80.9056,
+16.67796
+],
+"length": "9 ft 9 in.",
+"weight": "456 lbs",
+"gender": "Male",
+"tagged": "Isla Mujeres, Mexico",
+"stage": "Adult"
+},
+{
+"id": 288297,
+"name": "Shayna",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-03-26T06:43:14Z",
+"zping": "2021-05-21T23:33:13+00:00",
+"lonlat": [
+149.28534,
+-20.19967
+],
+"length": "12 ft. 8 in.",
+"weight": "992 lbs.",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288222,
+"name": "Sophie Grace",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-03-16T19:26:49Z",
+"zping": "2020-06-19T19:33:16+00:00",
+"lonlat": [
+31.8368,
+-29.0677
+],
+"length": "11 ft 7 in.",
+"weight": "719 lb",
+"gender": "Female",
+"tagged": "Pinnacles, Mozambique",
+"stage": "Adult"
+},
+{
+"id": 384778,
+"name": "Zake",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-03-13T08:54:26Z",
+"zping": "2020-04-04T20:55:15+00:00",
+"lonlat": [
+148.56665,
+-19.04008
+],
+"length": "11 ft 4 in.",
+"weight": "661 lbs",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288372,
+"name": "Borinquena",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-03-04T12:38:22Z",
+"zping": "2020-03-03T21:39:10+00:00",
+"lonlat": [
+-65.24267,
+18.3986
+],
+"length": "11 ft 11 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Palmas Del Mar, Puerto Rico",
+"stage": "Adult"
+},
+{
+"id": 288314,
+"name": "Polymnia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2020-03-02T19:25:58Z",
+"zping": "",
+"lonlat": [
+12.12045,
+32.92111
+],
+"length": "2 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 384781,
+"name": "Lisa Christina",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2020-02-21T06:00:10Z",
+"zping": "2020-04-14T08:02:00+00:00",
+"lonlat": [
+158.04444,
+-10.20249
+],
+"length": "10 ft 6 in.",
+"weight": "513 lbs",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+},
+{
+"id": 288362,
+"name": "Jon",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-12-31T18:51:18Z",
+"zping": "2019-08-07T12:43:14+00:00",
+"lonlat": [
+148.8343,
+-20.10247
+],
+"length": "8 ft. 7 in.",
+"weight": "253 lbs.",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288325,
+"name": "Lando",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-12-29T11:38:50Z",
+"zping": "2021-07-02T10:42:57+00:00",
+"lonlat": [
+-82.00891,
+25.06335
+],
+"length": "10 ft",
+"weight": "464.5",
+"gender": "Male",
+"tagged": "Fernandina Beach, FL",
+"stage": "Adult"
+},
+{
+"id": 384780,
+"name": "Jaap",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2019-12-28T09:05:36Z",
+"zping": "",
+"lonlat": [
+143.90933,
+-11.69166
+],
+"length": "24 ft 8 in",
+"weight": "Unknown",
+"gender": "Male",
+"tagged": "Great Barrier Reef",
+"stage": "Sub-Adult"
+},
+{
+"id": 288482,
+"name": "Luna",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-12-22T12:21:37Z",
+"zping": "2019-05-28T15:04:41+00:00",
+"lonlat": [
+-72.3977,
+30.55084
+],
+"length": "15 ft",
+"weight": "1,973 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 288247,
+"name": "Conrad",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-12-16T16:39:31Z",
+"zping": "2019-01-04T15:26:08+00:00",
+"lonlat": [
+-80.36042,
+23.1026
+],
+"length": "10 ft 6 in.",
+"weight": "442 lb",
+"gender": "Male",
+"tagged": "Gulf Stream (Hilton Head, SC)",
+"stage": "Adult"
+},
+{
+"id": 305537,
+"name": "Max",
+"species": "Broadbill Swordfish (Xiphias gladius)",
+"cat": "Swordfish",
+"last_move": "2019-12-11T09:45:42Z",
+"zping": "",
+"lonlat": [
+-68.43693,
+36.06483
+],
+"length": "4 ft 8 in.",
+"weight": "75 lbs",
+"gender": "N/A",
+"tagged": "Fort Lauderdale, FL",
+"stage": "Juvenile"
+},
+{
+"id": 289874,
+"name": "Murdoch",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-11-29T14:16:35Z",
+"zping": "2021-01-03T15:22:18+00:00",
+"lonlat": [
+-77.26328,
+34.04788
+],
+"length": "12 ft 11 in.",
+"weight": "1,197 lbs",
+"gender": "Male",
+"tagged": "Scatarie Island, Nova Scotia",
+"stage": "Adult"
+},
+{
+"id": 305549,
+"name": "Scotia",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-11-15T11:31:49Z",
+"zping": "2020-08-01T00:12:19+00:00",
+"lonlat": [
+-76.80553,
+34.60355
+],
+"length": "11 ft. 1 in.",
+"weight": "767 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288413,
+"name": "Ema",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-10-01T11:49:53Z",
+"zping": "",
+"lonlat": [
+-86.6602,
+21.39843
+],
+"length": "6 ft",
+"weight": "3 in",
+"gender": "Female",
+"tagged": "Isla Mujeres, Mexico",
+"stage": "Juvenile"
+},
+{
+"id": 288436,
+"name": "Thetis",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2019-09-16T05:42:42Z",
+"zping": "",
+"lonlat": [
+10.86194,
+37.54463
+],
+"length": "2 ft 3 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 309147,
+"name": "Oliver",
+"species": "Broadbill Swordfish (Xiphias gladius)",
+"cat": "Swordfish",
+"last_move": "2019-09-15T00:17:54Z",
+"zping": "2020-03-01T01:15:10+00:00",
+"lonlat": [
+-79.0414,
+25.9693
+],
+"length": "6 ft 4 in.",
+"weight": "210 lbs.",
+"gender": "N/A",
+"tagged": "Fort Lauderdale, FL",
+"stage": "Adult"
+},
+{
+"id": 288271,
+"name": "Lal",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2019-09-12T01:58:37Z",
+"zping": "",
+"lonlat": [
+-80.99891,
+24.90984
+],
+"length": "3 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Keewaydin Island, FL",
+"stage": "Adult"
+},
+{
+"id": 288419,
+"name": "Holly",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2019-09-07T03:07:45Z",
+"zping": "",
+"lonlat": [
+-81.27123,
+24.94491
+],
+"length": "3 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Sanibel Island, FL",
+"stage": "Adult"
+},
+{
+"id": 288322,
+"name": "Andrea",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2019-09-02T14:38:24Z",
+"zping": "2021-07-15T19:46:04+00:00",
+"lonlat": [
+-82.26429,
+26.48478
+],
+"length": "3 ft 9 in",
+"weight": null,
+"gender": "Female",
+"tagged": "Sanibel Island, FL",
+"stage": "Adult"
+},
+{
+"id": 288483,
+"name": "Kate",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2019-08-27T14:56:34Z",
+"zping": "2021-08-24T02:56:03+00:00",
+"lonlat": [
+-82.27286,
+26.55381
+],
+"length": "3 ft 8 in",
+"weight": null,
+"gender": "Female",
+"tagged": "Sanibel Island, FL",
+"stage": "Adult"
+},
+{
+"id": 288397,
+"name": "Peggy Hughes",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2019-08-25T16:05:10Z",
+"zping": "2019-06-03T12:03:11+00:00",
+"lonlat": [
+-93.71147,
+27.65645
+],
+"length": "11 ft 5 in.",
+"weight": "1,000+ lb",
+"gender": "Female",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 288307,
+"name": "Naia",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-08-21T08:50:40Z",
+"zping": "2020-09-24T18:19:52+00:00",
+"lonlat": [
+148.51114,
+-19.95303
+],
+"length": "7 ft 11 in.",
+"weight": "187 lb",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288286,
+"name": "Melanie",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2019-08-03T22:39:19Z",
+"zping": "",
+"lonlat": [
+-82.5065,
+27.07549
+],
+"length": "4 ft 1 in",
+"weight": null,
+"gender": "Female",
+"tagged": "Sanibel Island, FL",
+"stage": "Adult"
+},
+{
+"id": 288448,
+"name": "Ingo",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-07-31T17:29:18Z",
+"zping": "2019-06-03T07:52:48+00:00",
+"lonlat": [
+149.42295,
+-20.46304
+],
+"length": "7 ft 6 in.",
+"weight": "156",
+"gender": "Male",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288407,
+"name": "Jane",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-07-24T22:51:41Z",
+"zping": "2019-06-03T15:18:50+00:00",
+"lonlat": [
+-63.62264,
+44.05368
+],
+"length": "10 ft",
+"weight": "513 lbs",
+"gender": "Female",
+"tagged": "Lunenburg, Nova Scotia",
+"stage": "Juvenile"
+},
+{
+"id": 288320,
+"name": "Thalia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2019-07-21T12:53:30Z",
+"zping": "",
+"lonlat": [
+1.83378,
+38.36922
+],
+"length": "2 ft 5 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288465,
+"name": "Yinzer",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2019-07-12T23:04:21Z",
+"zping": "2019-06-03T21:23:49+00:00",
+"lonlat": [
+-59.46672,
+41.7223
+],
+"length": "6 ft 10 in.",
+"weight": "255 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288237,
+"name": "Hudson",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-05-22T00:28:29Z",
+"zping": "2019-05-21T14:45:44+00:00",
+"lonlat": [
+-83.51076,
+25.61974
+],
+"length": "5 ft 2 in.",
+"weight": "74 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288479,
+"name": "Vera",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2019-04-30T15:19:59Z",
+"zping": "",
+"lonlat": [
+12.27634,
+44.66918
+],
+"length": "2 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288280,
+"name": "Bec Piper",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2019-04-24T18:36:37Z",
+"zping": "2020-06-02T00:16:14+00:00",
+"lonlat": [
+148.79858,
+-19.8644
+],
+"length": "7 ft 10 in.",
+"weight": "141 lb",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288240,
+"name": "Rocco",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2019-04-23T02:59:52Z",
+"zping": "2021-06-19T12:08:44+00:00",
+"lonlat": [
+40.44343,
+-21.6944
+],
+"length": "10 ft",
+"weight": "485 lb",
+"gender": "Male",
+"tagged": "Ponta do Ouro, Mozambique",
+"stage": "Sub-Adult"
+},
+{
+"id": 288363,
+"name": "GBR1",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2019-03-21T14:07:18Z",
+"zping": "2019-04-23T10:39:46+00:00",
+"lonlat": [
+153.17449,
+-7.20166
+],
+"length": null,
+"weight": null,
+"gender": "N/A",
+"tagged": "Batt Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288381,
+"name": "Hilton",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-03-12T09:51:34Z",
+"zping": "2019-03-06T10:27:56+00:00",
+"lonlat": [
+-78.5443,
+32.47571
+],
+"length": "12 ft 5 in.",
+"weight": "1,086 lbs",
+"gender": "Male",
+"tagged": "Hilton Head, SC",
+"stage": "Adult"
+},
+{
+"id": 288424,
+"name": "Gurney",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2019-02-25T11:08:29Z",
+"zping": "2019-05-24T02:04:46+00:00",
+"lonlat": [
+-78.42279,
+33.02372
+],
+"length": "4 ft 11 in.",
+"weight": "68 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288412,
+"name": "Norris",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2019-02-11T12:54:44Z",
+"zping": "2019-06-05T02:12:55+00:00",
+"lonlat": [
+-78.79865,
+32.31864
+],
+"length": "6 ft 11 in.",
+"weight": "98.4 lb",
+"gender": "Female",
+"tagged": "Gulf Stream (Savannah, GA)",
+"stage": "Juvenile"
+},
+{
+"id": 288211,
+"name": "Grey Lady",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-12-30T10:28:52Z",
+"zping": "2019-03-11T23:02:51+00:00",
+"lonlat": [
+-79.78037,
+32.20996
+],
+"length": "12 ft 5 in.",
+"weight": "1,142 lbs",
+"gender": "Female",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288509,
+"name": "YETI",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-12-02T08:26:04Z",
+"zping": "2019-04-30T15:17:33+00:00",
+"lonlat": [
+-74.74525,
+38.56465
+],
+"length": "11 ft 1 in.",
+"weight": "870 lbs",
+"gender": "Female",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288224,
+"name": "DeMott",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2018-11-21T22:57:24Z",
+"zping": "2020-07-07T10:23:41+00:00",
+"lonlat": [
+-78.70771,
+28.08555
+],
+"length": "11 ft 5 in.",
+"weight": "607 lb",
+"gender": "Male",
+"tagged": "Gulf Stream (Hilton Head, SC)",
+"stage": "Adult"
+},
+{
+"id": 288390,
+"name": "Thalassa",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2018-11-15T17:47:28Z",
+"zping": "",
+"lonlat": [
+11.75535,
+34.82118
+],
+"length": "2 ft 3 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288366,
+"name": "Alberto",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2018-11-02T08:17:05Z",
+"zping": "2019-05-29T14:00:12+00:00",
+"lonlat": [
+-81.776836,
+24.532005
+],
+"length": "8 ft",
+"weight": "196 lb",
+"gender": "Male",
+"tagged": "Gulf Stream (Key West, FL)",
+"stage": "Adult"
+},
+{
+"id": 288427,
+"name": "Lexi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2018-11-01T23:13:48Z",
+"zping": "2022-03-07T17:27:19+00:00",
+"lonlat": [
+-57.99399,
+26.20023
+],
+"length": "8 ft 9 in.",
+"weight": "263 lb",
+"gender": "Female",
+"tagged": "Wrightsville Beach, NC",
+"stage": "Adult"
+},
+{
+"id": 288367,
+"name": "Singles You Up",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-10-22T18:45:08Z",
+"zping": "2019-05-26T03:08:13+00:00",
+"lonlat": [
+-74.94648,
+38.22468
+],
+"length": "5 ft 3 in.",
+"weight": "92 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288446,
+"name": "Captain Wayne",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2018-10-16T20:03:21Z",
+"zping": "2018-10-08T22:44:14+00:00",
+"lonlat": [
+-89.72627,
+28.74002
+],
+"length": "7 ft 74 in.",
+"weight": "257 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288355,
+"name": "Dr Brent",
+"species": "Guadalupe Fur Seal (Arctocephalus townsendi)",
+"cat": "Seals",
+"last_move": "2018-10-06T10:45:15Z",
+"zping": "",
+"lonlat": [
+-124.73883,
+45.70982
+],
+"length": "3 ft",
+"weight": "34.72 lb",
+"gender": "Female",
+"tagged": "San Diego, CA",
+"stage": "Juvenile"
+},
+{
+"id": 288504,
+"name": "Cypress",
+"species": "American alligator (Alligator mississippiensis)",
+"cat": "Alligators",
+"last_move": "2018-10-06T09:00:00Z",
+"zping": "",
+"lonlat": [
+-82.280157,
+31.055083
+],
+"length": "8 ft 2 in.",
+"weight": "140 lb",
+"gender": "Female",
+"tagged": "Waycross, GA",
+"stage": "Adult"
+},
+{
+"id": 288507,
+"name": "Audrey Laine",
+"species": "American alligator (Alligator mississippiensis)",
+"cat": "Alligators",
+"last_move": "2018-10-04T09:00:00Z",
+"zping": "",
+"lonlat": [
+-82.277861,
+31.057486
+],
+"length": "8 ft 8 in.",
+"weight": "170 lb",
+"gender": "Female",
+"tagged": "Waycross, GA",
+"stage": "Adult"
+},
+{
+"id": 288477,
+"name": "Posidonia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2018-09-25T14:11:17Z",
+"zping": "",
+"lonlat": [
+13.36239,
+45.54183
+],
+"length": "2 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288296,
+"name": "Elaia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2018-09-13T16:58:45Z",
+"zping": "",
+"lonlat": [
+11.34143,
+34.74253
+],
+"length": "2 ft 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288374,
+"name": "Charli",
+"species": "Guadalupe Fur Seal (Arctocephalus townsendi)",
+"cat": "Seals",
+"last_move": "2018-09-10T13:33:45Z",
+"zping": "",
+"lonlat": [
+-122.9396,
+35.94535
+],
+"length": "3 ft 05 in.",
+"weight": "29.76 lb",
+"gender": "Female",
+"tagged": "San Diego, CA",
+"stage": "Juvenile"
+},
+{
+"id": 288256,
+"name": "Maia",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2018-08-17T20:58:58Z",
+"zping": "",
+"lonlat": [
+13.34486,
+45.524
+],
+"length": "2 ft 4 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288429,
+"name": "Dr Pam",
+"species": "Guadalupe Fur Seal (Arctocephalus townsendi)",
+"cat": "Seals",
+"last_move": "2018-08-15T12:54:59Z",
+"zping": "",
+"lonlat": [
+-123.89789,
+38.08191
+],
+"length": "2 ft 79 in.",
+"weight": "29.76 lb",
+"gender": "Female",
+"tagged": "San Diego, CA",
+"stage": "Juvenile"
+},
+{
+"id": 288514,
+"name": "Gurthrude",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2018-08-10T11:57:34Z",
+"zping": "2018-08-10T02:53:21+00:00",
+"lonlat": [
+48.39665,
+-23.99381
+],
+"length": "13 ft",
+"weight": "1193 lb",
+"gender": "Female",
+"tagged": "Pinnacles, Mozambique",
+"stage": "Adult"
+},
+{
+"id": 288246,
+"name": "George",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-08-07T05:56:49Z",
+"zping": "2018-11-04T10:05:14+00:00",
+"lonlat": [
+-53.54481,
+45.59436
+],
+"length": "9 ft 10 in.",
+"weight": "659 lbs",
+"gender": "Male",
+"tagged": "Nantucket, MA",
+"stage": "Adult"
+},
+{
+"id": 288421,
+"name": "Neda",
+"species": "Loggerhead Sea Turtle (Caretta caretta)",
+"cat": "Turtles",
+"last_move": "2018-07-21T01:19:41Z",
+"zping": "",
+"lonlat": [
+21.61588575,
+37.257789662
+],
+"length": "2 ft 5 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Kyparissia Bay, Greece",
+"stage": "Adult"
+},
+{
+"id": 288270,
+"name": "Savannah",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-07-04T10:39:25Z",
+"zping": "2020-01-14T23:58:03+00:00",
+"lonlat": [
+-74.56759,
+37.15885
+],
+"length": "8 ft 6 in.",
+"weight": "359 lbs",
+"gender": "Female",
+"tagged": "Hilton Head, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288400,
+"name": "Milt",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2018-06-17T11:28:28Z",
+"zping": "2018-11-10T12:39:24+00:00",
+"lonlat": [
+-78.67232,
+31.20153
+],
+"length": "8 ft 4 in.",
+"weight": "188.5 lb",
+"gender": "Female",
+"tagged": "Gulf Stream (Hilton Head, SC)",
+"stage": "Adult"
+},
+{
+"id": 288502,
+"name": "Red",
+"species": "Guadalupe Fur Seal (Arctocephalus townsendi)",
+"cat": "Seals",
+"last_move": "2018-06-16T01:16:52Z",
+"zping": "",
+"lonlat": [
+-123.10198,
+37.50139
+],
+"length": "3 ft",
+"weight": "25.3 lb",
+"gender": "Male",
+"tagged": "San Diego, CA",
+"stage": "Juvenile"
+},
+{
+"id": 288326,
+"name": "Errol Finn",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2018-04-26T21:48:26Z",
+"zping": "2018-04-26T12:49:51+00:00",
+"lonlat": [
+-44.41642,
+41.78829
+],
+"length": "6 ft 1 in.",
+"weight": "200 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288481,
+"name": "Edith",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-04-21T21:36:21Z",
+"zping": "",
+"lonlat": [
+-109.17451,
+8.26875
+],
+"length": "2 ft 2 in.",
+"weight": "79 lb",
+"gender": "Female",
+"tagged": "Ostional, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288312,
+"name": "Corale",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-04-19T09:53:40Z",
+"zping": "",
+"lonlat": [
+-98.72857,
+15.50126
+],
+"length": "2 ft 3 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Guanacaste, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288234,
+"name": "Merlin",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2018-04-15T23:15:42Z",
+"zping": "2019-02-12T01:17:34+00:00",
+"lonlat": [
+-71.00201,
+35.65912
+],
+"length": "7 ft 10 in.",
+"weight": "196 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288462,
+"name": "Duke",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2018-04-15T22:18:28Z",
+"zping": "2018-04-08T21:33:30+00:00",
+"lonlat": [
+-74.52455,
+31.49014
+],
+"length": "7 ft 11 in.",
+"weight": "205 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288380,
+"name": "Martie",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2018-04-05T08:05:37Z",
+"zping": "",
+"lonlat": [
+-95.67839,
+24.32472
+],
+"length": "10 ft 1 in.",
+"weight": "600 lb",
+"gender": "Female",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288282,
+"name": "Harvey",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2018-03-16T10:41:26Z",
+"zping": "2018-03-11T01:38:25+00:00",
+"lonlat": [
+-96.18787,
+27.65349
+],
+"length": "7 ft 9 in.",
+"weight": "230 lb",
+"gender": "Male",
+"tagged": "Corpus Christi, TX",
+"stage": "Adult"
+},
+{
+"id": 288311,
+"name": "Jessica",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-03-10T09:54:06Z",
+"zping": "",
+"lonlat": [
+-89.88772,
+10.03242
+],
+"length": "2 ft 2 in.",
+"weight": "80.5 lb",
+"gender": "Female",
+"tagged": "Ostional, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288469,
+"name": "Bruin",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-03-07T10:05:26Z",
+"zping": "2018-10-17T00:46:29+00:00",
+"lonlat": [
+-77.07958,
+34.38314
+],
+"length": "5 ft 6 in.",
+"weight": "88 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288274,
+"name": "Venus",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-02-11T00:25:45Z",
+"zping": "",
+"lonlat": [
+-92.51246,
+14.04054
+],
+"length": "2 ft 2 in.",
+"weight": "91.5 lb",
+"gender": "Female",
+"tagged": "Guanacaste, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288249,
+"name": "Manhattan",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2018-02-09T10:38:26Z",
+"zping": "2020-03-16T19:05:41+00:00",
+"lonlat": [
+-79.89454,
+30.23063
+],
+"length": "5 ft 4 in.",
+"weight": "105 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288437,
+"name": "Vader",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2018-02-06T10:07:51Z",
+"zping": "2018-02-22T19:13:34+00:00",
+"lonlat": [
+-59.23308,
+41.59424
+],
+"length": "8 ft 10 in.",
+"weight": "285 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288418,
+"name": "Margarita",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-01-29T09:55:15Z",
+"zping": "",
+"lonlat": [
+-98.45901,
+11.79219
+],
+"length": "2 ft 2 in.",
+"weight": "87 lb",
+"gender": "Female",
+"tagged": "Ostional, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288422,
+"name": "Iris",
+"species": " Harbor Seal (Phoca vitulina)",
+"cat": "Seals",
+"last_move": "2018-01-24T16:05:21Z",
+"zping": "",
+"lonlat": [
+-117.17850743,
+32.71501585
+],
+"length": "2 ft 9 in.",
+"weight": "47 lb",
+"gender": "Female",
+"tagged": "San Diego, CA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288232,
+"name": "TJ",
+"species": "Long-beaked Common Dolphin (Delphinus capensis)",
+"cat": "Dolphins",
+"last_move": "2018-01-24T16:03:51Z",
+"zping": "",
+"lonlat": [
+-117.17850743,
+32.71501585
+],
+"length": "4 ft 9 in.",
+"weight": "75 lb",
+"gender": "Male",
+"tagged": "San Diego, CA",
+"stage": "Juvenile"
+},
+{
+"id": 288251,
+"name": "Harry Etta",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2018-01-09T11:22:26Z",
+"zping": "2019-03-24T13:23:27+00:00",
+"lonlat": [
+-80.22478,
+29.83695
+],
+"length": "12 ft 2 in.",
+"weight": "820 lb",
+"gender": "Female",
+"tagged": "St. Helena Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288508,
+"name": "Faith",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2018-01-07T00:48:52Z",
+"zping": "",
+"lonlat": [
+-94.76104,
+12.47979
+],
+"length": "2 ft 17 in.",
+"weight": "87.08 lb",
+"gender": "Female",
+"tagged": "Puntarenas, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288386,
+"name": "Irma",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-12-20T09:52:41Z",
+"zping": "",
+"lonlat": [
+-93.17059,
+12.03205
+],
+"length": "2 ft 35 in.",
+"weight": "86 lb",
+"gender": "Female",
+"tagged": "Guanacaste, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288461,
+"name": "Harmony",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-12-15T09:45:48Z",
+"zping": "",
+"lonlat": [
+-100.33148,
+8.87733
+],
+"length": "2 ft 2 in.",
+"weight": "86 lb",
+"gender": "Female",
+"tagged": "Puntarenas, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288350,
+"name": "Tony",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-11-25T08:43:17Z",
+"zping": "",
+"lonlat": [
+-82.10056,
+-2.06135
+],
+"length": "2 ft 12 in.",
+"weight": "69.4 lb",
+"gender": "Female",
+"tagged": "Puntarenas, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288376,
+"name": "Shelly",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-11-20T09:30:38Z",
+"zping": "",
+"lonlat": [
+-86.92776,
+11.47119
+],
+"length": "2 ft 21 in.",
+"weight": "81.6 lb",
+"gender": "Female",
+"tagged": "Puntarenas, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288292,
+"name": "Gratitude",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-11-19T05:00:00Z",
+"zping": "2021-07-31T01:01:01+00:00",
+"lonlat": [
+-74.72001,
+38.73001
+],
+"length": "5 ft 4 in.",
+"weight": "90 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288337,
+"name": "Teddy",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-11-13T07:26:00Z",
+"zping": "2020-03-05T22:41:50+00:00",
+"lonlat": [
+-74.8356,
+38.36888
+],
+"length": "5 ft 5 in.",
+"weight": "88 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288467,
+"name": "Cisco",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-11-07T10:30:00Z",
+"zping": "2017-09-27T11:23:45+00:00",
+"lonlat": [
+-74.79853,
+38.3361
+],
+"length": "8 ft 8 in.",
+"weight": "357 lbs",
+"gender": "Male",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288440,
+"name": "Melodi",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-11-05T09:50:06Z",
+"zping": "",
+"lonlat": [
+-81.12039,
+1.36389
+],
+"length": "2 ft",
+"weight": "67 lb",
+"gender": "Female",
+"tagged": "Peninsula Osa, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288324,
+"name": "Mission",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-11-03T03:55:09Z",
+"zping": "2020-03-16T01:05:16+00:00",
+"lonlat": [
+-74.22825,
+39.28982
+],
+"length": "5 ft 2 in.",
+"weight": "56 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288364,
+"name": "Canyon",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2017-11-01T09:11:15Z",
+"zping": "2017-11-02T02:32:45+00:00",
+"lonlat": [
+-69.55461,
+40.97405
+],
+"length": "30 ft",
+"weight": "25,000 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288236,
+"name": "Lady Kemma",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-10-29T01:44:24Z",
+"zping": "",
+"lonlat": [
+-89.42227,
+12.8078
+],
+"length": "2 ft 6 in.",
+"weight": "71.6 lb",
+"gender": "Female",
+"tagged": "Puntarenas, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288331,
+"name": "Olivia",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-10-29T00:56:54Z",
+"zping": "",
+"lonlat": [
+-82.71629,
+7.29699
+],
+"length": "2 ft 12 in.",
+"weight": "79.37 lb",
+"gender": "Female",
+"tagged": "Peninsula Osa, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288478,
+"name": "Susan",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-10-26T09:59:20Z",
+"zping": "",
+"lonlat": [
+-85.81928,
+11.00901
+],
+"length": "2 ft 14 in.",
+"weight": "79.4 lb",
+"gender": "Female",
+"tagged": "Guanacaste, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288252,
+"name": "Sandy Lu",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-10-21T10:09:17Z",
+"zping": "",
+"lonlat": [
+-92.31349,
+11.59361
+],
+"length": "2 ft 11 in.",
+"weight": "65.04 lb",
+"gender": "Female",
+"tagged": "Peninsula Osa, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288213,
+"name": "J.D.",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-10-11T20:25:02Z",
+"zping": "2017-10-22T11:37:09+00:00",
+"lonlat": [
+-72.58917,
+40.79099
+],
+"length": "5 ft 5 in.",
+"weight": "88 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288285,
+"name": "Azlyn",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-09-25T21:30:30Z",
+"zping": "2019-04-17T13:12:28+00:00",
+"lonlat": [
+-72.59474,
+40.75641
+],
+"length": "5 ft 4 in.",
+"weight": "75 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288375,
+"name": "Azul",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-09-21T05:55:47Z",
+"zping": "2017-12-16T23:30:43+00:00",
+"lonlat": [
+-72.42134,
+40.6362
+],
+"length": "7 ft 24 in.",
+"weight": "86.5 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Adult"
+},
+{
+"id": 288341,
+"name": "Finn",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-09-19T00:26:02Z",
+"zping": "2017-10-01T11:43:33+00:00",
+"lonlat": [
+-73.65909,
+40.4793
+],
+"length": "5 ft 2 in.",
+"weight": "75 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288431,
+"name": "Amagansett",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-09-15T11:30:02Z",
+"zping": "2019-01-30T10:34:21+00:00",
+"lonlat": [
+-73.58604,
+40.35265
+],
+"length": "5 ft 9 in.",
+"weight": "112 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288303,
+"name": "Mariela",
+"species": "Olive Ridley Turtle (Lepidochelys olivacea)",
+"cat": "Turtles",
+"last_move": "2017-09-14T00:35:05Z",
+"zping": "",
+"lonlat": [
+-85.56265,
+9.55117
+],
+"length": "2 ft 6 in.",
+"weight": "60.6 lb",
+"gender": "Female",
+"tagged": "Peninsula Osa, Costa Rica",
+"stage": "Adult"
+},
+{
+"id": 288218,
+"name": "Maya Marina",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-09-11T08:52:56Z",
+"zping": "2017-10-14T04:05:26+00:00",
+"lonlat": [
+-93.09572,
+29.27529
+],
+"length": "4 ft 5 in.",
+"weight": "100 lb",
+"gender": "Female",
+"tagged": "Gulf Of Mexico",
+"stage": "Juvenile"
+},
+{
+"id": 288468,
+"name": "Gale",
+"species": "Pilot Whales (Globicephala species)",
+"cat": "Dolphins",
+"last_move": "2017-09-10T00:14:00Z",
+"zping": "",
+"lonlat": [
+-72.806,
+35.495
+],
+"length": "10 ft",
+"weight": "745 lb",
+"gender": "Female",
+"tagged": "Orlando, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 288276,
+"name": "Laurel Jean",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-09-05T19:52:59Z",
+"zping": "2018-11-09T22:13:53+00:00",
+"lonlat": [
+-72.92107,
+40.44801
+],
+"length": "5 ft 6 in.",
+"weight": "90 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288340,
+"name": "Sage",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-08-25T04:06:56Z",
+"zping": "2020-05-23T02:39:46+00:00",
+"lonlat": [
+-71.5419,
+40.7894
+],
+"length": "5 ft 10 in.",
+"weight": "108 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288260,
+"name": "CubsWin",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-08-12T04:44:57Z",
+"zping": "2017-09-07T11:42:43+00:00",
+"lonlat": [
+-68.76183,
+42.18017
+],
+"length": "9 ft 8 in.",
+"weight": "209 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288264,
+"name": "Miss Lillie",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2017-07-14T08:09:40Z",
+"zping": "",
+"lonlat": [
+-83.52724,
+28.88637
+],
+"length": "6 ft 6 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Longboat Key, FL",
+"stage": "Juvenile"
+},
+{
+"id": 288500,
+"name": "Einstein",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2017-07-05T10:16:52Z",
+"zping": "2017-07-03T14:08:35+00:00",
+"lonlat": [
+-97.72885,
+24.54224
+],
+"length": "7 ft 5 in.",
+"weight": "118 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288268,
+"name": "Crystal (Tiger)",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-07-04T08:49:25Z",
+"zping": "2017-07-09T09:42:53+00:00",
+"lonlat": [
+-76.14437,
+34.98262
+],
+"length": "11 ft 4 in.",
+"weight": "608 lb",
+"gender": "Female",
+"tagged": "Wrightsville Beach, NC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288518,
+"name": "Duval",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-06-24T19:41:44Z",
+"zping": "2019-04-04T01:23:10+00:00",
+"lonlat": [
+-74.19326,
+34.013
+],
+"length": "8 ft",
+"weight": "198 lb",
+"gender": "Male",
+"tagged": "Jacksonville, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 288428,
+"name": "Mary Lee",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-06-17T19:54:32Z",
+"zping": "2017-06-15T20:39:08+00:00",
+"lonlat": [
+-73.92322,
+39.52354
+],
+"length": "16 ft",
+"weight": "2,639 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288515,
+"name": "The Judge",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-06-04T17:02:06Z",
+"zping": "",
+"lonlat": [
+-82.54813,
+25.56773
+],
+"length": "5 ft 7 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Longboat Key, FL",
+"stage": "Juvenile"
+},
+{
+"id": 288334,
+"name": "Weimar",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-05-28T09:05:22Z",
+"zping": "2018-09-21T20:08:27+00:00",
+"lonlat": [
+-75.85699,
+36.32596
+],
+"length": "9 ft 4 in.",
+"weight": "304 lb",
+"gender": "Male",
+"tagged": "Hilton Head, SC",
+"stage": "Adult"
+},
+{
+"id": 288408,
+"name": "Thomas",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-05-14T09:18:21Z",
+"zping": "2017-05-16T03:10:54+00:00",
+"lonlat": [
+-65.34161,
+31.53621
+],
+"length": "9 ft",
+"weight": "305 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288347,
+"name": "Caroline Mae",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-05-03T10:31:16Z",
+"zping": "2019-02-19T22:57:53+00:00",
+"lonlat": [
+-93.73574,
+28.15986
+],
+"length": "7 ft 7 in.",
+"weight": "300 lb",
+"gender": "Female",
+"tagged": "Gulf Of Mexico",
+"stage": "Adult"
+},
+{
+"id": 288352,
+"name": "iSimangaliso",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-05-01T01:44:09Z",
+"zping": "2019-05-20T18:18:25+00:00",
+"lonlat": [
+32.89543,
+-27.0621
+],
+"length": "12 ft 5 in.",
+"weight": "992 lb",
+"gender": "Female",
+"tagged": "Kosi Bay, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288278,
+"name": "Beaufort",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-04-21T09:46:45Z",
+"zping": "2018-06-05T04:20:52+00:00",
+"lonlat": [
+-79.87662,
+30.79276
+],
+"length": "5 ft 7 in.",
+"weight": "107 lb",
+"gender": "Male",
+"tagged": "Hilton Head, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288248,
+"name": "Ciona",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-04-15T16:27:13Z",
+"zping": "2017-04-12T13:17:28+00:00",
+"lonlat": [
+-70.75984,
+32.15455
+],
+"length": "8 ft 7 in.",
+"weight": "265 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288503,
+"name": "Warne",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-04-14T21:55:12Z",
+"zping": "2017-07-26T21:18:10+00:00",
+"lonlat": [
+-55.83659,
+19.20853
+],
+"length": "7 ft 3 in.",
+"weight": "160 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288298,
+"name": "Aussie",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-03-26T07:46:55Z",
+"zping": "2017-03-27T10:33:39+00:00",
+"lonlat": [
+113.28183,
+-26.16338
+],
+"length": "15 ft 4 in.",
+"weight": "1175 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288231,
+"name": "Madaket Millie",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-03-23T23:34:21Z",
+"zping": "2016-10-31T08:56:09+00:00",
+"lonlat": [
+-77.2652,
+33.9634
+],
+"length": "12 ft 8 in.",
+"weight": "1,845 lbs",
+"gender": "Female",
+"tagged": "Nantucket, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288300,
+"name": "Lydia",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-03-15T11:31:34Z",
+"zping": "2018-06-02T16:04:32+00:00",
+"lonlat": [
+-77.18022,
+27.45371
+],
+"length": "14 ft 6 in.",
+"weight": "2072 lbs",
+"gender": "Female",
+"tagged": "Jacksonville, FL",
+"stage": "Adult"
+},
+{
+"id": 288394,
+"name": "Don",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-03-09T07:30:41Z",
+"zping": "2017-03-09T09:33:07+00:00",
+"lonlat": [
+-74.13608,
+32.90305
+],
+"length": "9 ft 1 in.",
+"weight": "311 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288409,
+"name": "MacAttack",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-03-01T05:54:44Z",
+"zping": "2017-02-19T00:49:09+00:00",
+"lonlat": [
+-74.0038,
+33.50317
+],
+"length": "12 ft 4 in.",
+"weight": "454 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288470,
+"name": "Sawtooth",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-02-06T07:41:46Z",
+"zping": "2017-02-02T21:39:42+00:00",
+"lonlat": [
+-42.92094,
+36.14281
+],
+"length": "7 ft 11 in.",
+"weight": "200 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288434,
+"name": "Lampiao",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2017-01-06T11:51:07Z",
+"zping": "2018-01-17T03:02:45+00:00",
+"lonlat": [
+-3.98291,
+5.27651
+],
+"length": "8 ft 3 in.",
+"weight": "273 lb",
+"gender": "Male",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Sub-Adult"
+},
+{
+"id": 288235,
+"name": "Machaca",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2017-01-06T11:44:30Z",
+"zping": "2019-03-01T18:44:28+00:00",
+"lonlat": [
+-8.73223,
+42.21081
+],
+"length": "8 ft 2 in.",
+"weight": "225 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288345,
+"name": "Helen",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2017-01-05T14:22:39Z",
+"zping": "2017-07-07T16:47:33+00:00",
+"lonlat": [
+22.20604,
+-34.0766
+],
+"length": "10 ft 2 in.",
+"weight": "765 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288373,
+"name": "Finley",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-12-29T12:44:35Z",
+"zping": "2016-12-01T03:27:33+00:00",
+"lonlat": [
+-95.75881,
+27.68659
+],
+"length": "10 ft",
+"weight": "361 lb",
+"gender": "Female",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288511,
+"name": "Buzz",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2016-12-27T22:31:17Z",
+"zping": "2016-12-26T08:20:30+00:00",
+"lonlat": [
+-53.9173,
+11.06574
+],
+"length": "8 ft 4 in.",
+"weight": "235 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288233,
+"name": "Triton",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2016-12-27T11:01:16Z",
+"zping": "2017-01-01T15:08:46+00:00",
+"lonlat": [
+-70.47552,
+31.28815
+],
+"length": "11 ft 1 in.",
+"weight": "358 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288499,
+"name": "Montauk",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-12-27T08:30:05Z",
+"zping": "2019-02-08T20:11:59+00:00",
+"lonlat": [
+-74.83455,
+36.24211
+],
+"length": "4 ft 8 in.",
+"weight": "55 lbs",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288466,
+"name": "Mahkato",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2016-12-06T10:42:18Z",
+"zping": "2016-12-10T13:33:10+00:00",
+"lonlat": [
+-55.43461,
+39.01181
+],
+"length": "8 ft 1 in.",
+"weight": "210 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288356,
+"name": "Betsy",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-11-27T02:04:22Z",
+"zping": "2018-07-22T09:46:54+00:00",
+"lonlat": [
+-60.44268,
+45.10331
+],
+"length": "12 ft 7 in.",
+"weight": "1,244 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Sub-Adult"
+},
+{
+"id": 288306,
+"name": "Leeuwin",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-11-09T10:49:29Z",
+"zping": "2017-03-07T09:47:09+00:00",
+"lonlat": [
+108.78215,
+-20.87385
+],
+"length": "9 ft 11 in.",
+"weight": "416 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288423,
+"name": "Paumanok",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-10-26T02:54:00Z",
+"zping": "2017-07-24T02:24:49+00:00",
+"lonlat": [
+-74.94913,
+38.15573
+],
+"length": "5 ft 1 in.",
+"weight": "92 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288519,
+"name": "Rocky Mazzanti",
+"species": "Whale Shark (Rhincodon typus)",
+"cat": "Sharks",
+"last_move": "2016-10-24T12:12:24Z",
+"zping": "2017-04-24T17:02:52+00:00",
+"lonlat": [
+-68.8206,
+38.5389
+],
+"length": "25 ft",
+"weight": "25,000 lb",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288416,
+"name": "Bigelow",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2016-09-19T07:52:51Z",
+"zping": "2016-09-26T22:02:39+00:00",
+"lonlat": [
+-65.23131,
+41.5172
+],
+"length": "7 ft 6 in.",
+"weight": "180 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288480,
+"name": "Hampton",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-09-19T03:24:52Z",
+"zping": "2017-07-11T20:41:24+00:00",
+"lonlat": [
+-71.8895,
+40.96603
+],
+"length": "4 ft 6 in.",
+"weight": "47 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288438,
+"name": "Peggy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-09-12T19:37:03Z",
+"zping": "2019-05-04T14:37:37+00:00",
+"lonlat": [
+-80.90367,
+31.35587
+],
+"length": "9 ft 3 in.",
+"weight": "304 lb",
+"gender": "Female",
+"tagged": "Wrightsville Beach, NC",
+"stage": "Juvenile"
+},
+{
+"id": 288492,
+"name": "Freo",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-09-02T16:34:52Z",
+"zping": "2016-11-06T01:15:31+00:00",
+"lonlat": [
+119.749,
+-19.9451
+],
+"length": "12 ft 10 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288414,
+"name": "Gotham",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-08-31T08:18:31Z",
+"zping": "2017-06-10T23:30:43+00:00",
+"lonlat": [
+-72.24836,
+40.7656
+],
+"length": "5 ft 2 in.",
+"weight": "78 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288318,
+"name": "Brunswick I",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2016-08-22T05:25:09Z",
+"zping": "2020-10-07T14:44:52+00:00",
+"lonlat": [
+-71.918334961,
+40.909361267
+],
+"length": "4 ft 10 in.",
+"weight": "64 lbs",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Young of the Year"
+},
+{
+"id": 288259,
+"name": "Viper",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-07-31T11:37:32Z",
+"zping": "2016-09-23T11:21:41+00:00",
+"lonlat": [
+-81.09713,
+30.44434
+],
+"length": "7 ft 6 in.",
+"weight": "157.6 lb",
+"gender": "Male",
+"tagged": "Fernandina Beach, FL",
+"stage": "Juvenile"
+},
+{
+"id": 288451,
+"name": "Johnny",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2016-07-28T10:55:38Z",
+"zping": "2016-12-21T15:36:51+00:00",
+"lonlat": [
+-56.49265,
+43.13098
+],
+"length": "8 ft 4 in.",
+"weight": "260 lb",
+"gender": "Male",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288444,
+"name": "Buddy",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2016-07-19T19:10:46Z",
+"zping": "2016-07-20T15:24:47+00:00",
+"lonlat": [
+-96.82643,
+27.73555
+],
+"length": "7 ft 10 in.",
+"weight": "170 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288238,
+"name": "Orlando",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-07-18T08:09:33Z",
+"zping": "2016-07-16T02:45:52+00:00",
+"lonlat": [
+-77.37162,
+34.38893
+],
+"length": "7 ft 8 in.",
+"weight": "164 lb",
+"gender": "Female",
+"tagged": "Wrightsville Beach, NC",
+"stage": "Juvenile"
+},
+{
+"id": 288449,
+"name": "Orlandinho",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-07-16T06:17:53Z",
+"zping": "2017-04-12T21:06:34+00:00",
+"lonlat": [
+-32.453556061,
+-3.858945195
+],
+"length": "6 ft 6 in.",
+"weight": "132 lb",
+"gender": "Male",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Juvenile"
+},
+{
+"id": 288485,
+"name": "Madeline",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-07-07T09:44:11Z",
+"zping": "2016-07-09T03:27:59+00:00",
+"lonlat": [
+-93.27724,
+28.13625
+],
+"length": "9 ft 3 in.",
+"weight": "294 lb",
+"gender": "Female",
+"tagged": "Port Aransas, TX",
+"stage": "Sub-Adult"
+},
+{
+"id": 288484,
+"name": "Carolina",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-07-07T07:50:39Z",
+"zping": "2019-04-08T17:00:08+00:00",
+"lonlat": [
+-77.17396,
+34.40339
+],
+"length": "9 ft 3 in.",
+"weight": "304 lb",
+"gender": "Female",
+"tagged": "Wrightsville Beach, NC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288384,
+"name": "Jax",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-06-21T03:43:43Z",
+"zping": "2016-08-11T23:07:40+00:00",
+"lonlat": [
+-79.243266729,
+33.044459468
+],
+"length": "12 ft 6 in.",
+"weight": "750 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288277,
+"name": "Trinity",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-06-03T13:36:03Z",
+"zping": "2016-10-08T08:13:22+00:00",
+"lonlat": [
+145.72476,
+-16.231
+],
+"length": "10 ft 7 in.",
+"weight": "591 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Adult"
+},
+{
+"id": 288351,
+"name": "Jacob",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2016-05-31T21:54:16Z",
+"zping": "2016-10-13T02:08:05+00:00",
+"lonlat": [
+-97.01985,
+26.643
+],
+"length": "8 ft 1 in.",
+"weight": "150 lb",
+"gender": "Male",
+"tagged": "Padre Island National Seashore, TX",
+"stage": "Adult"
+},
+{
+"id": 288441,
+"name": "Bill Nye",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2016-05-24T01:59:41Z",
+"zping": "2016-05-23T12:04:44+00:00",
+"lonlat": [
+-95.32838,
+28.65416
+],
+"length": "8 ft 1 in.",
+"weight": "200 lb",
+"gender": "Male",
+"tagged": "Padre Island National Seashore, TX",
+"stage": "Adult"
+},
+{
+"id": 288377,
+"name": "Hans",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2016-05-22T08:51:35Z",
+"zping": "2016-05-25T12:14:59+00:00",
+"lonlat": [
+-96.51263,
+27.86754
+],
+"length": "7 ft 2 in.",
+"weight": "160 lb",
+"gender": "Male",
+"tagged": "Padre Island National Seashore, TX",
+"stage": "Sub-Adult"
+},
+{
+"id": 288471,
+"name": "Georgia",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-05-06T06:55:55Z",
+"zping": "2017-09-10T22:31:13+00:00",
+"lonlat": [
+-78.39194,
+33.7993
+],
+"length": "8 ft 5 in.",
+"weight": "253 lb",
+"gender": "Female",
+"tagged": "Fernandina Beach, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 288262,
+"name": "AB",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-05-05T12:21:35Z",
+"zping": "2017-11-24T22:22:57+00:00",
+"lonlat": [
+-81.29169,
+30.85385
+],
+"length": "9 ft 7 in.",
+"weight": "395.5 lb",
+"gender": "Male",
+"tagged": "Fernandina Beach, FL",
+"stage": "Sub-Adult"
+},
+{
+"id": 288365,
+"name": "Catalina",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-05-03T06:41:09Z",
+"zping": "2018-05-30T15:20:11+00:00",
+"lonlat": [
+131.67581,
+-33.18042
+],
+"length": "11 ft 9 in.",
+"weight": "795 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288516,
+"name": "Daymond",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2016-04-27T12:31:14Z",
+"zping": "2016-04-30T02:36:52+00:00",
+"lonlat": [
+-89.81476,
+27.85305
+],
+"length": "6 ft",
+"weight": "120 lb",
+"gender": "Male",
+"tagged": "Corpus Christi, TX",
+"stage": "Sub-Adult"
+},
+{
+"id": 288317,
+"name": "Lazarus",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2016-04-05T17:16:09Z",
+"zping": "2016-04-20T02:47:26+00:00",
+"lonlat": [
+-96.76199,
+26.71391
+],
+"length": "10 ft 5 in.",
+"weight": "622 lb",
+"gender": "Female",
+"tagged": "Padre Island National Seashore, TX",
+"stage": "Adult"
+},
+{
+"id": 288388,
+"name": "Cathy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-03-08T05:38:07Z",
+"zping": "2016-04-09T04:58:33+00:00",
+"lonlat": [
+146.32139,
+-15.89379
+],
+"length": "7 ft",
+"weight": "452 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288267,
+"name": "Maroochy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-02-26T16:58:25Z",
+"zping": "2018-12-28T14:30:47+00:00",
+"lonlat": [
+152.3362,
+-24.20502
+],
+"length": "9 ft 9 in.",
+"weight": "526 lb",
+"gender": "Female",
+"tagged": "Fraser Island, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288223,
+"name": "Pablo",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2016-02-12T14:17:35Z",
+"zping": "2016-02-11T15:53:17+00:00",
+"lonlat": [
+-73.529,
+-36.01075
+],
+"length": "5 ft 25 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288455,
+"name": "SouthJaw",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-02-09T07:31:57Z",
+"zping": "",
+"lonlat": [
+-87.722167969,
+30.031055427
+],
+"length": "8 ft 5 in.",
+"weight": "200 lb",
+"gender": "Male",
+"tagged": "Gulf Of Mexico",
+"stage": "Juvenile"
+},
+{
+"id": 288239,
+"name": "Joseph",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-01-17T17:10:15Z",
+"zping": "2016-10-09T03:24:55+00:00",
+"lonlat": [
+-92.25591,
+28.94744
+],
+"length": "10 ft 6 in.",
+"weight": "372 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288308,
+"name": "Hannah",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2016-01-17T05:22:59Z",
+"zping": "2016-11-08T08:15:06+00:00",
+"lonlat": [
+145.88947,
+-16.12722
+],
+"length": "9 ft 1 in.",
+"weight": "315 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288293,
+"name": "Harry Ette",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-12-16T10:14:00Z",
+"zping": "2016-01-21T18:45:24+00:00",
+"lonlat": [
+-73.52621,
+36.1678
+],
+"length": "12 ft 4 in.",
+"weight": "850 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288497,
+"name": "Reveille",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2015-11-30T22:46:56Z",
+"zping": "2015-11-29T00:05:21+00:00",
+"lonlat": [
+-94.52752,
+29.08316
+],
+"length": "8 ft",
+"weight": "180 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288339,
+"name": "Lemanja",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-11-26T02:31:42Z",
+"zping": "2016-02-22T00:52:34+00:00",
+"lonlat": [
+-35.38654,
+-4.87503
+],
+"length": "6 ft 5 in.",
+"weight": "99 lb",
+"gender": "Female",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Juvenile"
+},
+{
+"id": 288491,
+"name": "Miss Michalove",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-11-24T11:05:34Z",
+"zping": "2016-10-22T23:34:50+00:00",
+"lonlat": [
+-79.99349,
+32.50745
+],
+"length": "11 ft 2 in.",
+"weight": "650 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288506,
+"name": "Perth",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-11-15T19:44:10Z",
+"zping": "2016-12-31T14:40:39+00:00",
+"lonlat": [
+115.41454,
+-14.49287
+],
+"length": "13 ft 3 in.",
+"weight": "1196.4 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288490,
+"name": "Wyatt",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2015-11-06T08:35:10Z",
+"zping": "2017-04-01T15:10:07+00:00",
+"lonlat": [
+-96.83526,
+26.82696
+],
+"length": "7 ft 2 in.",
+"weight": "102 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288494,
+"name": "Katya (tiger shark)",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-10-14T16:44:53Z",
+"zping": "2015-11-24T07:24:27+00:00",
+"lonlat": [
+145.7545,
+-16.48548
+],
+"length": "8 ft 5 in.",
+"weight": "242 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288265,
+"name": "Carl",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2015-10-04T10:25:21Z",
+"zping": "2015-10-04T09:40:41+00:00",
+"lonlat": [
+-61.69751,
+43.45859
+],
+"length": "6 ft 9 in.",
+"weight": "150 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288343,
+"name": "Mackay",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-09-26T21:19:31Z",
+"zping": "2016-01-26T20:25:51+00:00",
+"lonlat": [
+145.8843,
+-16.40799
+],
+"length": "9 ft 7 in.",
+"weight": "291 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288420,
+"name": "Cyndi",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2015-09-22T00:00:43Z",
+"zping": "2015-09-21T23:45:07+00:00",
+"lonlat": [
+27.36755,
+-34.78497
+],
+"length": "14 ft 6 in.",
+"weight": "2257 lb",
+"gender": "Female",
+"tagged": "Gansbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288243,
+"name": "Elias",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2015-09-11T10:04:49Z",
+"zping": "2016-07-04T11:43:37+00:00",
+"lonlat": [
+-72.21113,
+40.90197
+],
+"length": "6 ft 75 in.",
+"weight": "100 lb",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Juvenile"
+},
+{
+"id": 288336,
+"name": "Nickol",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-08-31T19:57:54Z",
+"zping": "2017-06-14T08:02:11+00:00",
+"lonlat": [
+113.60975,
+-22.39184
+],
+"length": "11 ft 7 in.",
+"weight": "712.5 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288505,
+"name": "Ningaloo",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-08-23T22:15:31Z",
+"zping": "2019-03-11T08:28:54+00:00",
+"lonlat": [
+117.65322,
+-19.83863
+],
+"length": "12 ft 2 in.",
+"weight": "868 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288323,
+"name": "CHIPS",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-08-20T05:27:03Z",
+"zping": "2016-03-23T04:56:38+00:00",
+"lonlat": [
+145.95259,
+-16.47788
+],
+"length": "6 ft 9.5 in.",
+"weight": "88 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288510,
+"name": "Zac",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-08-09T05:03:07Z",
+"zping": "2016-10-31T23:30:02+00:00",
+"lonlat": [
+146.19165,
+-16.59927
+],
+"length": "11 ft 9 in.",
+"weight": "925 lb",
+"gender": "Female",
+"tagged": "Cairns, Australia",
+"stage": "Adult"
+},
+{
+"id": 288327,
+"name": "Sunny",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-08-02T23:31:11Z",
+"zping": "2018-05-19T17:41:51+00:00",
+"lonlat": [
+113.74811,
+-23.07573
+],
+"length": "13 ft 3 in.",
+"weight": "962 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288520,
+"name": "Bindi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-07-20T23:06:24Z",
+"zping": "2015-07-09T17:46:01+00:00",
+"lonlat": [
+113.22118,
+-23.38833
+],
+"length": "12 ft 3 in.",
+"weight": "518 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288288,
+"name": "Chessie",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-07-05T19:15:43Z",
+"zping": "2015-07-03T22:53:21+00:00",
+"lonlat": [
+-71.66673,
+40.54395
+],
+"length": "12 ft 2 in.",
+"weight": "1200 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288435,
+"name": "Gnaraloo",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-24T07:24:37Z",
+"zping": "2016-05-23T23:38:34+00:00",
+"lonlat": [
+113.44361,
+-25.07376
+],
+"length": "12 ft 07 in.",
+"weight": "835 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288281,
+"name": "Alice",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-21T20:08:41Z",
+"zping": "2016-10-27T11:13:11+00:00",
+"lonlat": [
+113.73509,
+-22.90337
+],
+"length": "9 ft 5 in.",
+"weight": "354 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Sub-Adult"
+},
+{
+"id": 288304,
+"name": "Jedda",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-20T02:27:13Z",
+"zping": "2016-04-28T20:00:58+00:00",
+"lonlat": [
+153.29249,
+-24.47629
+],
+"length": "11 ft 8 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Fraser Island, Australia",
+"stage": "Adult"
+},
+{
+"id": 288399,
+"name": "Kimberley",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-19T17:47:39Z",
+"zping": "2015-10-08T22:05:15+00:00",
+"lonlat": [
+117.12668,
+-20.31509
+],
+"length": "10 ft 5 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288474,
+"name": "Philip",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2015-06-12T01:08:59Z",
+"zping": "2015-09-27T13:48:21+00:00",
+"lonlat": [
+31.8351,
+-29.19933
+],
+"length": "10 ft 5 in.",
+"weight": "825 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288382,
+"name": "Adelaide",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-07T02:14:14Z",
+"zping": "2017-01-23T07:09:20+00:00",
+"lonlat": [
+113.74242,
+-23.09703
+],
+"length": "12 ft 10 in.",
+"weight": "1027 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288328,
+"name": "Ned",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-06-02T16:43:42Z",
+"zping": "2015-09-10T04:59:28+00:00",
+"lonlat": [
+148.01779,
+-10.39824
+],
+"length": "7 ft 6 in.",
+"weight": "154 lb",
+"gender": "Male",
+"tagged": "Cairns, Australia",
+"stage": "Juvenile"
+},
+{
+"id": 288392,
+"name": "Quang",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-05-29T18:48:23Z",
+"zping": "2015-06-16T21:23:37+00:00",
+"lonlat": [
+113.72093,
+-22.83051
+],
+"length": "8 ft 10 in.",
+"weight": "268 lb",
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Juvenile"
+},
+{
+"id": 288245,
+"name": "Genie",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2015-05-29T05:53:33Z",
+"zping": "2017-01-14T03:57:43+00:00",
+"lonlat": [
+-73.76618,
+33.24771
+],
+"length": "14 ft 8 in.",
+"weight": "2,010 lbs",
+"gender": "Female",
+"tagged": "Cape Cod, MA",
+"stage": "Adult"
+},
+{
+"id": 288272,
+"name": "Cate Ells",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2015-05-11T12:24:48Z",
+"zping": "",
+"lonlat": [
+-74.75034,
+38.12627
+],
+"length": "6 ft 6 in.",
+"weight": "78 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288255,
+"name": "ANZAC",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-05-08T19:45:52Z",
+"zping": "2017-05-29T14:03:03+00:00",
+"lonlat": [
+113.67879,
+-22.80156
+],
+"length": "12 ft 10 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Ningaloo Reef, Australia",
+"stage": "Adult"
+},
+{
+"id": 288348,
+"name": "Enric",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-04-09T21:16:09Z",
+"zping": "2015-07-04T23:37:29+00:00",
+"lonlat": [
+-90.961,
+-1.04492
+],
+"length": "11 ft 4 in.",
+"weight": "130 lb",
+"gender": "Male",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288250,
+"name": "Bailey",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-03-25T19:53:57Z",
+"zping": "2015-10-25T23:50:57+00:00",
+"lonlat": [
+-81.00895,
+30.31214
+],
+"length": "12 ft 2 in.",
+"weight": "800 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288279,
+"name": "Louise",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2015-03-06T14:16:11Z",
+"zping": "2015-04-27T16:32:57+00:00",
+"lonlat": [
+80.16272,
+-23.23008
+],
+"length": "11 ft 6 in.",
+"weight": "745 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288415,
+"name": "Sam Houston",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2015-02-18T17:31:02Z",
+"zping": "2015-07-06T16:28:51+00:00",
+"lonlat": [
+-95.75511,
+26.22021
+],
+"length": "10 ft 2 in.",
+"weight": "361 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288473,
+"name": "Yolanda",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-12-30T23:46:20Z",
+"zping": "2014-12-30T15:33:46+00:00",
+"lonlat": [
+-90.50394,
+-0.49887
+],
+"length": "12 ft 7 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288458,
+"name": "Andre",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-12-24T07:57:33Z",
+"zping": "2014-12-27T05:52:07+00:00",
+"lonlat": [
+23.13918,
+-35.31988
+],
+"length": "9 ft 6 in.",
+"weight": "504 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288241,
+"name": "Castelo Branco",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-12-02T11:54:52Z",
+"zping": "2014-12-02T02:53:05+00:00",
+"lonlat": [
+-24.2559,
+5.57222
+],
+"length": "6 ft 7.5 in.",
+"weight": "83 lb",
+"gender": "Male",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Sub-Adult"
+},
+{
+"id": 288346,
+"name": "Tupi",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-11-03T05:22:51Z",
+"zping": "1970-01-01T09:33:35+00:00",
+"lonlat": [
+-32.43569,
+-3.89355
+],
+"length": "8 ft 2.8 in.",
+"weight": "179 lb",
+"gender": "Male",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Juvenile"
+},
+{
+"id": 288228,
+"name": "Septima",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-09-25T11:01:45Z",
+"zping": "2016-03-01T15:38:12+00:00",
+"lonlat": [
+-74.47037,
+35.90723
+],
+"length": "12 ft 8 in.",
+"weight": "1,000 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288371,
+"name": "Jaimie",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-09-23T10:59:47Z",
+"zping": "2016-12-15T00:18:13+00:00",
+"lonlat": [
+-62.20488,
+40.64373
+],
+"length": "9 ft",
+"weight": "263 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288244,
+"name": "Bonac",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-09-23T02:13:43Z",
+"zping": "2014-09-06T15:51:24+00:00",
+"lonlat": [
+-61.51601,
+38.734
+],
+"length": "9 ft 8 in.",
+"weight": "216 lb",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Adult"
+},
+{
+"id": 288472,
+"name": "Floreana",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-09-01T10:08:24Z",
+"zping": "2014-10-05T10:54:02+00:00",
+"lonlat": [
+-90.29648,
+-0.37863
+],
+"length": "6 ft 11 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288220,
+"name": "Emma",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-08-29T11:47:34Z",
+"zping": "2015-02-27T11:34:27+00:00",
+"lonlat": [
+-80.81086,
+2.10503
+],
+"length": "8 ft 3 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288450,
+"name": "Big Kahuna",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-08-27T11:02:58Z",
+"zping": "2015-09-17T04:03:44+00:00",
+"lonlat": [
+-74.44017,
+38.16899
+],
+"length": "6 ft 10 in.",
+"weight": "99 lb",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288316,
+"name": "Hunter",
+"species": "Scalloped Hammerhead (Sphyrna lewini)",
+"cat": "Sharks",
+"last_move": "2014-08-23T07:03:39Z",
+"zping": "2016-07-30T08:17:20+00:00",
+"lonlat": [
+-96.995181431,
+27.658900371
+],
+"length": "9 ft",
+"weight": "261 lb",
+"gender": "Male",
+"tagged": "Port Aransas, TX",
+"stage": "Adult"
+},
+{
+"id": 288456,
+"name": "Kekoa",
+"species": "Green Sea Turtle (Chelonia mydas)",
+"cat": "Turtles",
+"last_move": "2014-08-20T06:58:01Z",
+"zping": "2015-08-10T21:32:50+00:00",
+"lonlat": [
+-156.463623047,
+20.504209522
+],
+"length": "19 in.",
+"weight": "36.3 lb",
+"gender": "N/A",
+"tagged": "South Maui, HI",
+"stage": "Sub-Adult"
+},
+{
+"id": 288215,
+"name": "Bezerra",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-08-17T11:30:42Z",
+"zping": "2015-02-13T10:56:21+00:00",
+"lonlat": [
+-32.36485,
+-3.7876
+],
+"length": "8 ft 11 in.",
+"weight": "321 lb",
+"gender": "Female",
+"tagged": "Fernando de Noronha, Brazil",
+"stage": "Sub-Adult"
+},
+{
+"id": 288439,
+"name": "Chris Nic",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2014-08-12T03:12:27Z",
+"zping": "2014-08-10T09:22:01+00:00",
+"lonlat": [
+-69.81907,
+40.86226
+],
+"length": "6 ft",
+"weight": "112 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288513,
+"name": "Guayasamin",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-08-08T09:17:26Z",
+"zping": "2014-08-20T11:03:22+00:00",
+"lonlat": [
+-90.2801,
+-0.41052
+],
+"length": "6 ft 7 in.",
+"weight": "116 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288493,
+"name": "Fritz",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-07-28T19:30:04Z",
+"zping": "2016-01-19T10:02:22+00:00",
+"lonlat": [
+-76.29839,
+34.61921
+],
+"length": "10 ft 4 in.",
+"weight": "425 lb",
+"gender": "Male",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288495,
+"name": "Anne Morrow",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-07-25T17:20:27Z",
+"zping": "2015-03-26T02:34:05+00:00",
+"lonlat": [
+-80.73115,
+31.33546
+],
+"length": "10 ft 2 in.",
+"weight": "500 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288385,
+"name": "Isabella",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2014-07-23T11:19:59Z",
+"zping": "",
+"lonlat": [
+-70.97717,
+40.07382
+],
+"length": "5 ft 4 in.",
+"weight": "74 lb",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288379,
+"name": "Itabaca",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-07-22T00:33:37Z",
+"zping": "2014-07-21T15:32:48+00:00",
+"lonlat": [
+-90.18634,
+-0.55376
+],
+"length": "8 ft 2 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288459,
+"name": "Clara",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-07-16T06:47:27Z",
+"zping": "",
+"lonlat": [
+-80.580545475,
+32.164169602
+],
+"length": "8 ft 8 in.",
+"weight": "175 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288454,
+"name": "Amy",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-07-08T06:31:56Z",
+"zping": "2014-07-08T22:31:30+00:00",
+"lonlat": [
+-80.580545475,
+32.164169602
+],
+"length": "10 ft 5 in.",
+"weight": "475 lb",
+"gender": "Female",
+"tagged": "Port Royal Sound, SC",
+"stage": "Adult"
+},
+{
+"id": 288266,
+"name": "Oprah",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-07-06T13:57:28Z",
+"zping": "2014-07-07T12:30:26+00:00",
+"lonlat": [
+21.15244,
+-34.60661
+],
+"length": "9 ft 10 in.",
+"weight": "686 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288430,
+"name": "Sylvia",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-06-29T21:05:08Z",
+"zping": "2015-11-25T19:03:59+00:00",
+"lonlat": [
+-90.28381,
+-0.44068
+],
+"length": "6 ft 11 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288225,
+"name": "Albertina",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-06-27T07:33:40Z",
+"zping": "2014-06-26T16:30:34+00:00",
+"lonlat": [
+22.3721,
+-34.23627
+],
+"length": "11 ft 6 in.",
+"weight": "1110 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288263,
+"name": "Beatriz",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2014-06-22T16:56:21Z",
+"zping": "2015-09-06T04:10:37+00:00",
+"lonlat": [
+-92.08733,
+1.71873
+],
+"length": "6 ft 2 in.",
+"weight": "127 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288305,
+"name": "Lonesome Jorgita",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-06-20T11:44:53Z",
+"zping": "2016-06-09T14:14:40+00:00",
+"lonlat": [
+-90.31651,
+-0.47315
+],
+"length": "6 ft 2 in.",
+"weight": "176 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288523,
+"name": "April",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2014-06-17T20:17:03Z",
+"zping": "2014-06-17T07:54:32+00:00",
+"lonlat": [
+-71.98876,
+39.65435
+],
+"length": "5 ft",
+"weight": "103 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Juvenile"
+},
+{
+"id": 288501,
+"name": "Diane",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-06-08T11:36:01Z",
+"zping": "2015-08-05T00:57:05+00:00",
+"lonlat": [
+-75.32382,
+-30.39831
+],
+"length": "4 ft 63 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Sub-Adult"
+},
+{
+"id": 288212,
+"name": "Al",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-06-01T11:51:10Z",
+"zping": "2014-05-26T15:40:34+00:00",
+"lonlat": [
+-80.834000156,
+31.934851763
+],
+"length": "9 ft 2 in.",
+"weight": "250 lb",
+"gender": "Male",
+"tagged": "Port Royal Sound, SC",
+"stage": "Sub-Adult"
+},
+{
+"id": 288396,
+"name": "Yolanda",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": "2014-05-27T12:34:22Z",
+"zping": "2014-07-06T10:35:09+00:00",
+"lonlat": [
+-90.34898,
+-0.48127
+],
+"length": "9 ft",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288299,
+"name": "Luis",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-05-23T15:45:34Z",
+"zping": "2014-06-12T02:54:55+00:00",
+"lonlat": [
+-82.37071,
+-19.59155
+],
+"length": "4 ft 17 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288349,
+"name": "Pat",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-05-22T07:04:41Z",
+"zping": "2014-05-21T00:07:52+00:00",
+"lonlat": [
+-90.28842,
+-0.45589
+],
+"length": "6 ft 7 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288261,
+"name": "Leon III",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-05-18T09:03:21Z",
+"zping": "2014-05-22T15:06:37+00:00",
+"lonlat": [
+-76.43594,
+-30.12295
+],
+"length": "4 ft 83 in.",
+"weight": null,
+"gender": "Male",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288393,
+"name": "Gabriela",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-05-15T00:47:15Z",
+"zping": "2014-05-18T14:28:20+00:00",
+"lonlat": [
+-78.28664,
+-30.97916
+],
+"length": "3 ft 75 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288357,
+"name": "Judy",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-05-11T12:21:09Z",
+"zping": "2015-07-28T12:23:28+00:00",
+"lonlat": [
+-90.28923,
+-0.43636
+],
+"length": "7 ft 5 in.",
+"weight": "186 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288452,
+"name": "Michelle",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-05-06T23:25:52Z",
+"zping": "2014-06-30T06:35:52+00:00",
+"lonlat": [
+-78.36341,
+-31.21465
+],
+"length": "5 ft 54 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288219,
+"name": "Beamer",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-05-03T11:46:16Z",
+"zping": "2014-06-17T04:57:13+00:00",
+"lonlat": [
+-83.08239,
+10.00592
+],
+"length": "9 ft",
+"weight": "200 lb",
+"gender": "Male",
+"tagged": "Montauk, NY",
+"stage": "Sub-Adult"
+},
+{
+"id": 288335,
+"name": "Berlanga",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-04-25T12:49:58Z",
+"zping": "2014-07-19T19:02:31+00:00",
+"lonlat": [
+-90.29276,
+-0.47667
+],
+"length": "6 ft 7 in.",
+"weight": "105 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288453,
+"name": "Sylvia Saez",
+"species": "Blue Shark (Prionace glauca)",
+"cat": "Sharks",
+"last_move": "2014-04-22T20:04:09Z",
+"zping": "2014-05-06T10:46:04+00:00",
+"lonlat": [
+-74.31998,
+-28.65648
+],
+"length": "4 ft 88 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Juan Fern\u00e1ndez Islands, Chile",
+"stage": "Juvenile"
+},
+{
+"id": 288445,
+"name": "Encantada",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2014-04-19T13:06:17Z",
+"zping": "2014-07-17T09:53:14+00:00",
+"lonlat": [
+-92.01047,
+1.67098
+],
+"length": "7 ft 4 in.",
+"weight": "151 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288464,
+"name": "Alisha",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-04-03T21:48:57Z",
+"zping": "2014-04-11T11:21:09+00:00",
+"lonlat": [
+56.36876,
+-27.63354
+],
+"length": "12 ft 10 in.",
+"weight": "1337 lb",
+"gender": "Female",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288338,
+"name": "Vindication",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-04-03T17:18:58Z",
+"zping": "2014-04-01T07:02:01+00:00",
+"lonlat": [
+18.50717,
+-34.1229
+],
+"length": "13 ft 9 in.",
+"weight": "1460 lb",
+"gender": "Female",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288498,
+"name": "Courage",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-04-02T02:53:56Z",
+"zping": "2014-06-15T17:12:44+00:00",
+"lonlat": [
+49.90936,
+-28.1058
+],
+"length": "12 ft 6 in.",
+"weight": "1372 lb",
+"gender": "Male",
+"tagged": "Struisbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288432,
+"name": "Gisela",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-03-31T13:48:51Z",
+"zping": "2014-05-17T07:45:23+00:00",
+"lonlat": [
+-90.33955,
+-0.37823
+],
+"length": "6 ft 8 in.",
+"weight": "109 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288368,
+"name": "Poseidon",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-03-29T10:14:28Z",
+"zping": "2014-03-29T01:25:05+00:00",
+"lonlat": [
+33.701823027,
+-25.170547565
+],
+"length": "8 ft 9 in.",
+"weight": "409 lb",
+"gender": "Male",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288253,
+"name": "Rizzilient",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2014-03-19T13:55:06Z",
+"zping": "2014-03-10T04:48:32+00:00",
+"lonlat": [
+-8.78464,
+41.39187
+],
+"length": "5 ft",
+"weight": "84 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Juvenile"
+},
+{
+"id": 288214,
+"name": "Saltarina",
+"species": "Blacktip Shark (Carcharhinus limbatus)",
+"cat": "Sharks",
+"last_move": "2014-03-14T00:58:27Z",
+"zping": "2014-06-04T01:05:29+00:00",
+"lonlat": [
+-90.29596,
+-0.48968
+],
+"length": "6 ft 3 in.",
+"weight": "186 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288447,
+"name": "Nemo",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-24T03:51:39Z",
+"zping": "2014-02-27T04:23:49+00:00",
+"lonlat": [
+-97.41092,
+0.52877
+],
+"length": "5 ft 16 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288488,
+"name": "Caroline",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-23T20:32:57Z",
+"zping": "2014-06-18T19:36:08+00:00",
+"lonlat": [
+-97.3264,
+2.05806
+],
+"length": "4 ft 41 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288486,
+"name": "Nicole",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-18T11:57:30Z",
+"zping": "2014-02-22T22:59:58+00:00",
+"lonlat": [
+-90.29665,
+-0.41823
+],
+"length": "4 ft 66 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Young of the Year"
+},
+{
+"id": 288360,
+"name": "Riley",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-02-18T09:26:32Z",
+"zping": "2014-10-20T03:45:06+00:00",
+"lonlat": [
+19.17144,
+-34.61069
+],
+"length": "10 ft 3 in.",
+"weight": "664 lb",
+"gender": "Male",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288521,
+"name": "Manuelita",
+"species": "Silky Shark (Carcharhinus falciformis)",
+"cat": "Sharks",
+"last_move": "2014-02-11T10:52:49Z",
+"zping": "2014-02-22T02:09:11+00:00",
+"lonlat": [
+-92.01958,
+1.69802
+],
+"length": "7 ft 4 in.",
+"weight": "151 lb",
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Adult"
+},
+{
+"id": 288283,
+"name": "Isabela",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-07T09:02:16Z",
+"zping": "",
+"lonlat": [
+-90.282103941,
+-0.406633385
+],
+"length": null,
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288302,
+"name": "Sherril",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-07T09:00:44Z",
+"zping": "",
+"lonlat": [
+-90.282103941,
+-0.406633385
+],
+"length": "4 ft 41 in.",
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Young of the Year"
+},
+{
+"id": 288294,
+"name": "Marilin",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-07T08:53:24Z",
+"zping": "",
+"lonlat": [
+-90.282103941,
+-0.406633385
+],
+"length": null,
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Juvenile"
+},
+{
+"id": 288257,
+"name": "Susan",
+"species": "Hammerhead Shark (Sphyrnidae)",
+"cat": "Sharks",
+"last_move": "2014-02-07T08:49:21Z",
+"zping": "",
+"lonlat": [
+-90.282103941,
+-0.406633385
+],
+"length": null,
+"weight": null,
+"gender": "Female",
+"tagged": "Gal\u00e1pagos Islands, Ecuador",
+"stage": "Sub-Adult"
+},
+{
+"id": 288496,
+"name": "Nico",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2014-01-29T00:06:59Z",
+"zping": "2014-02-28T10:59:20+00:00",
+"lonlat": [
+19.41728,
+-34.64291
+],
+"length": "9 ft 9 in.",
+"weight": "617 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288287,
+"name": "Kathryn",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-10-27T11:11:05Z",
+"zping": "2014-10-11T05:46:36+00:00",
+"lonlat": [
+19.33186,
+-34.45334
+],
+"length": "15 ft",
+"weight": "2430 lb",
+"gender": "Female",
+"tagged": "False Bay, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288242,
+"name": "Maddox",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-09-29T14:02:41Z",
+"zping": "2014-12-17T05:40:39+00:00",
+"lonlat": [
+32.00327,
+-29.05339
+],
+"length": "13 ft 9 in.",
+"weight": "2100 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288404,
+"name": "Miguel",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-09-06T06:58:34Z",
+"zping": "",
+"lonlat": [
+22.23955,
+-34.18971
+],
+"length": "10 ft 2 in.",
+"weight": "657 lb",
+"gender": "Male",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288398,
+"name": "Princess",
+"species": "Shortfin Mako Shark (Isurus oxyrinchus)",
+"cat": "Sharks",
+"last_move": "2013-09-02T05:33:45Z",
+"zping": "",
+"lonlat": [
+-73.25857,
+40.47884
+],
+"length": "5 ft 6 in.",
+"weight": "125 lb",
+"gender": "Female",
+"tagged": "Montauk, NY",
+"stage": "Juvenile"
+},
+{
+"id": 288489,
+"name": "Lesley",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-08-30T10:30:45Z",
+"zping": "",
+"lonlat": [
+35.66405,
+-24.13625
+],
+"length": "13 ft 8 in.",
+"weight": "1742 lb",
+"gender": "Female",
+"tagged": "False Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288321,
+"name": "Lori Anne",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2013-07-30T16:31:33Z",
+"zping": "2014-03-07T06:31:30+00:00",
+"lonlat": [
+-79.84442,
+26.88904
+],
+"length": "7 ft 8 in.",
+"weight": "284 lb",
+"gender": "Female",
+"tagged": "Boca Grande",
+"stage": "Adult"
+},
+{
+"id": 288417,
+"name": "Gina",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2013-07-09T00:25:44Z",
+"zping": "",
+"lonlat": [
+-82.67562,
+26.2737
+],
+"length": "8 ft 2 in.",
+"weight": "302 lb",
+"gender": "Female",
+"tagged": "Boca Grande",
+"stage": "Adult"
+},
+{
+"id": 288401,
+"name": "Perseverance",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-07-05T01:55:43Z",
+"zping": "",
+"lonlat": [
+21.81105,
+-34.58318
+],
+"length": "8 ft 8 in.",
+"weight": "134 lb",
+"gender": "Female",
+"tagged": "Algoa Bay, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288310,
+"name": "Sabrina",
+"species": "Bull Shark (Carcharhinus leucas)",
+"cat": "Sharks",
+"last_move": "2013-06-28T00:37:40Z",
+"zping": "",
+"lonlat": [
+-82.33105,
+26.66541
+],
+"length": "8 ft 6 in.",
+"weight": "287 lb",
+"gender": "Female",
+"tagged": "Boca Grande",
+"stage": "Adult"
+},
+{
+"id": 288295,
+"name": "Success",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-06-27T11:54:07Z",
+"zping": "2015-11-02T18:13:49+00:00",
+"lonlat": [
+23.22335,
+-34.29024
+],
+"length": "16 ft 7 in.",
+"weight": "3583 lb",
+"gender": "Female",
+"tagged": "Struisbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288290,
+"name": "Marcella",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-06-07T18:59:13Z",
+"zping": "2014-07-14T06:28:54+00:00",
+"lonlat": [
+22.11632,
+-34.14056
+],
+"length": "11 ft 10 in.",
+"weight": "1154 lb",
+"gender": "Female",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288313,
+"name": "Sellendilloh",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-05-25T05:08:01Z",
+"zping": "2014-03-24T20:39:01+00:00",
+"lonlat": [
+32.96623,
+-26.55529
+],
+"length": "8 ft 3 in.",
+"weight": "319 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288358,
+"name": "Jill",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-04-26T13:01:44Z",
+"zping": "",
+"lonlat": [
+20.41706,
+-34.58884
+],
+"length": "9 ft 7 in.",
+"weight": "639 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288229,
+"name": "Lyla Grace",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-03-15T23:34:21Z",
+"zping": "",
+"lonlat": [
+37.39159,
+-20.11549
+],
+"length": "2 ft 11 in.",
+"weight": "75 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288387,
+"name": "Maureen",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2013-03-12T14:26:53Z",
+"zping": "",
+"lonlat": [
+18.37992,
+-33.89788
+],
+"length": "14 ft 6 in.",
+"weight": "2239 lb",
+"gender": "Female",
+"tagged": "Struisbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288512,
+"name": "Albert",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-12-18T12:12:19Z",
+"zping": "2014-07-13T15:03:09+00:00",
+"lonlat": [
+22.83495,
+-34.23066
+],
+"length": "9 ft 8 in.",
+"weight": "486 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288227,
+"name": "Luis Antonio",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-12-09T18:24:08Z",
+"zping": "",
+"lonlat": [
+32.05965,
+-29.12723
+],
+"length": "10 ft 10 in.",
+"weight": "909 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Adult"
+},
+{
+"id": 288221,
+"name": "Princess Fi",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-11-02T10:44:19Z",
+"zping": "2014-03-20T07:51:50+00:00",
+"lonlat": [
+22.14008,
+-34.1574
+],
+"length": "8 ft 3 in.",
+"weight": "319 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288391,
+"name": "Brenda",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-10-19T06:16:44Z",
+"zping": "",
+"lonlat": [
+34.6268,
+-24.78078
+],
+"length": "12 ft 2 in.",
+"weight": "1310 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288405,
+"name": "Madiba",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-10-10T00:02:00Z",
+"zping": "",
+"lonlat": [
+24.32529,
+-34.3451
+],
+"length": "9 ft 8 in.",
+"weight": "659 lb",
+"gender": "Male",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288460,
+"name": "Redemption",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-08-26T12:48:22Z",
+"zping": "2014-04-04T10:12:54+00:00",
+"lonlat": [
+19.40259,
+-34.64691
+],
+"length": "10 ft 6 in.",
+"weight": "826 lb",
+"gender": "Male",
+"tagged": "Gansbaai, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288254,
+"name": "Maya",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-08-15T01:55:20Z",
+"zping": "",
+"lonlat": [
+23.1781,
+-34.16488
+],
+"length": "7 ft 6 in.",
+"weight": "195 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 288216,
+"name": "Dorien",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-06-12T06:21:58Z",
+"zping": "2014-04-25T13:51:01+00:00",
+"lonlat": [
+19.2782,
+-34.54987
+],
+"length": "9 ft 9 in.",
+"weight": "775 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288517,
+"name": "Edna",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-06-07T19:52:16Z",
+"zping": "",
+"lonlat": [
+32.36102,
+-29.35089
+],
+"length": "14 ft 2 in.",
+"weight": "2803 lb",
+"gender": "Female",
+"tagged": "False Bay, South Africa",
+"stage": "Sub-Adult"
+},
+{
+"id": 288291,
+"name": "Sofia",
+"species": "White Shark (Carcharodon carcharias)",
+"cat": "Sharks",
+"last_move": "2012-05-08T10:27:42Z",
+"zping": "",
+"lonlat": [
+27.368,
+-33.628
+],
+"length": "8 ft 6 in.",
+"weight": "344 lb",
+"gender": "Female",
+"tagged": "Mossel Bay, South Africa",
+"stage": "Juvenile"
+},
+{
+"id": 309150,
+"name": "Anthony",
+"species": "Broadbill Swordfish (Xiphias gladius)",
+"cat": "Swordfish",
+"last_move": null,
+"zping": "",
+"lonlat": [
+-79.0688,
+27.3682
+],
+"length": "7 ft 3 in.",
+"weight": "320 lbs",
+"gender": "N/A",
+"tagged": "Fort Lauderdale, FL",
+"stage": "Adult"
+},
+{
+"id": 384782,
+"name": "Belinda",
+"species": "Tiger Shark (Galeocerdo cuvier)",
+"cat": "Sharks",
+"last_move": null,
+"zping": "",
+"lonlat": [
+148.4178,
+-19.96494
+],
+"length": "12 ft 2 in.",
+"weight": "851 lbs",
+"gender": "Female",
+"tagged": "Whitsunday Islands, Australia",
+"stage": "Adult"
+}
+]

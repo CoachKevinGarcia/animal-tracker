@@ -1,0 +1,23 @@
+movebank 2911040 Galapagos Albatrosses -> 200 163.4 s 7944 bytes; 28 individuals; newest: [('2008-11-06 18:00', 'unbanded-159', 'Phoebastria irrorata'), ('2008-10-13 12:00', 'unbanded-156', 'Phoebastria irrorata'), ('2008-10-03 15:00', 'unbanded-153', 'Phoebastria irrorata'), ('2008-09-28 13:31', '1163-1163', 'Phoebastria irrorata'), ('2008-09-15 13:30', '3275-30662', 'Phoebastria irrorata'), ('2008-09-09 22:30', 'unbanded-154', 'Phoebastria irrorata')]
+movebank 16880941 Turkey vultures -> 200 90.9 s 5166 bytes; 19 individuals; newest: [('2013-03-19 03:00', 'Steamhouse 2', 'Cathartes aura'), ('2013-03-18 22:00', 'Irma', 'Cathartes aura'), ('2013-03-15 12:00', 'Leo', 'Cathartes aura'), ('2012-10-21 21:01', 'Mary', 'Cathartes aura'), ('2012-10-12 03:39', 'Whitey', 'Cathartes aura'), ('2012-10-03 21:00', 'Mark', 'Cathartes aura')]
+movebank 21231406 White Stork SW Germany -> 0 280.6 s 44 bytes; b"TimeoutError('The read operation timed out')"
+movebank 76367850 White Stork RLP -> 429 1.2 s 127 bytes; b'You have triggered a rate limiting mechanism. Please retry your request again later. For questions contact support@movebank.org'
+movebank 173641633 White Stork Bavaria -> 429 0.6 s 127 bytes; b'You have triggered a rate limiting mechanism. Please retry your request again later. For questions contact support@movebank.org'
+ocearch pois 200 442186
+ocearch animals 478 top: [('Pesto', 'Turtles', '2026-12-23T18:18:30.700000Z'), ('Breton', 'Sharks', '2026-12-23T18:12:39.519000Z'), ('Priscilla', 'Turtles', '2026-12-23T17:03:52.848000Z'), ('JTS#2', 'Sharks', '2026-12-23T16:32:38.535000Z'), ('Tupelo', 'Turtles', '2026-12-23T12:51:39.010000Z'), ('Tallulah', 'Turtles', '2026-12-23T08:10:36.346000Z'), ('Jason', 'Sharks', '2026-12-23T03:15:17Z'), ('Hopper', 'Sharks', '2026-12-23T01:37:11.478000Z'), ('Cross', 'Sharks', '2026-12-22T14:17:01Z'), ('Mira', 'Sharks', '2026-12-20T17:46:02.539000Z'), ('Beau', 'Sharks', '2026-12-19T20:19:21.200000Z'), ('Anne', 'Sharks', '2026-12-19T11:16:14.696000Z')]
+ocearch Pesto pois/%d/motion/with-meta/ -> 200 584085
+ocearch Pesto pois/%d/motion/ -> 200 583968
+ocearch Pesto pois/%d/ -> 401 58
+ocearch Breton pois/%d/motion/with-meta/ -> 200 182654
+ocearch Breton pois/%d/motion/ -> 200 182538
+ocearch Breton pois/%d/ -> 401 58
+ocearch Priscilla pois/%d/motion/with-meta/ -> 200 853662
+ocearch Priscilla pois/%d/motion/ -> 200 853548
+ocearch Priscilla pois/%d/ -> 401 58
+atn allDatasets 200 133462
+atn sample 200 45426
+bto 200 747851 urls kept 48 snips 1
+probe seaturtle_tag 200 13688
+probe stc_active 404 2000
+probe snowstorm_home 200 142889
+probe pbi_tracker 200 106362

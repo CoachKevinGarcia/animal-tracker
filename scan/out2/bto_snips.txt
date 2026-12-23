@@ -1,0 +1,39 @@
+st-item-id="eff658fa522fb2e47df8a6ee9e33bc47f">Help us continue our vital research by <a href="https://www.bto.org/get-involved/volunteer/projects/cuckoo-tracking/sponsor-cuckoo">sponsoring a Cuckoo</a>.&nbsp;</li></ul><hr><h2 id="map">Cuckoo migration map</h2><p>Each <a href="/get-involved/volunteer/projects/cuckoo-tracking/tracking-technology">Cuckoo’s tag</a> sends us location data approximately every day, so we can follow them and learn more about their migration.The map on this page shows only approximate movements and may be a little behind the written updates below.&nbsp;<br><h3 class="cuckoo-map-title">Cuckoo movements from 1st May 2026 to 23rd December 2026</h3>
+
+<div id="cuckoo_map"  style="min-width: 150px; height: 600px"></div>
+
+</p><p>Please note: the map above shows approximate movements and may be a little behind the written updates below.</p><hr>
+    
+            </div>
+        
+        
+        
+        
+        
+
+                                
+  
+
+<article id="bto_container_cols_1798049360_6836">
+  <div class="section-content bto-container-cols my-3">
+    <div class="row row-cols-md-1 g-4">
+                      
+  <div class="views-element-container"><div class="viewsreference--view-title">
+    <h2> Latest updates </h2>
+</div> <div class="view view-cuckoo-movements view-id-cuckoo_movements view-display-id-block_1 js-view-dom-id-5a99ed59295778f2e7c9f4c642c9e4ea7979ce513052d46c523f014a97a2d653">
+  
+    
+      
+      <div class="view-content">
+          <div class="views-row">
+<hr>
+<article data-history-node-id="87147" class="node node--type-cuckoo-movement-update node--promoted node--view-mode-teaser-secondary my-5">
+  <div class="heading-section row my-4">
+  <h3 class="col-sm-10"><span class="field field--name-title field--type-string field--label-hidden"><span class="field field--name-title field--type-string field--label-hidden">Last dash for Arthur</span></span>
+ </h3> <div class="col-sm text-sm-end">            
+  09 Nov 2026
+    </div>
+  </div>
+  <div class="node__content">
+                
+  <p>On 4 November, immediately following our las
