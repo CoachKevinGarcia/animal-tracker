@@ -444,7 +444,7 @@
       if (tr.pts.length > 1) L.polyline(tr.pts.map(LL), { color: '#ffc233', weight: 3, opacity: 0.5, dashArray: '2 7', interactive: false }).addTo(layer);
       done = L.polyline([], { color: '#ffc233', weight: 4, opacity: 1, interactive: false }).addTo(layer);
       for (const p of tr.fixes) L.circleMarker(LL(p), { radius: 3.5, color: '#071824', weight: 1, fillColor: '#ffffff', fillOpacity: 1 }).bindTooltip(fmtClock(p[0]), { className: 'lbl', direction: 'top' }).addTo(layer);
-      for (const x of stops) L.circleMarker([x.lat, unwrap(x.lon, mapRef)], { radius: 13, color: '#f0674f', weight: 3, fillColor: '#f0674f', fillOpacity: 0.25 }).bindTooltip(`Rested ${dur(x.t1 - x.t0)}`, { className: 'lbl', direction: 'bottom', offset: [0, 14], permanent: stops.length <= 3 }).addTo(layer);
+      for (const x of stops) L.circleMarker([x.lat, unwrap(x.lon, mapRef)], { radius: 13, color: '#f0674f', weight: 3, fillColor: '#f0674f', fillOpacity: 0.25 }).bindTooltip(`Rested ${dur(x.t1 - x.t0)}`, { className: 'lbl', direction: 'bottom', offset: [0, 14], permanent: stops.length === 1 }).addTo(layer);
       here = L.marker([0, 0], { icon: L.divIcon({ className: '', html: '<div class="here"></div>', iconSize: [22, 22], iconAnchor: [11, 11] }), interactive: false, zIndexOffset: 1000 }).addTo(layer);
       here.bindTooltip(nameOf(s), { className: 'lbl', direction: 'top', offset: [0, -12], permanent: true });
       if (refit !== false && tr.pts.length) {
