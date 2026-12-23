@@ -1,0 +1,21 @@
+movebank study list entity_type=study&i_have_download_access=true -> 401 687 bytes
+  body head: b'<!doctype html><html lang="en"><head><title>HTTP Status 401 \xe2\x80\x93 Unauthorized</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:bla'
+movebank study list entity_type=study -> 401 687 bytes
+  body head: b'<!doctype html><html lang="en"><head><title>HTTP Status 401 \xe2\x80\x93 Unauthorized</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:bla'
+studies with public download access: 0
+...of those, last location within 10 days: 0
+past wish-list studies with download access: 0
+live animal rows: 0 | fresh within 3 days: 0
+probe ocearch_mapotic_pois -> 200 application/json 442186
+probe ocearch_mapotic_map -> 200 application/json 17389
+probe ocearch_tracker_page -> 200 text/html; charset=utf-8 133252
+probe ocearch_old_ajax -> 200 text/html; charset=utf-8 133252
+probe atn_portal -> 200 text/html; charset=UTF-8 8869
+probe atn_erddap_stanford_info -> 0  59
+probe atn_erddap_stanford_recent -> 0  59
+probe atn_erddap_ioos -> 200 text/csv;charset=ISO-8859-1 581493
+probe bto_cuckoos -> 200 text/html; charset=utf-8 747851
+probe snowstorm -> 403 text/html; charset=iso-8859-1 329
+probe stc_turtles -> 404 text/html; charset=UTF-8 4000
+probe seaturtle_org -> 200 text/html 13688
+probe movebank_env -> 0  44

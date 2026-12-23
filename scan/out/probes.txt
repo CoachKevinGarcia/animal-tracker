@@ -1,0 +1,51 @@
+=== ocearch_mapotic_pois
+https://www.mapotic.com/api/v1/maps/3413/pois.geojson/?page_size=500
+status=200 type=application/json bytes=442186
+
+=== ocearch_mapotic_map
+https://www.mapotic.com/api/v1/maps/3413/
+status=200 type=application/json bytes=17389
+
+=== ocearch_tracker_page
+https://www.ocearch.org/tracker/
+status=200 type=text/html; charset=utf-8 bytes=133252
+
+=== ocearch_old_ajax
+https://www.ocearch.org/tracker/ajax/filter-sharks
+status=200 type=text/html; charset=utf-8 bytes=133252
+
+=== atn_portal
+https://portal.atn.ioos.us/
+status=200 type=text/html; charset=UTF-8 bytes=8869
+
+=== atn_erddap_stanford_info
+https://mola.stanford.edu/erddap/info/ATNSSMnetCDF/index.csv
+status=0 type= bytes=59
+
+=== atn_erddap_stanford_recent
+https://mola.stanford.edu/erddap/tabledap/ATNSSMnetCDF.csv?commonName,toppID,time,latitude,longitude&time%3E=now-45days&orderByMax(%22toppID,time%22)
+status=0 type= bytes=59
+
+=== atn_erddap_ioos
+https://atn.ioos.us/erddap/tabledap/index.csv?page=1&itemsPerPage=200
+status=200 type=text/csv;charset=ISO-8859-1 bytes=581493
+
+=== bto_cuckoos
+https://www.bto.org/cuckoos
+status=200 type=text/html; charset=utf-8 bytes=747851
+
+=== snowstorm
+https://www.projectsnowstorm.org/snowstorm-owls/
+status=403 type=text/html; charset=iso-8859-1 bytes=329
+
+=== stc_turtles
+https://conserveturtles.org/stc-sea-turtle-tracking-active-sea-turtles/
+status=404 type=text/html; charset=UTF-8 bytes=4000
+
+=== seaturtle_org
+https://www.seaturtle.org/tracking/
+status=200 type=text/html bytes=13688
+
+=== movebank_env
+https://www.movebank.org/movebank/service/public/json?study_id=2911040&max_events_per_individual=1&sensor_type=gps
+status=0 type= bytes=44

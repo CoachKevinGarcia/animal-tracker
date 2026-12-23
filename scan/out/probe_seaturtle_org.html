@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEATURTLE.ORG | Satellite Tracking</title>
+  <link rel="stylesheet" href="/css/sto-shell.css">
+  <link rel="stylesheet" href="/css/sto-ui.css">
+  <link rel="stylesheet" href="/tracking/tracking-test.css">
+  <script src="/js/sto-shell.js" defer></script>
+  <script src="/js/sto-announcements.js?v=0.1" defer></script>
+  <script src="/tracking/tracking-test.js?v=20261206" defer></script>
+</head>
+<body class="sto-site">
+  <a class="sto-shell-skip" href="#main-content">Skip to main content</a>
+
+<header class="sto-site-header">
+	<div class="sto-masthead">
+		<div class="sto-shell-inner sto-masthead-inner">
+			<a class="sto-brand" href="/" aria-label="SEATURTLE.ORG home">
+				<img class="sto-brand-mark" src="/images/seaturtle_transparent.png" alt="">
+				<span>SEATURTLE.ORG</span>
+			</a>
+
+			<div class="sto-photo-credit-wrap">
+				<a class="sto-photo-credit" href="/imagelib/?photo=4668" aria-expanded="false" aria-controls="sto-photo-credit-caption" aria-label="Header photograph source">©</a>
+				<div id="sto-photo-credit-caption" class="sto-photo-credit-caption" hidden>
+					<a href="/imagelib/?photo=4668">A hawksbill turtle coming up for a breath in Great Lameshur Bay, Virgin Islands National Park, St. John, VI -- Caroline Rogers</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<nav class="sto-nav" aria-label="Primary navigation">
+		<div class="sto-shell-inner sto-nav-inner">
+			<button class="sto-nav-toggle" type="button" aria-label="Toggle primary navigation" aria-expanded="false" aria-controls="sto-primary-nav">
+				<span class="sto-nav-toggle-icon" aria-hidden="true"></span>
+				<span>Menu</span>
+			</button>
+
+			<ul id="sto-primary-nav" class="sto-nav-list">
+				<li class="sto-nav-item">
+					<button class="sto-nav-menu-button" type="button" aria-expanded="false" aria-controls="sto-nav-data">
+						<span>Data &amp; Tools</span><span class="sto-nav-caret" aria-hidden="true"></span>
+					</button>
+					<ul id="sto-nav-data" class="sto-nav-menu" hidden>
+						<li><a href="/maptool/">Maptool</a></li>
+						<li><a href="/stat/">Satellite Tracking &amp; Analysis Tool</a></li>
+						<li><a href="/nestdb/">Nesting</a></li>
+						<li><a href="/tracking/">Satellite Tracking</a></li>
+						<li><a href="/strand/">Stranding</a></li>
+						<li><a href="/istor/">Sightings</a></li>
+						<li><a href="/tagfinder/">TagFinder</a></li>
+						<li><a href="/volunteer/">Volunteer Log</a></li>
+					</ul>
+				</li>
+
+				<li class="sto-nav-item">
+					<button class="sto-nav-menu-button" type="button" aria-expanded="false" aria-controls="sto-nav-libraries">
+						<span>Libraries</span><span class="sto-nav-caret" aria-hidden="true"></span>
+					</button>
+					<ul id="sto-nav-libraries" class="sto-nav-menu" hidden>
+						<li><a href="/library/">Sea Turtle Library</a></li>
+						<li><a href="/imagelib/">Image Library</a></li>
+						<li><a href="/mtn/">Marine Turtle Newsletter</a></li>
+						<li><a href="/glossary/">Glossary</a></li>
+						<li><a href="/news/">News</a></li>
+					</ul>
+				</li>
+
+				<li class="sto-nav-item">
+					<button class="sto-nav-menu-button" type="button" aria-expanded="false" aria-controls="sto-nav-community">
+						<span>Community</span><span class="sto-nav-caret" aria-hidden="true"></span>
+					</button>
+					<ul id="sto-nav-community" class="sto-nav-menu" hidden>
+						<li><a href="/people/">People</a></li>
+						<li><a href="/groups/">Groups</a></li>
+						<li><a href="/jobs/">Job Board</a></li>
+					</ul>
+				</li>
+
+				<li class="sto-nav-item"><a class="sto-nav-link" href="/about/">About</a></li>
+			</ul>
+
+			<div id="sto-account-nav" class="sto-account-nav" aria-label="Membership and account">
+				<a class="sto-account-link" href="/support/">Membership</a>
+				<span class="sto-account-separator" aria-hidden="true">&bull;</span>
+				<a class="sto-account-link" href="/people/edit.shtml">Sign up</a>
+				<span class="sto-account-separator" aria-hidden="true">&bull;</span>
+				<a class="sto-account-link" href="/login.shtml">Sign in</a>
+			</div>
+		</div>
+	</nav>
+</header>
+
+  <div id="sto-announcement-root"></div>
+  <main id="main-content" class="sto-site-main">
+    <div class="sto-ui">
+      <header class="tracking-page-header"><h1 class="sto-page-title">Satellite Tracking</h1></header>
+      <div class="tracking-layout">
+        <aside class="tracking-sidebar" aria-label="Tracking navigation">
+          <details class="tracking-nav-disclosure" id="tracking-nav-disclosure">
+            <summary>Browse tracking</summary>
+            <nav aria-label="Tracking links">
+  <ul class="tracking-links">
+    <li><a href="/tracking/">Tracking Home</a></li>
+    <li><a href="/tracking/explorer/">Data Explorer</a></li>
+    <li><a href="/stat/">For Researchers</a></li>
+    <li><a href="/tracking/teachers/">For Teachers</a></li>
+    <li><a href="/tracking/faq.shtml">Tracking FAQ</a></li>
+    <li><a href="/tracking/outputs/">Outputs</a></li>
+    <li><a href="/tracking/partners.shtml">Partners</a></li>
+  </ul>
+  <div class="tracking-section-heading">Animal Finder</div>
+  <form action="/tracking/" method="get" role="search" class="tracking-animal-finder">
+	<label class="sto-sr-only" for="tracking-animal-search">Animal name or tag ID</label>
+	<div class="tracking-animal-search-controls">
+		<input type="search" class="sto-input" id="tracking-animal-search" name="keyword" placeholder="Name or tag ID" autocomplete="off" required>
+		<button type="submit" class="sto-button sto-button-primary sto-button-compact tracking-search-button" aria-label="Find animal" title="Find animal"> &#128269;</button>
+	</div>
+  </form>
+  <div class="tracking-section-heading">Projects</div>
+  <div class="tracking-secondary"><a href="/tracking/?archives=1">Archived Projects</a></div>
+  <ul class="tracking-projects">
+    <li class="tracking-project" data-project-id="650">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-650" aria-label="Show animals in Hawksbill Hope &amp; Marymount University"><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=650">Hawksbill Hope &amp; Marymount University</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-650" hidden>
+        <li><a data-tag-id="263323" href="/tracking/?tag_id=263323">Earth&#39;s Hope for GPWS</a></li>
+        <li><a data-tag-id="286930" href="/tracking/?tag_id=286930">Hope for Freedom </a></li>
+      </ul>
+    </li>
+    <li class="tracking-project" data-project-id="1407">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-1407" aria-label="Show animals in Muiron Islands Turtle Tracking"><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=1407">Muiron Islands Turtle Tracking</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-1407" hidden>
+        <li><a data-tag-id="53559" href="/tracking/?tag_id=53559">Bon Bon</a></li>
+        <li><a data-tag-id="53560" href="/tracking/?tag_id=53560">Tortellini</a></li>
+        <li><a data-tag-id="53561" href="/tracking/?tag_id=53561">Shelldon</a></li>
+        <li><a data-tag-id="53562" href="/tracking/?tag_id=53562">Shelby</a></li>
+        <li><a data-tag-id="53563" href="/tracking/?tag_id=53563">Coral</a></li>
+        <li><a data-tag-id="53564" href="/tracking/?tag_id=53564">Scarbi</a></li>
+        <li><a data-tag-id="53565" href="/tracking/?tag_id=53565">Gunyjan</a></li>
+        <li><a data-tag-id="53566" href="/tracking/?tag_id=53566">Yoshi</a></li>
+        <li><a data-tag-id="53567" href="/tracking/?tag_id=53567">De`quavious</a></li>
+        <li><a data-tag-id="53568" href="/tracking/?tag_id=53568">53568</a></li>
+        <li><a data-tag-id="53569" href="/tracking/?tag_id=53569">Penyu</a></li>
+        <li><a data-tag-id="53570" href="/tracking/?tag_id=53570">Tony</a></li>
+        <li><a data-tag-id="53571" href="/tracking/?tag_id=53571">Imbri</a></li>
+        <li><a data-tag-id="53573" href="/tracking/?tag_id=53573">Thanardi</a></li>
+        <li><a data-tag-id="53574" href="/tracking/?tag_id=53574">Turquoise</a></li>
+      </ul>
+    </li>
+    <li class="tracking-project" data-project-id="1406">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-1406" aria-label="Show animals in Seychelles - North Island Nesting Green Turtles"><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=1406">Seychelles - North Island Nesting Green Turtles</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-1406" hidden>
+        <li><a data-tag-id="47217" href="/tracking/?tag_id=47217">Angelina</a></li>
+      </ul>
+    </li>
+    <li class="tracking-project" data-project-id="916">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-916" aria-label="Show animals in Tortugas carey en el Pacifico Mexicano."><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=916">Tortugas carey en el Pacifico Mexicano.</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-916" hidden>
+        <li><a data-tag-id="234367" href="/tracking/?tag_id=234367">Vero</a></li>
+      </ul>
+    </li>
+    <li class="tracking-project" data-project-id="1381">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-1381" aria-label="Show animals in Wreck Rock Turtle Care - satellite tracking"><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=1381">Wreck Rock Turtle Care - satellite tracking</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-1381" hidden>
+        <li><a data-tag-id="237094" href="/tracking/?tag_id=237094">237094</a></li>
+      </ul>
+    </li>
+    <li class="tracking-project" data-project-id="851">
+      <div class="tracking-project-row">
+        <button type="button" class="tracking-project-toggle" aria-expanded="false" aria-controls="tracking-animals-851" aria-label="Show animals in Migration of Long-billed Curlews from the Intermountain West"><span aria-hidden="true">&#9656;</span></button>
+        <a class="tracking-project-link" href="/tracking/?project_id=851">Migration of Long-billed Curlews from the Intermountain West</a>
+      </div>
+      <ul class="tracking-animals" id="tracking-animals-851" hidden>
+        <li><a data-tag-id="148823" href="/tracking/?tag_id=148823">AY - Valkyrie (ACEC)</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+          </details>
+        </aside>
+        <div class="tracking-content">
+          <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Checking your browser - seaturtle.org</title>
+</head>
+
+<body>
+
+<h1>Checking your browser</h1>
+
+<p>
+This resource receives a large amount of automated traffic.
+Your browser should continue automatically in a moment.
+</p>
+
+<p id="browser-check-status">
+If the page does not continue, JavaScript or cookies may be disabled.
+</p>
+
+<noscript>
+<p>
+Automated access to this resource is limited.
+JavaScript and cookies are required to continue.
+</p>
+</noscript>
+
+<script>
+(function () {
+
+    var body =
+        'challenge=' +
+        encodeURIComponent('v1.1798053961.661f119f954c2123b16f4c8ef8ecdee236f36e1359de5353cad6715bcd7a2d72');
+
+    fetch('/cgi-bin/library/browser-check.pl', {
+		method: 'POST',
+		credentials: 'same-origin',
+		headers: {
+			'Content-Type':
+				'application/x-www-form-urlencoded'
+		},
+		body: body
+	})
+	.then(function (response) {
+	
+		if (response.ok) {
+			window.location.reload();
+			return;
+		}
+	
+		var message;
+	
+		if (response.status === 403) {
+			message =
+				'Browser verification could not be completed. ' +
+				'Please reload this page to try again.';
+		}
+		else {
+			message =
+				'Browser verification is temporarily unavailable. ' +
+				'Please try again later.';
+		}
+	
+		document.getElementById(
+			'browser-check-status'
+		).textContent = message;
+	})
+	.catch(function () {
+	
+		document.getElementById(
+			'browser-check-status'
+		).textContent =
+			'Browser verification could not be completed. ' +
+			'Please check that JavaScript and cookies are enabled.';
+	});
+
+})();
+</script>
+
+</body>
+</html>
+
+          <footer class="tracking-acknowledgment">
+            <p>Satellite tracking data are obtained through the Argos satellite system. SEATURTLE.ORG provides tools for researchers and conservationists to share animal movements with the public.</p>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="sto-site-footer">
+	<div class="sto-shell-inner sto-footer-inner">
+		<div>&copy; SEATURTLE.ORG Inc. All rights reserved.</div>
+		<nav class="sto-footer-links" aria-label="Footer navigation">
+			<a href="/about/">About</a>
+			<a href="/tos.shtml">Terms of Service</a>
+			<a href="/privacy.shtml">Privacy Policy</a>
+			<a href="mailto:feedback%40seaturtle.org">Feedback</a>
+		</nav>
+	</div>
+</footer>
+
+</body>
+</html>
