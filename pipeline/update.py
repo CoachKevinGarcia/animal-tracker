@@ -145,6 +145,7 @@ def wiki_photo(title, photos):
     except Exception as e:
         print("  photo: no summary image for", title, repr(e), (b or b"")[:120]); return None
     time.sleep(1.5)
+    src = src.split("?")[0]
     fname = urllib.parse.unquote(src.split("/")[-1])
     if "/thumb/" in src: fname = urllib.parse.unquote(src.split("/thumb/")[1].split("/")[2])
     if not fname.lower().endswith((".jpg", ".jpeg", ".png")):
