@@ -1,0 +1,293 @@
+#!/usr/bin/env python3
+"""One-off look at Movebank's public feed, run by GitHub Actions (scan.yml).
+
+1. Bald eagles and white storks: which animals are reporting, how much data each
+   has and how far each has travelled.
+2. The list of public studies, saved so it can be searched by name.
+3. Colourful birds and primates: which studies answer, how many animals, how fresh.
+Standard library only. Results go to scan/out4/.
+"""
+import csv, datetime as dt, json, math, os, sys, time, urllib.parse, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "out4")
+os.makedirs(OUT, exist_ok=True)
+MB = "https://www.movebank.org/movebank/service/public/json"
+UA = "animal-tracker-gift/1.0 (personal non-commercial gift site)"
+T0 = time.time()
+RUN = {}
+try:
+    with open(os.path.join(HERE, "run.txt"), encoding="utf-8") as _f:
+        for _l in _f:
+            if "=" in _l and not _l.startswith("#"):
+                RUN[_l.split("=", 1)[0].strip()] = _l.split("=", 1)[1].strip()
+except Exception:
+    pass
+BUDGET = float(RUN.get("SCAN_MINUTES", "44")) * 60
+NOW = time.time()
+CAP = 60_000_000
+LOG = []
+PHASES = set((RUN.get("SCAN_PHASES") or "eagles,storks,studies,cands").split(","))
+
+
+def say(*a):
+    line = "[%5.0fs] " % (time.time() - T0) + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    LOG.append(line)
+
+
+def left():
+    return BUDGET - (time.time() - T0)
+
+
+def save(name, obj):
+    with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(OUT, "log.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(LOG) + "\n")
+
+
+_last = 0.0
+
+
+def get(params, timeout=240, tries=3, label=""):
+    """One request at a time, with a pause; Movebank refuses quick repeats."""
+    global _last
+    url = MB + "?" + urllib.parse.urlencode(params, doseq=True, quote_via=urllib.parse.quote)
+    for i in range(tries):
+        wait = 6 - (time.time() - _last)
+        if wait > 0:
+            time.sleep(wait)
+        t = time.time()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read(CAP + 1)
+            _last = time.time()
+            if len(body) > CAP:
+                say(label, "too big, stopped at", CAP, "bytes")
+                return None
+            head = body[:300].decode("utf-8", "replace")
+            if "rate limiting" in head:
+                say(label, "rate limited, sleeping 90 s")
+                time.sleep(90)
+                continue
+            try:
+                j = json.loads(body)
+            except Exception:
+                say(label, "not json:", len(body), "bytes:", head[:160].replace("\n", " "))
+                return None
+            say(label, "ok", len(body), "bytes", "%.1f s" % (_last - t))
+            return j
+        except Exception as e:  # noqa
+            _last = time.time()
+            say(label, "failed", repr(e)[:160], "%.1f s" % (time.time() - t))
+            time.sleep(30 + 45 * i)
+    return None
+
+
+def hav(a, b):
+    p1, p2 = math.radians(a[0]), math.radians(b[0])
+    dl = math.radians(b[1] - a[1])
+    x = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 12742 * math.asin(min(1, math.sqrt(x)))
+
+
+def iso(t):
+    return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
+
+
+def pts_of(locs):
+    out = []
+    for l in locs or []:
+        try:
+            la, lo, ts = float(l["location_lat"]), float(l["location_long"]), float(l["timestamp"]) / 1000
+        except Exception:
+            continue
+        if abs(la) <= 90 and abs(lo) <= 180 and not (la == 0 and lo == 0):
+            out.append((ts, la, lo))
+    return sorted(out)
+
+
+def stats(locs, vmax):
+    pts = pts_of(locs)
+    out = []
+    for p in pts:
+        if out:
+            d = hav(out[-1][1:], p[1:])
+            h = max((p[0] - out[-1][0]) / 3600, 1e-6)
+            if d > 5 and d / h > vmax:
+                continue
+        out.append(p)
+    if not out:
+        return None
+    days = {}
+    for p in out:
+        days.setdefault(int(p[0] // 86400), []).append(p)
+    hourly = []
+    for p in out:
+        if not hourly or p[0] - hourly[-1][0] >= 3600:
+            hourly.append(p)
+    path = sum(hav(hourly[i][1:], hourly[i + 1][1:]) for i in range(len(hourly) - 1))
+    lat = [p[1] for p in out]
+    lon = [p[2] for p in out]
+    per_day = sorted(len(v) for v in days.values())
+    gaps = sorted(out[i + 1][0] - out[i][0] for i in range(len(out) - 1)) or [0]
+    return {"n": len(out), "raw": len(pts), "first": iso(out[0][0]), "last": iso(out[-1][0]),
+            "silent_days": round((NOW - out[-1][0]) / 86400, 1),
+            "days_with_fixes": len(days), "span_days": round((out[-1][0] - out[0][0]) / 86400, 1),
+            "median_fixes_per_day": per_day[len(per_day) // 2], "median_gap_min": round(gaps[len(gaps) // 2] / 60, 1),
+            "path_km": round(path), "bbox_diag_km": round(hav((min(lat), min(lon)), (max(lat), max(lon)))),
+            "bbox": [round(min(lat), 3), round(min(lon), 3), round(max(lat), 3), round(max(lon), 3)],
+            "last_pos": [round(out[-1][1], 4), round(out[-1][2], 4)]}
+
+
+def individuals(study):
+    j = get({"entity_type": "individual", "study_id": study}, label="individuals %s" % study, tries=2)
+    return [x.get("local_identifier") for x in j] if isinstance(j, list) else None
+
+
+def events(study, names=None, label="", sensor="gps", timeout=240, tries=2, **kw):
+    params = {"study_id": study}
+    if names:
+        params["individual_local_identifiers"] = names
+    if sensor:
+        params["sensor_type"] = sensor
+    params.update(kw)
+    j = get(params, timeout=timeout, tries=tries, label=label)
+    if not isinstance(j, dict):
+        return None
+    res = {}
+    for i in j.get("individuals", []):
+        k = i.get("individual_local_identifier")
+        cur = res.setdefault(k, {"sci": i.get("individual_taxon_canonical_name"), "locs": []})
+        cur["locs"] += i.get("locations") or []
+    return res
+
+
+def deep_look(study, names, vmax, key, recent_days=90):
+    """Latest fix for every animal, then recent and whole-life tracks for the fresh ones."""
+    rows = {}
+    for i in range(0, len(names), 8):
+        got = events(study, names[i:i + 8], label="%s latest %d" % (key, i), max_events_per_individual=1) or {}
+        for n in names[i:i + 8]:
+            p = pts_of((got.get(n) or {}).get("locs"))
+            rows[n] = {"last": iso(p[-1][0]) if p else None, "silent_days": round((NOW - p[-1][0]) / 86400, 1) if p else None,
+                       "last_pos": [round(p[-1][1], 4), round(p[-1][2], 4)] if p else None}
+        save(key + ".json", rows)
+        if left() < 0:
+            return rows
+    fresh = [n for n in names if rows[n]["silent_days"] is not None and rows[n]["silent_days"] <= 10]
+    say(key, "fresh animals:", fresh)
+    start = int((NOW - recent_days * 86400) * 1000)
+    for n in fresh:
+        got = events(study, [n], label="%s recent %s" % (key, n[:14]), timestamp_start=start, timestamp_end=int(NOW * 1000))
+        rows[n]["recent_%dd" % recent_days] = stats((got or {}).get(n, {}).get("locs"), vmax) if got else "no answer"
+        save(key + ".json", rows)
+    for n in fresh:
+        got = events(study, [n], label="%s daily %s" % (key, n[:14]), event_reduction_profile="EURING_01")
+        rows[n]["whole_life_daily"] = stats((got or {}).get(n, {}).get("locs"), vmax) if got else "no answer"
+        save(key + ".json", rows)
+    return rows
+
+
+BIRDS_HIGH = ["macaw", "parrot", "parakeet", "cockatoo", "amazona", "lorikeet", "kea ", "kakapo", "psitta", "anodorhynchus",
+              "toucan", "aracari", "ramphast", "hornbill", "turaco", "quetzal", "hummingbird", "bird of paradise", "flamingo",
+              "oilbird", "peafowl", "peacock", "hoopoe", "bee-eater", "roller", "kingfisher", "puffin", "spoonbill"]
+PRIMATES = ["monkey", "baboon", "capuchin", "macaque", "lemur", "sifaka", "gibbon", "orangutan", "chimp", "gorilla", "howler",
+            "ateles", "cebus", "alouatta", "papio", "macaca", "rhinopithecus", "primate", "langur", "colobus", "vervet",
+            "mandrill", "tamarin", "marmoset", "kinkajou", "frugivore", "sloth", "tapir", "giraffe", "zebra", "lion", "cheetah",
+            "leopard", "wolf", "bear"]
+BIRDS_MID = ["crane", "swan", "pelican", "ibis", "egret", "heron", "vulture", "condor", "albatross", "owl"]
+
+
+def look_at_study(st, group, deep=False):
+    sid = st["id"]
+    row = {"id": sid, "name": st.get("name"), "group": group, "sensors": st.get("sensor_type_ids"), "terms_suspended": st.get("suspend_license_terms")}
+    names = individuals(sid)
+    row["animals"] = len(names) if names is not None else None
+    if not names:
+        return row
+    got = None
+    if len(names) <= 60:
+        got = events(sid, None, label="latest all %s" % sid, timeout=70, tries=1, max_events_per_individual=1)
+    if not got:
+        got = {}
+        for i in range(0, min(len(names), 24), 8):
+            got.update(events(sid, names[i:i + 8], label="latest part %s" % sid, timeout=120, tries=1, max_events_per_individual=1) or {})
+    if not got:
+        got = events(sid, names[:8], label="latest any-sensor %s" % sid, sensor=None, timeout=120, tries=1, max_events_per_individual=1) or {}
+        row["note"] = "no gps answer; tried without a sensor type"
+    lasts = []
+    for n, v in got.items():
+        p = pts_of(v["locs"])
+        if p:
+            lasts.append((p[-1][0], n, p[-1][1], p[-1][2], v.get("sci")))
+    lasts.sort(reverse=True)
+    row["answered"] = len(got)
+    row["species"] = sorted({x[4] for x in lasts if x[4]})
+    if lasts:
+        row["newest"] = iso(lasts[0][0])
+        row["oldest_of_latest"] = iso(lasts[-1][0])
+        row["fresh_7d"] = sum(1 for x in lasts if NOW - x[0] <= 7 * 86400)
+        row["freshest"] = [{"name": x[1], "last": iso(x[0]), "pos": [round(x[2], 3), round(x[3], 3)]} for x in lasts[:5]]
+    if deep and names and left() > 300:
+        tracks = []
+        for n in names[:4]:
+            g = events(sid, [n], label="daily %s %s" % (sid, str(n)[:12]), timeout=150, tries=1, event_reduction_profile="EURING_01")
+            s = stats((g or {}).get(n, {}).get("locs"), 60) if g else None
+            if s:
+                tracks.append({"name": n, "first": s["first"], "last": s["last"], "days_with_fixes": s["days_with_fixes"], "path_km": s["path_km"], "bbox_diag_km": s["bbox_diag_km"], "n": s["n"]})
+        row["sample_tracks"] = tracks
+    return row
+
+
+def main():
+    say("phases", sorted(PHASES), "budget min", BUDGET / 60)
+    if "eagles" in PHASES:
+        names = individuals(430263960) or []
+        say("eagles listed", len(names))
+        if names:
+            deep_look(430263960, names, 140, "eagles")
+    if "storks" in PHASES and left() > 0:
+        names = individuals(21231406) or []
+        alive = [n for n in names if " + " not in n]
+        say("storks listed", len(names), "without a plus sign", alive)
+        if alive:
+            deep_look(21231406, alive, 120, "storks")
+    studies = None
+    if "studies" in PHASES and left() > 0:
+        studies = get({"entity_type": "study"}, timeout=300, tries=2, label="study list")
+        if isinstance(studies, list):
+            say("studies listed", len(studies), "keys", sorted(studies[0].keys()) if studies else None)
+            with open(os.path.join(OUT, "studies.json"), "w", encoding="utf-8") as f:
+                json.dump(studies, f, ensure_ascii=False, separators=(",", ":"))
+        else:
+            studies = None
+    if "cands" in PHASES and studies and left() > 0:
+        rows, seen = [], set()
+        plan = [("bird", BIRDS_HIGH, False, 8), ("primate", PRIMATES[:24], True, 6), ("bird2", BIRDS_MID, False, 5), ("mammal", PRIMATES[24:], False, 3)]
+        for group, words, deep, cap in plan:
+            for w in words:
+                hits = [s for s in studies if w in (s.get("name") or "").lower() and s["id"] not in seen]
+                say(group, repr(w), "matches", len(hits))
+                for s in hits[:cap]:
+                    if left() < 120:
+                        break
+                    seen.add(s["id"])
+                    try:
+                        rows.append(look_at_study(s, group + ":" + w.strip(), deep))
+                    except Exception as e:  # noqa
+                        say("study", s.get("id"), "error", repr(e)[:160])
+                    save("candidates.json", rows)
+                if left() < 120:
+                    break
+            if left() < 120:
+                say("out of time in", group)
+                break
+        save("candidates.json", rows)
+    save("done.json", {"finished": iso(time.time()), "seconds": round(time.time() - T0)})
+
+
+if __name__ == "__main__":
+    main()
