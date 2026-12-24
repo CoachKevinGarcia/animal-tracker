@@ -323,6 +323,105 @@ def round3():
 
 
 
+def csv_stats(path, name):
+    """Per-animal summary of a Movebank CSV (plain or zipped)."""
+    import io, zipfile
+    if name.endswith(".zip"):
+        z = zipfile.ZipFile(path)
+        inner = [n for n in z.namelist() if n.endswith(".csv")][0]
+        f = io.TextIOWrapper(z.open(inner), encoding="utf-8", errors="replace")
+    else:
+        f = open(path, encoding="utf-8", errors="replace")
+    rd = csv.DictReader(f)
+    per = {}
+    for r in rd:
+        try:
+            la, lo = float(r["location-lat"]), float(r["location-long"])
+            t = dt.datetime.strptime(r["timestamp"][:19], "%Y-%m-%d %H:%M:%S").replace(tzinfo=dt.timezone.utc).timestamp()
+        except Exception:
+            continue
+        if (r.get("visible") or "true").lower() == "false":
+            continue
+        k = r.get("individual-local-identifier") or "?"
+        d = per.setdefault(k, {"sci": r.get("individual-taxon-canonical-name"), "sensor": r.get("sensor-type"), "locs": []})
+        d["locs"].append({"timestamp": t * 1000, "location_lat": la, "location_long": lo})
+    f.close()
+    out = {}
+    for k, d in per.items():
+        st = stats(d["locs"], 150) or {}
+        out[k] = {"sci": d["sci"], "sensor": d["sensor"], "n": st.get("n"), "first": st.get("first"), "last": st.get("last"), "days_with_fixes": st.get("days_with_fixes"),
+                  "span_days": st.get("span_days"), "per_day": st.get("median_fixes_per_day"), "gap_min": st.get("median_gap_min"), "path_km": st.get("path_km"),
+                  "bbox_diag_km": st.get("bbox_diag_km"), "bbox": st.get("bbox")}
+    return out
+
+
+def round4():
+    base = "https://datarepository.movebank.org/server/api"
+    out = {}
+    wants = [("jaguar", "Jaguar movement database", ["Pantan"]), ("elephant Etosha", "African elephants in Etosha", ["2018).csv"]),
+             ("baboon Laikipia", "Laikipia", ["gps.csv"]), ("hornbill", "Asian forest hornbills", ["India.csv"]),
+             ("macaw", "Macaw", [".csv"]), ("toucan", "toucans", ["gps"]), ("chacma baboon Walton", "chacma", [".csv"]),
+             ("whooper swan Latvia", "whooper swan", ["gps"]), ("cockatoo", "cockatoo", [".csv"]), ("lemur", "lemur", [".csv"]),
+             ("capuchin", "capuchin", [".csv"]), ("spider monkey", "monkey", [".csv"]), ("kinkajou", "kinkajou", [".csv"]), ("sloth", "sloth", [".csv"])]
+    for q, must, pats in wants:
+        b, _ = fetch(base + "/discover/search/objects?dsoType=item&size=6&query=" + urllib.parse.quote(q))
+        row = {"hits": []}
+        out[q] = row
+        try:
+            objs = json.loads(b)["_embedded"]["searchResult"]["_embedded"]["objects"]
+        except Exception as e:  # noqa
+            say("search", q, "unreadable", repr(e)[:100])
+            continue
+        pick = None
+        for o in objs:
+            it = o["_embedded"]["indexableObject"]
+            md = it.get("metadata", {})
+            row["hits"].append({"name": it.get("name"), "handle": it.get("handle"), "rights": [x.get("value") for x in md.get("dc.rights", [])]})
+            if pick is None and must.lower() in (it.get("name") or "").lower() and md.get("dc.rights"):
+                pick = it
+        if not pick:
+            say("no match for", q)
+            save("repo_tracks.json", out)
+            continue
+        row["picked"] = pick.get("name")
+        row["rights"] = [x.get("value") for x in pick["metadata"].get("dc.rights", [])]
+        files = []
+        try:
+            b2, _ = fetch(base + "/core/items/%s/bundles" % pick["uuid"])
+            for bu in json.loads(b2)["_embedded"]["bundles"]:
+                if bu.get("name") == "ORIGINAL":
+                    b3, _ = fetch(bu["_links"]["bitstreams"]["href"] + "?size=40")
+                    files = [(x.get("name"), x.get("sizeBytes"), x["_links"]["content"]["href"]) for x in json.loads(b3)["_embedded"]["bitstreams"]]
+        except Exception as e:  # noqa
+            say("files", q, "unreadable", repr(e)[:100])
+        row["files"] = [[f[0], f[1]] for f in files]
+        data = [f for f in files if "reference-data" not in f[0] and "-acc" not in f[0] and "README" not in f[0] and (f[0].endswith(".csv") or f[0].endswith(".csv.zip"))
+                and any(p in f[0] for p in pats) and (f[1] or 0) < 130_000_000]
+        row["tracks"] = {}
+        for nm, size, href in data[:2]:
+            tmp = os.path.join("/tmp", "dl_" + str(abs(hash(href))))
+            try:
+                req = urllib.request.Request(href, headers={"User-Agent": UA})
+                t = time.time()
+                with urllib.request.urlopen(req, timeout=300) as r, open(tmp, "wb") as fo:
+                    while True:
+                        chunk = r.read(1 << 20)
+                        if not chunk:
+                            break
+                        fo.write(chunk)
+                say("downloaded", nm[:60], os.path.getsize(tmp), "bytes", "%.0f s" % (time.time() - t))
+                row["tracks"][nm] = csv_stats(tmp, nm)
+                say("animals in", nm[:50], len(row["tracks"][nm]))
+            except Exception as e:  # noqa
+                say("download", nm[:60], "failed", repr(e)[:160])
+                row["tracks"][nm] = "failed: " + repr(e)[:120]
+            finally:
+                if os.path.exists(tmp):
+                    os.remove(tmp)
+        save("repo_tracks.json", out)
+
+
+
 def main():
     say("phases", sorted(PHASES), "budget min", BUDGET / 60)
     if "eagles" in PHASES:
@@ -393,6 +492,8 @@ def main():
             save("candidates2.json", rows)
         if left() > 120:
             storks(24442409, "storks_bavaria")
+    if "round4" in PHASES:
+        round4()
     if "round3" in PHASES:
         round3()
     save("done.json", {"finished": iso(time.time()), "seconds": round(time.time() - T0)})
