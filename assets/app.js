@@ -756,7 +756,7 @@
       if (refit !== false && tr.pts.length) {
         const b = L.latLngBounds(tr.pts.map(LL));
         const small = window.innerWidth <= 860;
-        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 250 : 190], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
+        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 250 : window.innerWidth <= 1280 ? 250 : 170], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
       }
     }
     const mid = posAt(s, Math.min(S.day + DAY / 2, lastT(s)));

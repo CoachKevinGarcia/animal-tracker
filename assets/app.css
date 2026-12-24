@@ -20,7 +20,7 @@
   --coral: #f0674f;
   --display: "Fraunces", Georgia, serif;
   --text: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
-  --side: 430px;
+  --side: clamp(430px, 30vw, 540px);
 }
 
 * { box-sizing: border-box; }
@@ -84,7 +84,7 @@ button, input { font: inherit; color: inherit; }
 
 dl { margin: 0; }
 #where, #stats, #facts, #about dl { display: grid; gap: 0; border-top: 1px solid var(--line); }
-#where div, #stats div, #facts div, #about dl div { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+#where div, #stats div, #facts div, #about dl div { display: grid; grid-template-columns: 8em 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
 #about dl div { grid-template-columns: 6.5em 1fr; }
 #stats { margin-top: 22px; }
 #facts { margin-top: 22px; }
@@ -197,7 +197,10 @@ dialog button { justify-self: start; }
 /* ---------- the replay bar on anything but a wide map ---------- */
 @media (max-width: 1280px) {
   .spans { position: static; display: grid; width: max-content; margin: 0 auto 8px; }
-  .dayrow { padding-right: 0; }
+  .dayrow { padding-right: 0; flex-wrap: wrap; justify-content: space-between; row-gap: 2px; }
+  .daylabel { flex: 1; text-align: center; }
+  #recdate { flex-basis: 100%; margin: 0; text-align: center; }
+  #clock { min-width: 4.6em; }
 }
 
 /* ---------- small screens ---------- */
@@ -214,11 +217,25 @@ dialog button { justify-self: start; }
   #where div, #stats div, #facts div { grid-template-columns: 8.6em 1fr; }
   #note { max-width: none; margin-top: 12px; }
   #deck { left: 8px; right: 8px; bottom: 8px; padding: 10px 12px 12px; }
-  .dayrow { flex-wrap: wrap; justify-content: space-between; row-gap: 2px; }
-  .daylabel { font-size: 1.1rem; flex: 1; text-align: center; }
-  #recdate { font-size: 0.8rem; flex-basis: 100%; margin: 0; text-align: center; }
+  .daylabel { font-size: 1.1rem; }
+  #recdate { font-size: 0.8rem; }
   .scrubrow { gap: 10px; margin-top: 6px; }
   #clock { min-width: 4.4em; }
+}
+
+/* ---------- tablets held upright: map on top, the list and the details in two columns ---------- */
+@media (min-width: 620px) and (max-width: 860px) {
+  #top { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 20px; }
+  #title { margin: 0; }
+  #note, #aheadrow { grid-column: 1 / -1; }
+  #stage { height: 58dvh; }
+  #roster { grid-template-columns: 1fr 1fr; column-gap: 8px; padding: 12px 12px 16px; }
+  #since { grid-column: 1 / -1; }
+  #detail { columns: 2; column-gap: 36px; padding: 16px 24px 24px; }
+  #detail > * { break-inside: avoid; }
+  #back { display: flex; width: max-content; column-span: all; }
+  .daylabel { font-size: 1.3rem; }
+  #recdate { font-size: 0.94rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
