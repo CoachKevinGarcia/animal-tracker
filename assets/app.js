@@ -83,7 +83,7 @@
     const seg = file.segments[segIdx];
     const a0 = adoption0();
     const startLocal = addDays(a0, seg.start_day);
-    const reveal = historic ? Infinity : addDays(todayStart(), 1);
+    const reveal = historic ? Infinity : addDays(pastToday(), 1);
     const pts = [];
     let di = -1, base = 0;
     for (const q of seg.pts) {
@@ -107,11 +107,15 @@
   }
 
   function todayStart() { return dayStart(NOW()); }
+  /* Past can be moved ahead a day at a time; how far is kept on this device */
+  const ahead = () => Math.max(0, parseInt(store.get('ahead') || '0', 10) || 0);
+  const pastToday = () => addDays(todayStart(), ahead());
+  const pastNow = () => NOW() + (pastToday() - todayStart());
   /* day 1 of the replay; before the gift date the site previews day 1 */
   function adoption0() { return Math.min(parseYMD(M.adoption_date), todayStart()); }
   function pastSegIndex(p) {
     const a0 = adoption0();
-    let d = Math.max(0, dayDiff(a0, todayStart()));
+    let d = Math.max(0, dayDiff(a0, pastToday()));
     if (p.total_days) d = d % p.total_days;
     let i = p.segments.findIndex((s) => d >= s.start_day && d < s.start_day + s.days);
     return i < 0 ? 0 : i;
@@ -361,6 +365,57 @@
     }).catch(() => show(null));
   }
 
+  /* ---------------- under the animal: water depth, sea temperature, ground height, nearest water ---------------- */
+  const hereCache = new Map(), waterFiles = new Map();
+  let hereToken = 0, hereTimer = 0;
+  const feet = (m) => `${Math.round(m * 3.28084).toLocaleString()} ft (${Math.round(m).toLocaleString()} m)`;
+  const once = (key, make) => { if (!hereCache.has(key)) hereCache.set(key, make().catch(() => null)); return hereCache.get(key); };
+  const jget = (url) => fetch(url).then((r) => r.ok ? r.json() : null);
+  function waterFor(sub) {
+    if (sub.sea || sub.kind !== 'past') return Promise.resolve(null);
+    if (!waterFiles.has(sub.slot)) waterFiles.set(sub.slot, fetch(`data/water/${sub.slot}.json`, { cache: 'no-cache' }).then((r) => r.ok ? r.json() : null).catch(() => null));
+    return waterFiles.get(sub.slot);
+  }
+  function nearestWater(feats, lat, lon) {
+    const c = Math.cos(rad(lat)); let best = 1e9, name = '';
+    for (const f of feats) {
+      const g = f.g; let d = 1e9;
+      for (let i = 0; i < g.length; i++) {
+        const ax = (g[i][1] - lon) * c, ay = g[i][0] - lat;
+        if (i === g.length - 1) { d = Math.min(d, Math.hypot(ax, ay)); break; }
+        const dx = (g[i + 1][1] - lon) * c - ax, dy = g[i + 1][0] - lat - ay, L = dx * dx + dy * dy;
+        const u = L ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L)) : 0;
+        d = Math.min(d, Math.hypot(ax + u * dx, ay + u * dy));
+      }
+      if (d < best) { best = d; name = f.n || ''; }
+    }
+    return { km: best * 111.2, name };
+  }
+  function queueHere() { clearTimeout(hereTimer); if (!S.playing) hereTimer = setTimeout(loadHere, 400); }
+  function loadHere() {
+    const s = S.sel; if (!s || !S.track) return;
+    const t = Math.max(S.w0, Math.min(S.t, S.track.end)), pos = posAt(s, t); if (!pos) return;
+    const token = ++hereToken, lat = pos[0], lon = pos[1];
+    const put = (id, p) => { $(id).textContent = '\u2026'; p.then((h) => { if (token === hereToken) $(id).innerHTML = h || '\u2014'; }); };
+    if (s.sea) {
+      const g = encodeURIComponent(JSON.stringify({ x: +lon.toFixed(3), y: +lat.toFixed(3), spatialReference: { wkid: 4326 } }));
+      put('#h1', once(`d:${lat.toFixed(3)},${lon.toFixed(3)}`, () => jget(`https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/DEM_all/ImageServer/identify?geometry=${g}&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=false&f=json`)
+        .then((j) => { const v = j ? parseFloat(j.value) : NaN; return v < -0.5 ? feet(-v) : null; })));
+      const date = new Date(s.realT(t) * 1000).toISOString().slice(0, 10);
+      put('#h2', once(`t:${lat.toFixed(1)},${lon.toFixed(1)},${date}`, () => jget(`https://marine-api.open-meteo.com/v1/marine?latitude=${lat.toFixed(2)}&longitude=${lon.toFixed(2)}&daily=sea_surface_temperature_mean&start_date=${date}&end_date=${date}`)
+        .then((j) => { const v = j && j.daily && j.daily.sea_surface_temperature_mean ? j.daily.sea_surface_temperature_mean[0] : null; return v == null ? null : `${Math.round(v * 9 / 5 + 32)}\u00b0F (${Math.round(v)}\u00b0C)`; })));
+    } else {
+      put('#h1', once(`e:${lat.toFixed(3)},${lon.toFixed(3)}`, () => jget(`https://api.open-meteo.com/v1/elevation?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}`)
+        .then((j) => j && j.elevation && j.elevation[0] != null ? feet(Math.max(0, j.elevation[0])) : null)));
+      put('#h2', waterFor(s).then((feats) => {
+        if (token === hereToken) $('#r-h2').hidden = !feats;
+        if (!feats) return null;
+        const w = nearestWater(feats, lat, lon);
+        return `Likely ${w.km < 0.16 ? 'under 0.1 mi (0.2 km)' : distText(w.km)}` + (w.name ? `<small>${esc(w.name)}</small>` : '');
+      }));
+    }
+  }
+
   /* ---------------- globe ---------------- */
   let globe = null, shade = null;
   function centroid(list) {
@@ -432,7 +487,7 @@
   function drawGlobe(fly) {
     if (!globe) return;
     const subs = S.subjects[S.mode].filter((s) => s.pts.length);
-    const now = NOW();
+    const now = pastNow();
     const pins = subs.map((s) => { const p = posAt(s, s.kind === 'past' ? now : lastT(s)); return { lat: p[0], lng: p[1], name: nameOf(s), sub: s }; });
     // labels of animals that sit close together take turns below and above their dot
     pins.forEach((p, i) => { p.up = pins.slice(0, i).some((q) => !q.up && km([p.lat, p.lng], [q.lat, q.lng]) < 700); });
@@ -513,6 +568,10 @@
     $('#s-total-label').textContent = s.kind === 'live' && !s.historic ? `Total since ${fmtShort(s.since)}` : 'Total';
     const upto = s.until || Infinity;
     $('#s-total').innerHTML = dist(pathKm(s.pts.filter((p) => p[0] >= s.since && p[0] < upto)));
+    $('#h1-label').textContent = s.sea ? 'Water depth' : 'Ground elevation';
+    $('#h2-label').textContent = s.sea ? 'Sea temperature' : 'Nearest water';
+    $('#h1').textContent = $('#h2').textContent = '\u2026';
+    $('#r-h2').hidden = !s.sea; hereToken++;
     renderHistory();
     renderExtras();
   }
@@ -662,6 +721,7 @@
     const off = S.offset || 0, hrs = off / 3600;
     const local = new Date((s.realT(t) + off) * 1000).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' });
     $('#ltime').innerHTML = `${local}<small>UTC${hrs < 0 ? '\u2212' : '+'}${Math.abs(hrs) % 1 ? Math.abs(hrs).toFixed(1) : Math.abs(hrs)}</small>`;
+    queueHere();
   }
 
   /* ---------------- actions ---------------- */
@@ -670,8 +730,25 @@
     S.mode = mode; app.dataset.mode = mode; store.set('mode', mode);
     document.querySelectorAll('.modes button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
     $('#note').textContent = NOTES[mode];
+    renderAhead();
     showGlobe();
     renderRoster(); drawGlobe();
+    checkSwaps();
+  }
+
+  function renderAhead() {
+    $('#aheadrow').hidden = S.mode !== 'past' || !S.subjects.past.length;
+    $('#aheadday').textContent = fmtShort(pastToday(), pastToday() - todayStart() > 300 * DAY);
+  }
+  function buildPast() { S.subjects.past = M.past.map((p, i) => S.pastFiles[i].segments.length ? pastSubject(p, S.pastFiles[i], pastSegIndex(p)) : null).filter(Boolean); }
+  function nextDay() {
+    stop();
+    const slot = S.sel && S.sel.kind === 'past' && !S.sel.historic ? S.sel.slot : null;
+    store.set('ahead', String(ahead() + 1));
+    buildPast(); renderAhead();
+    const sub = slot && S.subjects.past.find((x) => x.slot === slot);
+    if (sub) select(sub, true);
+    else if (!S.sel) { renderRoster(); drawGlobe(false); }
     checkSwaps();
   }
 
@@ -687,11 +764,11 @@
     stop();
     if (!sub.pts.length) return;
     S.sel = sub; S.span = 1;
-    const today = todayStart();
+    const today = sub.kind === 'past' ? pastToday() : todayStart();
     let day = sub.days[sub.days.length - 1];
     if (sub.kind === 'past' && !sub.historic) { const le = sub.days.filter((d) => d <= today); if (le.length) day = le[le.length - 1]; }
     S.day = day;
-    S.t = sub.kind === 'past' && !sub.historic && day === today ? Math.min(NOW(), addDays(day, 1)) : addDays(day, 1);
+    S.t = sub.kind === 'past' && !sub.historic && day === today ? Math.min(pastNow(), addDays(day, 1)) : addDays(day, 1);
     $('#roster').hidden = true; $('#detail').hidden = false;
     renderDetail();
     $('#side').scrollTop = 0;
@@ -737,10 +814,11 @@
     const b = $('#play'); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Play');
   }
   function play() {
-    if (S.playing) { stop(); syncDay(S.t); return; }
+    if (S.playing) { stop(); syncDay(S.t); queueHere(); return; }
     if (!S.track) return;
     if (S.t >= S.track.end - 60) S.t = S.w0;
-    S.playing = true;
+    S.playing = true; hereToken++; clearTimeout(hereTimer);
+    $('#h1').textContent = $('#h2').textContent = '\u2026';
     const b = $('#play'); b.setAttribute('aria-pressed', 'true'); b.setAttribute('aria-label', 'Pause');
     let prev = performance.now();
     const nDays = (S.w1 - S.w0) / DAY;
@@ -781,6 +859,7 @@
   /* ---------------- wiring ---------------- */
   document.querySelectorAll('.modes button').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.mode)));
   $('#back').addEventListener('click', showGlobe);
+  $('#ahead').addEventListener('click', nextDay);
   $('#prev').addEventListener('click', () => stepDay(-1));
   $('#next').addEventListener('click', () => stepDay(1));
   $('#play').addEventListener('click', play);
@@ -812,7 +891,7 @@
       ]);
       PLACES = places; SEAS = seas;
       S.subjects.live = M.live.map((e, i) => liveSubject(e, liveTracks[i]));
-      S.subjects.past = M.past.map((p, i) => pastFiles[i].segments.length ? pastSubject(p, pastFiles[i], pastSegIndex(p)) : null).filter(Boolean);
+      S.pastFiles = pastFiles; buildPast();
       const sources = [...new Set([...S.subjects.live, ...S.subjects.past].map((s) => s.source))].join(', ');
       $('#credits').innerHTML = `Tracks: ${esc(sources)}. Imagery: Esri, NASA. Places: Natural Earth. Weather: Open-Meteo.<br>Updated ${new Date(M.generated).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}.`;
       const saved = store.get('mode');
