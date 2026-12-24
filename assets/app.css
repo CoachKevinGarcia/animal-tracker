@@ -52,6 +52,10 @@ button, input { font: inherit; color: inherit; }
 .animal .pic { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--shoal); display: grid; place-items: center; font: 600 1.5rem var(--display); color: var(--kelp); }
 .animal b { display: block; font: 600 1.35rem/1.15 var(--display); }
 .animal span { display: block; color: var(--mist); font-size: 0.94rem; }
+.animal em { display: block; font-style: normal; font-weight: 700; color: var(--kelp); font-size: 0.94rem; }
+.animal b svg { color: var(--buoy); margin-left: 6px; vertical-align: -0.05em; }
+#since { margin: 4px 12px 6px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px; color: var(--mist); font-size: 0.94rem; }
+#since b { font: 600 1.2rem var(--display); color: var(--foam); }
 
 #detail { padding: 0 28px 24px; }
 .quiet { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; padding: 8px 12px 8px 4px; min-height: 48px; margin: 0 0 12px -6px; color: var(--kelp); cursor: pointer; border-radius: 8px; }
@@ -69,6 +73,9 @@ button, input { font: inherit; color: inherit; }
 .icon:disabled { opacity: 0.3; cursor: default; background: none; }
 .icon.solid { background: var(--buoy); border-color: var(--buoy); color: #1b1300; width: 56px; height: 56px; }
 .icon.solid:hover { background: #ffd060; }
+#fav { margin-left: auto; }
+#fav[aria-pressed="true"] { color: var(--buoy); border-color: var(--buoy); }
+#fav[aria-pressed="true"] path { fill: currentColor; }
 #nameform { display: flex; gap: 8px; margin-top: 10px; }
 #nameform input, #swap input { flex: 1; min-width: 0; background: var(--abyss); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-height: 48px; }
 #nameform button, #swap button { background: var(--buoy); color: #1b1300; border: 0; border-radius: 8px; padding: 10px 20px; min-height: 48px; font-weight: 700; cursor: pointer; }
@@ -164,6 +171,14 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius
 .leaflet-bar a:hover { background: var(--shoal); color: #fff; }
 .leaflet-touch .leaflet-bar a, .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; font-size: 24px; }
 
+/* first-visit walk-through */
+#tour { position: fixed; inset: 0; z-index: 3000; touch-action: none; }
+#tour .ring { position: fixed; border-radius: 16px; outline: 3px solid var(--buoy); box-shadow: 0 0 0 200vmax rgba(3, 12, 18, 0.76); pointer-events: none; transition: all 0.25s; }
+#tour .say { position: fixed; left: 12px; right: 12px; max-width: 460px; margin: 0 auto; background: var(--deep); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px 16px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5); }
+#tour .say p { margin: 0 0 14px; font-size: 1.15rem; line-height: 1.4; }
+#tour .say div { display: flex; justify-content: space-between; align-items: center; color: var(--mist); font-size: 0.94rem; }
+#tour .say button { background: var(--buoy); color: #1b1300; border: 0; border-radius: 999px; padding: 8px 30px; min-height: 48px; font-weight: 700; cursor: pointer; }
+
 /* dialog */
 dialog { background: var(--deep); color: var(--foam); border: 1px solid var(--line); border-radius: 18px; padding: 28px; width: min(92vw, 420px); }
 dialog::backdrop { background: rgba(3, 12, 18, 0.7); }
@@ -195,6 +210,7 @@ dialog button { justify-self: start; }
   #detail { order: 2; padding: 16px 20px 20px; }
   #credits { order: 3; padding: 14px 20px max(20px, env(safe-area-inset-bottom)); }
   #title { font-size: 1.6rem; margin-bottom: 12px; }
+  #name { font-size: 2rem; }
   #where div, #stats div, #facts div { grid-template-columns: 8.6em 1fr; }
   #note { max-width: none; margin-top: 12px; }
   #deck { left: 8px; right: 8px; bottom: 8px; padding: 10px 12px 12px; }

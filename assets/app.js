@@ -52,13 +52,54 @@
 
   /* ---------------- data ---------------- */
   let M = null;               // manifest
-  let PLACES = [], SEAS = [], ABOUT = {};
+  let PLACES = [], SEAS = [], ABOUT = {}, WORDS = {};
+  /* wording still waiting for an OK is marked "draft" in assets/words.json and only shows with ?preview on the address */
+  const PREVIEW = /[?&]preview\b/.test(location.search);
+  const words = (k) => WORDS[k] && (!WORDS.draft || PREVIEW) ? WORDS[k] : null;
   const S = { mode: 'live', subjects: { live: [], past: [] }, sel: null, day: 0, t: 0, span: 1, playing: false, raf: 0 };
   const FLIES = /eagle|stork|hornbill|swan|crane|osprey|vulture/i;
 
   const getJSON = (url) => fetch(url, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
 
   function nameOf(sub) { return store.get('name:' + sub.key) || sub.defName; }
+
+  /* ---------------- kept on this device: her favorite, and where things stood at her last visit ---------------- */
+  const subId = (s) => s.kind + ':' + s.slot;
+  const isFav = (s) => !s.historic && store.get('fav') === subId(s);
+  const STAR = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="m10 2.2 2.4 4.9 5.4.8-3.9 3.8.9 5.4L10 14.5l-4.8 2.6.9-5.4L2.2 7.9l5.4-.8Z" fill="currentColor"/></svg>';
+  const VISIT_GAP = 3 * 3600;      // coming back within three hours counts as the same visit
+  let BASE = null;                 // how things stood when her visit before this one ended
+  function snapshot() { const last = {}; for (const s of S.subjects.live) last[s.key] = lastT(s); return { t: Math.round(NOW()), ahead: ahead(), last }; }
+  function saveSeen() { if (M) store.set('seen', JSON.stringify({ base: BASE, cur: snapshot() })); }
+  function loadSeen() {
+    let seen = null; try { seen = JSON.parse(store.get('seen') || 'null'); } catch (e) { /* start over */ }
+    const ok = (x) => x && typeof x.t === 'number' ? x : null;
+    const cur = seen && ok(seen.cur);
+    BASE = cur && NOW() - cur.t >= VISIT_GAP ? cur : seen && ok(seen.base) || null;
+    saveSeen();
+    if (!BASE && PREVIEW) BASE = { t: NOW() - DAY, ahead: ahead(), last: {} };
+  }
+  /* how far an animal has gone since then; for a live animal that means the positions that have come in since */
+  function movedSince(s) {
+    s.moved = null; s.fresh = false;
+    if (!BASE || !s.pts.length) return null;
+    const past = s.kind === 'past';
+    const a = past ? BASE.t + (BASE.ahead || 0) * DAY : (BASE.last && BASE.last[s.key]) || BASE.t;
+    const b = past ? pastNow() : lastT(s) + 1;
+    s.fresh = past || lastT(s) > a;
+    s.moved = b > a ? pathKm(rangeTrack(s, a, b).pts) : 0;
+    return s.moved;
+  }
+  /* the list of animals, with the one that moved the most since her last visit first */
+  function rosterOrder() {
+    const subs = S.subjects[S.mode].slice();
+    let top = null, best = 0.2;
+    for (const s of subs) { const d = movedSince(s); if (d != null && d > best) { best = d; top = s; } }
+    if (BASE && words('recap')) return subs.sort((x, y) => (y.fresh ? y.moved : -1) - (x.fresh ? x.moved : -1));   // with the figures showing, most to least
+    if (top) { subs.splice(subs.indexOf(top), 1); subs.unshift(top); }
+    return subs;
+  }
+  const fmtWhen = (t) => new Date(t * 1000).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
 
   function indexDays(sub) {
     const set = new Set();
@@ -522,13 +563,20 @@
   /* ---------------- rendering ---------------- */
   function renderRoster() {
     const box = $('#roster'); box.innerHTML = '';
-    for (const s of S.subjects[S.mode]) {
+    const subs = rosterOrder(), rc = BASE && words('recap');
+    if (rc) {
+      const h = document.createElement('p'); h.id = 'since';
+      h.innerHTML = `<b>${esc(rc.title)}</b><span>${esc(fmtWhen(BASE.t))}</span>`;
+      box.appendChild(h);
+    }
+    for (const s of subs) {
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'animal';
       const ph = s.photo && M.photos[s.photo];
       const nm = nameOf(s);
       b.innerHTML = (ph ? `<img class="pic" src="data/${esc(ph.file)}" alt="">` : `<span class="pic" aria-hidden="true">${esc(nm.slice(0, 1))}</span>`) +
-        `<span><b>${esc(nm)}</b><span>${esc(nm === s.species ? s.sci : s.species)}</span></span>`;
+        `<span><b>${esc(nm)}${isFav(s) ? STAR : ''}</b><span>${esc(nm === s.species ? s.sci : s.species)}</span>` +
+        (rc && s.moved != null ? `<em>${s.fresh ? distText(s.moved) : esc(rc.none)}</em>` : '') + '</span>';
       b.addEventListener('click', () => select(s));
       box.appendChild(b);
     }
@@ -546,6 +594,7 @@
     const s = S.sel;
     $('#name').textContent = nameOf(s);
     $('#nameform').hidden = true; $('#rename').hidden = false;
+    $('#fav').hidden = s.historic; $('#fav').setAttribute('aria-pressed', String(isFav(s)));
     $('#species').innerHTML = `${nameOf(s) === s.species ? '' : esc(s.species) + ' '}${s.sci ? `<i>${esc(s.sci)}</i>` : ''}`;
     const ph = s.photo && M.photos[s.photo], fig = $('#photo');
     fig.hidden = !ph;
@@ -770,7 +819,7 @@
     stop();
     const slot = S.sel && S.sel.kind === 'past' && !S.sel.historic ? S.sel.slot : null;
     store.set('ahead', String(ahead() + 1));
-    buildPast(); renderAhead();
+    buildPast(); renderAhead(); saveSeen();
     const sub = slot && S.subjects.past.find((x) => x.slot === slot);
     if (sub) select(sub, true);
     else if (!S.sel) { renderRoster(); drawGlobe(false); }
@@ -859,8 +908,9 @@
   }
 
   /* "Tracker died" notice when a slot has moved on to a new animal */
-  let swapQueue = [];
+  let swapQueue = [], touring = false;
   function checkSwaps() {
+    if (touring) return;
     swapQueue = S.subjects[S.mode].filter((s) => s.events.length && +(store.get('ack:' + s.slot + ':' + s.kind) || 0) < s.events[s.events.length - 1].n);
     nextSwap();
   }
@@ -895,6 +945,12 @@
     $('#nameform').hidden = false; $('#rename').hidden = true;
     const i = $('#nameinput'); i.value = nameOf(S.sel); i.focus(); i.select();
   });
+  $('#fav').addEventListener('click', () => {
+    const id = subId(S.sel);
+    store.set('fav', store.get('fav') === id ? null : id);
+    $('#fav').setAttribute('aria-pressed', String(isFav(S.sel)));
+    renderRoster();
+  });
   $('#nameform').addEventListener('submit', (e) => {
     e.preventDefault();
     const v = $('#nameinput').value.trim();
@@ -903,10 +959,58 @@
     if (here) here.setTooltipContent(nameOf(S.sel));
   });
 
+  /* ---------------- first-visit walk-through (its wording lives in assets/words.json) ---------------- */
+  function startTour() {
+    const tw = words('tour');
+    if (!tw || (store.get('tour') && !PREVIEW)) return;
+    const first = S.subjects.live.find((s) => s.pts.length);
+    const home = () => { if (S.mode !== 'live') setMode('live'); else if (S.sel) showGlobe(); };
+    const prep = {
+      modes: () => { home(); return '.modes'; },
+      list: () => { home(); return '#roster .animal'; },
+      play: () => { home(); select(first, true); return '#deck'; },
+      ahead: () => { setMode('past'); return '#aheadrow'; },
+    };
+    const steps = (tw.steps || []).filter((st) => prep[st.at] && (st.at !== 'play' || first) && (st.at !== 'ahead' || S.subjects.past.length));
+    if (!steps.length) return;
+    touring = true;
+    const box = document.createElement('div'); box.id = 'tour';
+    box.innerHTML = '<div class="ring"></div><div class="say" role="dialog"><p></p><div><span></span><button type="button"></button></div></div>';
+    document.body.appendChild(box);
+    const ring = box.querySelector('.ring'), say = box.querySelector('.say'), btn = say.querySelector('button');
+    let i = 0, target = null;
+    const place = () => {
+      if (!target) return;
+      const r = target.getBoundingClientRect(), pad = 6, vh = window.innerHeight, h = say.offsetHeight;
+      ring.style.cssText = `left:${r.left - pad}px;top:${r.top - pad}px;width:${r.width + 2 * pad}px;height:${r.height + 2 * pad}px`;
+      const below = r.bottom + pad + 14, above = r.top - pad - 14 - h;
+      say.style.top = (below + h <= vh - 8 ? below : above >= 8 ? above : Math.max(8, vh - h - 12)) + 'px';
+    };
+    const show = () => {
+      const st = steps[i];
+      target = document.querySelector(prep[st.at]());
+      say.querySelector('p').textContent = st.text;
+      say.querySelector('span').textContent = `${i + 1} / ${steps.length}`;
+      btn.textContent = i === steps.length - 1 ? tw.done : tw.next;
+      if (target) target.scrollIntoView({ block: 'center' });
+      place(); setTimeout(place, 80); setTimeout(place, 450);
+      btn.focus({ preventScroll: true });
+    };
+    const end = () => {
+      touring = false; store.set('tour', '1');
+      window.removeEventListener('resize', place); window.removeEventListener('scroll', place, true);
+      box.remove();
+      setMode('live'); window.scrollTo(0, 0);
+    };
+    btn.addEventListener('click', () => { if (++i >= steps.length) end(); else show(); });
+    window.addEventListener('resize', place); window.addEventListener('scroll', place, true);
+    show();
+  }
+
   /* opened from the home screen there is no reload button: come back after a while and the page fetches fresh data */
   let hiddenAt = 0;
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) hiddenAt = Date.now();
+    if (document.hidden) { hiddenAt = Date.now(); saveSeen(); }
     else if (hiddenAt && Date.now() - hiddenAt > 30 * 60000) location.reload();
   });
 
@@ -915,21 +1019,27 @@
     initGlobe();
     try {
       M = await getJSON('data/manifest.json');
-      const [liveTracks, pastFiles, places, seas, about] = await Promise.all([
+      const [liveTracks, pastFiles, places, seas, about, wording] = await Promise.all([
         Promise.all(M.live.map((e) => getJSON(`data/tracks/${e.track}.json`).catch(() => ({ id: e.track, pts: [] })))),
         Promise.all(M.past.map((p) => getJSON('data/' + p.file).catch(() => ({ segments: [] })))),
         getJSON('data/geo/places.json').catch(() => []),
         getJSON('data/geo/seas.json').catch(() => []),
         getJSON('assets/about.json').catch(() => ({})),
+        getJSON('assets/words.json').catch(() => ({})),
       ]);
-      PLACES = places; SEAS = seas; ABOUT = about || {};
+      PLACES = places; SEAS = seas; ABOUT = about || {}; WORDS = wording || {};
       S.subjects.live = M.live.map((e, i) => liveSubject(e, liveTracks[i]));
       S.pastFiles = pastFiles; buildPast();
+      try { loadSeen(); } catch (e) { console.warn('last visit not read', e); BASE = null; }
       const sources = [...new Set([...S.subjects.live, ...S.subjects.past].map((s) => s.source))].join(', ');
       $('#credits').innerHTML = `Tracks: ${esc(sources)}. Imagery: Esri, NASA. Places: Natural Earth. Weather, sea temperature and elevation: Open-Meteo, NOAA. Water depth: NOAA NCEI. Water map: \u00a9 OpenStreetMap contributors.<br>Updated ${new Date(M.generated).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}.`;
       const saved = store.get('mode');
-      setMode(saved === 'past' && S.subjects.past.length ? 'past' : 'live');
+      /* her starred animal opens first; without one the globe does */
+      const favId = store.get('fav'), fav = favId && [...S.subjects.live, ...S.subjects.past].find((s) => subId(s) === favId && s.pts.length);
+      setMode(fav ? fav.kind : saved === 'past' && S.subjects.past.length ? 'past' : 'live');
       if (globe) drawGlobe('jump');
+      if (fav) select(fav, true);
+      try { startTour(); } catch (e) { console.warn('walk-through off', e); touring = false; const t = $('#tour'); if (t) t.remove(); }
     } catch (e) {
       console.error(e);
       const d = document.createElement('div'); d.id = 'fail'; d.textContent = 'The tracker could not load its data. Reload the page to try again.';

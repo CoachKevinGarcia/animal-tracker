@@ -1,0 +1,17 @@
+{
+  "draft": true,
+  "recap": {
+    "title": "Since your last visit",
+    "none": "No new positions"
+  },
+  "tour": {
+    "next": "Next",
+    "done": "Done",
+    "steps": [
+      { "at": "modes", "text": "Live follows animals that are being tracked today. Past replays real journeys from earlier years." },
+      { "at": "list", "text": "Tap an animal to follow it." },
+      { "at": "play", "text": "Press play to watch its day. Slide the bar to any time." },
+      { "at": "ahead", "text": "In Past, Next day moves every animal ahead one day." }
+    ]
+  }
+}
