@@ -405,7 +405,7 @@
       const temp = (v) => v == null ? null : `${Math.round(v * 9 / 5 + 32)}\u00b0F (${Math.round(v)}\u00b0C)`;
       // past journeys read the day's sea temperature from NOAA's daily record, saved beside the track
       if (s.kind === 'past') put('#h2', once(`sst:${s.slot}`, () => fetch(`data/sst/${s.slot}.json`, { cache: 'no-cache' }).then((r) => r.ok ? r.json() : null))
-        .then((f) => { const a = f && f[s.seg.tag]; return temp(a ? a[dayDiff(s.since, dayStart(Math.min(t, s.until - 1)))] : null); }));
+        .then((f) => { const a = f && f[s.seg.tag]; return temp(a && a.length === s.seg.days ? a[dayDiff(s.since, dayStart(Math.min(t, s.until - 1)))] : null); }));
       else put('#h2', once(`t:${lat.toFixed(1)},${lon.toFixed(1)},${date}`, () => jget(`https://marine-api.open-meteo.com/v1/marine?latitude=${lat.toFixed(2)}&longitude=${lon.toFixed(2)}&daily=sea_surface_temperature_mean&start_date=${date}&end_date=${date}`)
         .then((j) => temp(j && j.daily && j.daily.sea_surface_temperature_mean ? j.daily.sea_surface_temperature_mean[0] : null))));
     } else {
