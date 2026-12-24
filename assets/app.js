@@ -7,7 +7,7 @@
   const app = $('#app');
   const DAY = 86400;
   const NOTES = {
-    live: 'Positions come from research tags and can run a day or more behind.',
+    live: '',
     past: 'Real journeys recorded by researchers in earlier years, replayed one day at a time.',
   };
   const SWAP_TEXT = 'You\u2019re now following a new animal.';
