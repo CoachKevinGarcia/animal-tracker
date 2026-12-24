@@ -1,0 +1,1861 @@
+{
+ "jaguar": {
+  "hits": [
+   {
+    "name": "Data from: Jaguar movement database—a GPS-based movement dataset of an apex predator in the Neotropics",
+    "handle": "10255/move.1364",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Jaguar",
+    "handle": "10255/move.159",
+    "rights": []
+   },
+   {
+    "name": "Data from: Ámbito de hogar y actividad circadiana del ocelote (Leopardus pardalis) en la Isla de Barro Colorado, Panamá",
+    "handle": "10255/move.1103",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   }
+  ],
+  "picked": "Data from: Jaguar movement database—a GPS-based movement dataset of an apex predator in the Neotropics",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal-reference-data.csv",
+    2656
+   ],
+   [
+    "README.txt",
+    16573
+   ],
+   [
+    "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal.csv",
+    8538558
+   ]
+  ],
+  "tracks": {
+   "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal.csv": {
+    "Picole": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 10989,
+     "first": "2013-10-15 09:00",
+     "last": "2015-05-29 14:01",
+     "days_with_fixes": 585,
+     "span_days": 591.2,
+     "per_day": 20,
+     "gap_min": 60.1,
+     "path_km": 1240,
+     "bbox_diag_km": 37,
+     "bbox": [
+      -17.049,
+      -57.62,
+      -16.84,
+      -57.344
+     ]
+    },
+    "Alice": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 2682,
+     "first": "2014-12-05 04:00",
+     "last": "2015-04-19 00:00",
+     "days_with_fixes": 133,
+     "span_days": 134.8,
+     "per_day": 22,
+     "gap_min": 60.0,
+     "path_km": 416,
+     "bbox_diag_km": 35,
+     "bbox": [
+      -17.246,
+      -57.412,
+      -16.938,
+      -57.334
+     ]
+    },
+    "Dale": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 4709,
+     "first": "2014-09-11 22:00",
+     "last": "2015-05-21 23:00",
+     "days_with_fixes": 229,
+     "span_days": 252.0,
+     "per_day": 23,
+     "gap_min": 60.0,
+     "path_km": 480,
+     "bbox_diag_km": 15,
+     "bbox": [
+      -16.927,
+      -57.503,
+      -16.839,
+      -57.392
+     ]
+    },
+    "Caiman": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 2331,
+     "first": "2014-11-29 16:58",
+     "last": "2015-04-13 15:31",
+     "days_with_fixes": 117,
+     "span_days": 134.9,
+     "per_day": 22,
+     "gap_min": 60.0,
+     "path_km": 399,
+     "bbox_diag_km": 18,
+     "bbox": [
+      -16.983,
+      -57.453,
+      -16.837,
+      -57.373
+     ]
+    },
+    "Linda": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 615,
+     "first": "2014-11-28 00:02",
+     "last": "2014-12-25 07:00",
+     "days_with_fixes": 28,
+     "span_days": 27.3,
+     "per_day": 24,
+     "gap_min": 60.0,
+     "path_km": 46,
+     "bbox_diag_km": 6,
+     "bbox": [
+      -16.914,
+      -57.43,
+      -16.877,
+      -57.396
+     ]
+    },
+    "Daryl": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 572,
+     "first": "2014-09-01 17:02",
+     "last": "2014-09-27 00:00",
+     "days_with_fixes": 27,
+     "span_days": 25.3,
+     "per_day": 24,
+     "gap_min": 60.0,
+     "path_km": 43,
+     "bbox_diag_km": 9,
+     "bbox": [
+      -16.905,
+      -57.546,
+      -16.859,
+      -57.475
+     ]
+    },
+    "Fera": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 8347,
+     "first": "2014-12-05 17:58",
+     "last": "2015-12-10 07:00",
+     "days_with_fixes": 371,
+     "span_days": 369.5,
+     "per_day": 23,
+     "gap_min": 60.0,
+     "path_km": 773,
+     "bbox_diag_km": 15,
+     "bbox": [
+      -16.952,
+      -57.457,
+      -16.844,
+      -57.374
+     ]
+    },
+    "Anderson": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 5040,
+     "first": "2014-12-07 12:58",
+     "last": "2015-08-24 09:00",
+     "days_with_fixes": 243,
+     "span_days": 259.8,
+     "per_day": 22,
+     "gap_min": 60.0,
+     "path_km": 707,
+     "bbox_diag_km": 15,
+     "bbox": [
+      -16.952,
+      -57.498,
+      -16.887,
+      -57.375
+     ]
+    },
+    "Wendy": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 1296,
+     "first": "2013-10-09 00:08",
+     "last": "2014-04-20 07:03",
+     "days_with_fixes": 185,
+     "span_days": 193.3,
+     "per_day": 7,
+     "gap_min": 61.7,
+     "path_km": 275,
+     "bbox_diag_km": 13,
+     "bbox": [
+      -16.888,
+      -57.589,
+      -16.824,
+      -57.491
+     ]
+    },
+    "Milagre": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 3340,
+     "first": "2015-10-11 19:00",
+     "last": "2016-04-18 04:00",
+     "days_with_fixes": 168,
+     "span_days": 189.4,
+     "per_day": 22,
+     "gap_min": 60.0,
+     "path_km": 436,
+     "bbox_diag_km": 24,
+     "bbox": [
+      -16.944,
+      -57.628,
+      -16.838,
+      -57.43
+     ]
+    },
+    "Selema": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 2820,
+     "first": "2015-10-12 00:00",
+     "last": "2016-02-15 01:00",
+     "days_with_fixes": 127,
+     "span_days": 126.0,
+     "per_day": 24,
+     "gap_min": 60.0,
+     "path_km": 306,
+     "bbox_diag_km": 12,
+     "bbox": [
+      -16.937,
+      -57.522,
+      -16.867,
+      -57.433
+     ]
+    },
+    "Fiao": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 78,
+     "first": "2011-12-01 06:00",
+     "last": "2012-01-24 06:00",
+     "days_with_fixes": 44,
+     "span_days": 54.0,
+     "per_day": 2,
+     "gap_min": 720.0,
+     "path_km": 81,
+     "bbox_diag_km": 12,
+     "bbox": [
+      -16.934,
+      -57.545,
+      -16.89,
+      -57.44
+     ]
+    },
+    "Marrua": {
+     "sci": "Panthera onca",
+     "sensor": "gps",
+     "n": 93,
+     "first": "2012-11-12 12:00",
+     "last": "2013-01-18 06:00",
+     "days_with_fixes": 52,
+     "span_days": 66.8,
+     "per_day": 2,
+     "gap_min": 720.0,
+     "path_km": 74,
+     "bbox_diag_km": 8,
+     "bbox": [
+      -16.928,
+      -57.523,
+      -16.869,
+      -57.478
+     ]
+    }
+   }
+  }
+ },
+ "elephant Etosha": {
+  "hits": [
+   {
+    "name": "Data from: Study \"African elephants in Etosha National Park (data from Tsalyuk et al. 2018)\"",
+    "handle": "10255/move.3432",
+    "rights": [
+     "Attribution-NonCommercial 4.0 International"
+    ]
+   },
+   {
+    "name": "Data from: Resource-driven encounters among consumers and implications for the spread of infectious disease",
+    "handle": "10255/move.706",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Data from: Suite of simple metrics reveals common movement syndromes across vertebrate taxa",
+    "handle": "10255/move.670",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   }
+  ],
+  "picked": "Data from: Study \"African elephants in Etosha National Park (data from Tsalyuk et al. 2018)\"",
+  "rights": [
+   "Attribution-NonCommercial 4.0 International"
+  ],
+  "files": [
+   [
+    "African elephants in Etosha National Park (data from Tsalyuk et al. 2018).csv.zip",
+    43018855
+   ],
+   [
+    "African elephants in Etosha National Park (data from Tsalyuk et al. 2018)-reference-data.csv",
+    4719
+   ],
+   [
+    "enp fence poly.zip",
+    7553
+   ],
+   [
+    "README.txt",
+    18131
+   ]
+  ],
+  "tracks": {
+   "African elephants in Etosha National Park (data from Tsalyuk et al. 2018).csv.zip": {
+    "LA5": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 68343,
+     "first": "2008-10-29 00:00",
+     "last": "2009-06-23 03:01",
+     "days_with_fixes": 238,
+     "span_days": 237.1,
+     "per_day": 288,
+     "gap_min": 0.2,
+     "path_km": 3389,
+     "bbox_diag_km": 137,
+     "bbox": [
+      -19.348,
+      15.104,
+      -19.006,
+      16.352
+     ]
+    },
+    "LA2": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 172930,
+     "first": "2008-10-28 00:00",
+     "last": "2010-07-10 00:01",
+     "days_with_fixes": 621,
+     "span_days": 620.0,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 7139,
+     "bbox_diag_km": 158,
+     "bbox": [
+      -19.482,
+      15.396,
+      -18.971,
+      16.797
+     ]
+    },
+    "LA4": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 80758,
+     "first": "2008-10-28 00:00",
+     "last": "2010-01-14 00:01",
+     "days_with_fixes": 369,
+     "span_days": 443.0,
+     "per_day": 276,
+     "gap_min": 0.2,
+     "path_km": 2580,
+     "bbox_diag_km": 182,
+     "bbox": [
+      -19.469,
+      15.192,
+      -18.844,
+      16.791
+     ]
+    },
+    "LA3": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 184046,
+     "first": "2008-10-28 00:00",
+     "last": "2010-08-15 23:41",
+     "days_with_fixes": 657,
+     "span_days": 657.0,
+     "per_day": 288,
+     "gap_min": 0.2,
+     "path_km": 6797,
+     "bbox_diag_km": 166,
+     "bbox": [
+      -19.242,
+      14.806,
+      -18.485,
+      16.169
+     ]
+    },
+    "LA7": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 180224,
+     "first": "2008-10-30 00:00",
+     "last": "2010-08-21 23:41",
+     "days_with_fixes": 659,
+     "span_days": 661.0,
+     "per_day": 284,
+     "gap_min": 0.2,
+     "path_km": 9101,
+     "bbox_diag_km": 147,
+     "bbox": [
+      -19.217,
+      14.748,
+      -18.572,
+      15.97
+     ]
+    },
+    "LA6": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 117432,
+     "first": "2008-10-29 00:00",
+     "last": "2010-01-14 12:01",
+     "days_with_fixes": 443,
+     "span_days": 442.5,
+     "per_day": 284,
+     "gap_min": 0.2,
+     "path_km": 6836,
+     "bbox_diag_km": 188,
+     "bbox": [
+      -19.325,
+      14.453,
+      -18.946,
+      16.196
+     ]
+    },
+    "LA8": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 176026,
+     "first": "2008-10-30 00:00",
+     "last": "2010-08-15 23:41",
+     "days_with_fixes": 653,
+     "span_days": 655.0,
+     "per_day": 285,
+     "gap_min": 0.2,
+     "path_km": 11377,
+     "bbox_diag_km": 142,
+     "bbox": [
+      -19.281,
+      14.86,
+      -18.545,
+      15.961
+     ]
+    },
+    "LA11": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 396557,
+     "first": "2009-07-31 00:00",
+     "last": "2013-07-16 22:01",
+     "days_with_fixes": 1416,
+     "span_days": 1446.9,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 22390,
+     "bbox_diag_km": 151,
+     "bbox": [
+      -19.367,
+      15.228,
+      -18.506,
+      16.333
+     ]
+    },
+    "LA14": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 414851,
+     "first": "2009-07-31 00:00",
+     "last": "2013-09-23 00:01",
+     "days_with_fixes": 1493,
+     "span_days": 1515.0,
+     "per_day": 284,
+     "gap_min": 1.0,
+     "path_km": 23432,
+     "bbox_diag_km": 151,
+     "bbox": [
+      -19.367,
+      15.228,
+      -18.506,
+      16.34
+     ]
+    },
+    "LA26": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 452758,
+     "first": "2009-10-07 00:00",
+     "last": "2014-03-28 12:00",
+     "days_with_fixes": 1617,
+     "span_days": 1633.5,
+     "per_day": 288,
+     "gap_min": 0.2,
+     "path_km": 18676,
+     "bbox_diag_km": 207,
+     "bbox": [
+      -19.48,
+      15.116,
+      -18.614,
+      16.857
+     ]
+    },
+    "LA27": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 69476,
+     "first": "2009-10-07 00:00",
+     "last": "2010-06-12 04:01",
+     "days_with_fixes": 247,
+     "span_days": 248.2,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 4189,
+     "bbox_diag_km": 235,
+     "bbox": [
+      -19.366,
+      14.757,
+      -18.926,
+      16.949
+     ]
+    },
+    "LA12": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 257295,
+     "first": "2009-07-31 00:00",
+     "last": "2012-01-19 23:41",
+     "days_with_fixes": 903,
+     "span_days": 903.0,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 12488,
+     "bbox_diag_km": 190,
+     "bbox": [
+      -19.316,
+      14.616,
+      -18.493,
+      16.198
+     ]
+    },
+    "LA15": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 17332,
+     "first": "2009-07-31 00:00",
+     "last": "2009-10-17 03:21",
+     "days_with_fixes": 79,
+     "span_days": 78.1,
+     "per_day": 222,
+     "gap_min": 1.0,
+     "path_km": 746,
+     "bbox_diag_km": 39,
+     "bbox": [
+      -19.242,
+      15.754,
+      -19.106,
+      16.096
+     ]
+    },
+    "LA13": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 243473,
+     "first": "2009-07-31 00:00",
+     "last": "2012-01-19 23:41",
+     "days_with_fixes": 903,
+     "span_days": 903.0,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 6741,
+     "bbox_diag_km": 130,
+     "bbox": [
+      -19.453,
+      15.6,
+      -19.051,
+      16.759
+     ]
+    },
+    "LA1": {
+     "sci": "Loxodonta africana",
+     "sensor": "gps",
+     "n": 98756,
+     "first": "2008-10-28 00:00",
+     "last": "2010-02-07 14:00",
+     "days_with_fixes": 361,
+     "span_days": 467.6,
+     "per_day": 287,
+     "gap_min": 0.2,
+     "path_km": 4945,
+     "bbox_diag_km": 233,
+     "bbox": [
+      -19.424,
+      14.53,
+      -18.743,
+      16.626
+     ]
+    }
+   }
+  }
+ },
+ "baboon Laikipia": {
+  "hits": [
+   {
+    "name": "Data from: Study \"Leopards, vervets, and baboons in Laikipia, Kenya\" [baboons]",
+    "handle": "10255/move.3331",
+    "rights": [
+     "Attribution 4.0 International"
+    ]
+   }
+  ],
+  "picked": "Data from: Study \"Leopards, vervets, and baboons in Laikipia, Kenya\" [baboons]",
+  "rights": [
+   "Attribution 4.0 International"
+  ],
+  "files": [
+   [
+    "Leopards vervets and baboons in Laikipia Kenya_part-acc.csv.zip",
+    489649730
+   ],
+   [
+    "Leopards vervets and baboons in Laikipia Kenya_part-gps.csv",
+    36832578
+   ],
+   [
+    "Leopards vervets and baboons in Laikipia Kenya_part-reference-data.csv",
+    4477
+   ],
+   [
+    "README.txt",
+    29001
+   ]
+  ],
+  "tracks": {
+   "Leopards vervets and baboons in Laikipia Kenya_part-gps.csv": {
+    "Pa AI YK": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 33114,
+     "first": "2014-01-19 07:30",
+     "last": "2015-01-15 05:30",
+     "days_with_fixes": 362,
+     "span_days": 360.9,
+     "per_day": 95,
+     "gap_min": 15.0,
+     "path_km": 2774,
+     "bbox_diag_km": 22,
+     "bbox": [
+      0.23,
+      36.841,
+      0.414,
+      36.922
+     ]
+    },
+    "Pa AI WG": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 22961,
+     "first": "2014-01-19 07:30",
+     "last": "2014-10-10 03:15",
+     "days_with_fixes": 265,
+     "span_days": 263.8,
+     "per_day": 89,
+     "gap_min": 15.0,
+     "path_km": 2013,
+     "bbox_diag_km": 22,
+     "bbox": [
+      0.23,
+      36.841,
+      0.414,
+      36.922
+     ]
+    },
+    "Pa MG SH": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 30234,
+     "first": "2014-01-23 08:45",
+     "last": "2015-01-08 03:30",
+     "days_with_fixes": 328,
+     "span_days": 349.8,
+     "per_day": 94,
+     "gap_min": 15.0,
+     "path_km": 1334,
+     "bbox_diag_km": 17,
+     "bbox": [
+      0.307,
+      36.875,
+      0.419,
+      36.982
+     ]
+    },
+    "Pa LI TH": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 13622,
+     "first": "2014-01-15 07:45",
+     "last": "2014-06-08 18:00",
+     "days_with_fixes": 145,
+     "span_days": 144.4,
+     "per_day": 95,
+     "gap_min": 15.0,
+     "path_km": 767,
+     "bbox_diag_km": 12,
+     "bbox": [
+      0.297,
+      36.902,
+      0.386,
+      36.956
+     ]
+    },
+    "Pa ST MS": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 35542,
+     "first": "2014-01-16 07:00",
+     "last": "2015-01-27 15:00",
+     "days_with_fixes": 377,
+     "span_days": 376.3,
+     "per_day": 95,
+     "gap_min": 15.0,
+     "path_km": 1782,
+     "bbox_diag_km": 15,
+     "bbox": [
+      0.261,
+      36.885,
+      0.367,
+      36.962
+     ]
+    },
+    "Pa LI LU": {
+     "sci": "Papio anubis",
+     "sensor": "gps",
+     "n": 15631,
+     "first": "2014-01-15 07:45",
+     "last": "2014-06-29 15:00",
+     "days_with_fixes": 166,
+     "span_days": 165.3,
+     "per_day": 95,
+     "gap_min": 15.0,
+     "path_km": 916,
+     "bbox_diag_km": 12,
+     "bbox": [
+      0.296,
+      36.901,
+      0.386,
+      36.956
+     ]
+    }
+   }
+  }
+ },
+ "hornbill": {
+  "hits": [
+   {
+    "name": "Data from: How far do Asian forest hornbills disperse seeds?",
+    "handle": "10255/move.990",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Data from: Hierarchical multi-grain models improve descriptions of species’ environmental associations, distribution, and abundance",
+    "handle": "10255/move.1052",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Wreathed Hornbill",
+    "handle": "10255/move.181",
+    "rights": []
+   },
+   {
+    "name": "Great Hornbill",
+    "handle": "10255/move.180",
+    "rights": []
+   },
+   {
+    "name": "Von der Decken's Hornbill",
+    "handle": "10255/move.60",
+    "rights": []
+   }
+  ],
+  "picked": "Data from: How far do Asian forest hornbills disperse seeds?",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Hornbill telemetry in northeast India.csv",
+    2904807
+   ],
+   [
+    "README.txt",
+    11092
+   ],
+   [
+    "Hornbill telemetry in northeast India-reference-data.csv",
+    1469
+   ]
+  ],
+  "tracks": {
+   "Hornbill telemetry in northeast India.csv": {
+    "6_tkbhai": {
+     "sci": "Buceros bicornis",
+     "sensor": "gps",
+     "n": 3901,
+     "first": "2016-03-05 00:27",
+     "last": "2016-05-10 02:00",
+     "days_with_fixes": 67,
+     "span_days": 66.1,
+     "per_day": 60,
+     "gap_min": 15.0,
+     "path_km": 217,
+     "bbox_diag_km": 15,
+     "bbox": [
+      26.899,
+      92.864,
+      27.003,
+      92.96
+     ]
+    },
+    "4_godfather": {
+     "sci": "Buceros bicornis",
+     "sensor": "gps",
+     "n": 2962,
+     "first": "2016-02-17 01:23",
+     "last": "2016-04-08 01:00",
+     "days_with_fixes": 52,
+     "span_days": 51.0,
+     "per_day": 59,
+     "gap_min": 15.0,
+     "path_km": 175,
+     "bbox_diag_km": 2,
+     "bbox": [
+      26.951,
+      92.932,
+      26.964,
+      92.947
+     ]
+    },
+    "1_bill": {
+     "sci": "Buceros bicornis",
+     "sensor": "gps",
+     "n": 3980,
+     "first": "2015-03-02 04:53",
+     "last": "2015-05-19 03:47",
+     "days_with_fixes": 79,
+     "span_days": 78.0,
+     "per_day": 53,
+     "gap_min": 15.0,
+     "path_km": 334,
+     "bbox_diag_km": 4,
+     "bbox": [
+      26.922,
+      92.962,
+      26.948,
+      92.993
+     ]
+    },
+    "2_gabbar": {
+     "sci": "Rhyticeros undulatus",
+     "sensor": "gps",
+     "n": 4707,
+     "first": "2015-03-29 01:16",
+     "last": "2015-06-17 09:32",
+     "days_with_fixes": 81,
+     "span_days": 80.3,
+     "per_day": 61,
+     "gap_min": 15.0,
+     "path_km": 1544,
+     "bbox_diag_km": 19,
+     "bbox": [
+      26.902,
+      92.9,
+      26.993,
+      93.056
+     ]
+    },
+    "5_rifle": {
+     "sci": "Buceros bicornis",
+     "sensor": "gps",
+     "n": 1118,
+     "first": "2016-02-25 02:16",
+     "last": "2016-03-15 03:00",
+     "days_with_fixes": 20,
+     "span_days": 19.0,
+     "per_day": 59,
+     "gap_min": 15.0,
+     "path_km": 88,
+     "bbox_diag_km": 2,
+     "bbox": [
+      26.931,
+      92.946,
+      26.949,
+      92.959
+     ]
+    },
+    "3_mogambo": {
+     "sci": "Buceros bicornis",
+     "sensor": "gps",
+     "n": 2607,
+     "first": "2015-11-23 00:59",
+     "last": "2016-01-15 11:01",
+     "days_with_fixes": 54,
+     "span_days": 53.4,
+     "per_day": 49,
+     "gap_min": 15.0,
+     "path_km": 141,
+     "bbox_diag_km": 21,
+     "bbox": [
+      26.942,
+      92.929,
+      27.12,
+      93.01
+     ]
+    }
+   }
+  }
+ },
+ "macaw": {
+  "hits": [
+   {
+    "name": "Data from: Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve (Beni, Bolivia) reveals likely breeding areas",
+    "handle": "10255/move.1376",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Blue-throated Macaw",
+    "handle": "10255/move.210",
+    "rights": []
+   }
+  ],
+  "picked": "Data from: Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve (Beni, Bolivia) reveals likely breeding areas",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia-reference-data.csv",
+    1663
+   ],
+   [
+    "README.txt",
+    23901
+   ],
+   [
+    "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia.csv",
+    56515
+   ]
+  ],
+  "tracks": {
+   "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia.csv": {
+    "ARGL_3_Tjalle": {
+     "sci": "Ara glaucogularis",
+     "sensor": "argos-doppler-shift",
+     "n": 51,
+     "first": "2019-09-09 22:00",
+     "last": "2019-09-25 13:28",
+     "days_with_fixes": 10,
+     "span_days": 15.6,
+     "per_day": 5,
+     "gap_min": 38.3,
+     "path_km": 66,
+     "bbox_diag_km": 20,
+     "bbox": [
+      -13.763,
+      -66.144,
+      -13.687,
+      -65.973
+     ]
+    },
+    "ARGL_1_Hernan": {
+     "sci": "Ara glaucogularis",
+     "sensor": "argos-doppler-shift",
+     "n": 80,
+     "first": "2019-08-31 22:23",
+     "last": "2019-09-25 11:04",
+     "days_with_fixes": 15,
+     "span_days": 24.5,
+     "per_day": 5,
+     "gap_min": 31.5,
+     "path_km": 114,
+     "bbox_diag_km": 29,
+     "bbox": [
+      -13.788,
+      -66.192,
+      -13.673,
+      -65.956
+     ]
+    },
+    "ARGL_2_Lisa": {
+     "sci": "Ara glaucogularis",
+     "sensor": "argos-doppler-shift",
+     "n": 24,
+     "first": "2019-09-01 23:38",
+     "last": "2019-09-08 14:17",
+     "days_with_fixes": 5,
+     "span_days": 6.6,
+     "per_day": 3,
+     "gap_min": 34.5,
+     "path_km": 37,
+     "bbox_diag_km": 14,
+     "bbox": [
+      -13.782,
+      -66.125,
+      -13.668,
+      -66.064
+     ]
+    }
+   }
+  }
+ },
+ "toucan": {
+  "hits": [
+   {
+    "name": "Data from: The effect of feeding time on dispersal of Virola seeds by toucans determined from GPS tracking and accelerometers",
+    "handle": "10255/move.506",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Data from: The effect of feeding time on dispersal of Virola seeds by toucans determined from GPS tracking and accelerometers",
+    "handle": "10255/move.272",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Keel-billed Toucan",
+    "handle": "10255/move.172",
+    "rights": []
+   }
+  ],
+  "picked": "Data from: The effect of feeding time on dispersal of Virola seeds by toucans determined from GPS tracking and accelerometers",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-gps.csv",
+    687151
+   ],
+   [
+    "README.txt",
+    15899
+   ],
+   [
+    "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-acc.csv.zip",
+    16774125
+   ],
+   [
+    "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-reference-data.csv",
+    2145
+   ]
+  ],
+  "tracks": {
+   "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-gps.csv": {
+    "#79896": {
+     "sci": "Pteroglossus torquatus",
+     "sensor": "gps",
+     "n": 356,
+     "first": "2007-12-08 21:31",
+     "last": "2007-12-15 00:30",
+     "days_with_fixes": 8,
+     "span_days": 6.1,
+     "per_day": 59,
+     "gap_min": 15.0,
+     "path_km": 7,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.125,
+      -79.698,
+      9.131,
+      -79.693
+     ]
+    },
+    "#79898": {
+     "sci": "Pteroglossus torquatus",
+     "sensor": "gps",
+     "n": 384,
+     "first": "2007-12-08 22:15",
+     "last": "2007-12-15 12:00",
+     "days_with_fixes": 8,
+     "span_days": 6.6,
+     "per_day": 61,
+     "gap_min": 15.0,
+     "path_km": 2,
+     "bbox_diag_km": 0,
+     "bbox": [
+      9.125,
+      -79.696,
+      9.127,
+      -79.695
+     ]
+    },
+    "#80046": {
+     "sci": "Ramphastos swainsonii",
+     "sensor": "gps",
+     "n": 344,
+     "first": "2007-12-08 22:30",
+     "last": "2007-12-14 17:45",
+     "days_with_fixes": 7,
+     "span_days": 5.8,
+     "per_day": 60,
+     "gap_min": 15.0,
+     "path_km": 7,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.125,
+      -79.7,
+      9.132,
+      -79.693
+     ]
+    },
+    "#80048": {
+     "sci": "Ramphastos sulfuratus",
+     "sensor": "gps",
+     "n": 401,
+     "first": "2007-12-09 19:31",
+     "last": "2007-12-16 13:45",
+     "days_with_fixes": 8,
+     "span_days": 6.8,
+     "per_day": 61,
+     "gap_min": 15.0,
+     "path_km": 8,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.122,
+      -79.696,
+      9.131,
+      -79.691
+     ]
+    },
+    "#80169": {
+     "sci": "Pteroglossus torquatus",
+     "sensor": "gps",
+     "n": 240,
+     "first": "2007-12-10 19:30",
+     "last": "2007-12-15 00:31",
+     "days_with_fixes": 6,
+     "span_days": 4.2,
+     "per_day": 56,
+     "gap_min": 15.0,
+     "path_km": 1,
+     "bbox_diag_km": 0,
+     "bbox": [
+      9.128,
+      -79.699,
+      9.129,
+      -79.697
+     ]
+    },
+    "#80171": {
+     "sci": "Ramphastos sulfuratus",
+     "sensor": "gps",
+     "n": 241,
+     "first": "2007-12-12 14:31",
+     "last": "2007-12-16 14:30",
+     "days_with_fixes": 5,
+     "span_days": 4.0,
+     "per_day": 60,
+     "gap_min": 15.0,
+     "path_km": 7,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.125,
+      -79.701,
+      9.132,
+      -79.694
+     ]
+    },
+    "#80173": {
+     "sci": "Ramphastos sulfuratus",
+     "sensor": "gps",
+     "n": 176,
+     "first": "2007-12-13 14:45",
+     "last": "2007-12-16 15:15",
+     "days_with_fixes": 4,
+     "span_days": 3.0,
+     "per_day": 59,
+     "gap_min": 15.0,
+     "path_km": 4,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.128,
+      -79.702,
+      9.131,
+      -79.694
+     ]
+    },
+    "#80175": {
+     "sci": "Ramphastos swainsonii",
+     "sensor": "gps",
+     "n": 160,
+     "first": "2007-12-13 19:01",
+     "last": "2007-12-16 14:00",
+     "days_with_fixes": 4,
+     "span_days": 2.8,
+     "per_day": 59,
+     "gap_min": 15.0,
+     "path_km": 4,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.125,
+      -79.701,
+      9.136,
+      -79.695
+     ]
+    },
+    "#80177": {
+     "sci": "Ramphastos sulfuratus",
+     "sensor": "gps",
+     "n": 178,
+     "first": "2007-12-13 15:00",
+     "last": "2007-12-16 15:00",
+     "days_with_fixes": 4,
+     "span_days": 3.0,
+     "per_day": 58,
+     "gap_min": 15.0,
+     "path_km": 3,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.127,
+      -79.699,
+      9.131,
+      -79.696
+     ]
+    }
+   }
+  }
+ },
+ "chacma baboon Walton": {
+  "hits": []
+ },
+ "whooper swan Latvia": {
+  "hits": [
+   {
+    "name": "Data from: Moulting sites of Latvian whooper swan Cygnus cygnus cygnets fitted with GPS-GSM transmitters",
+    "handle": "10255/move.1022",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   }
+  ],
+  "picked": "Data from: Moulting sites of Latvian whooper swan Cygnus cygnus cygnets fitted with GPS-GSM transmitters",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Whooper swans in Latvia 2016-reference-data.csv",
+    6515
+   ],
+   [
+    "README.txt",
+    16459
+   ],
+   [
+    "Whooper swans in Latvia 2016-acc.csv",
+    3241794
+   ],
+   [
+    "Whooper swans in Latvia 2016-gps.csv",
+    5766601
+   ]
+  ],
+  "tracks": {
+   "Whooper swans in Latvia 2016-gps.csv": {
+    "4307 9E04 (ECG3855 ACC4081)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 898,
+     "first": "2016-07-27 06:24",
+     "last": "2016-09-27 14:18",
+     "days_with_fixes": 62,
+     "span_days": 62.3,
+     "per_day": 14,
+     "gap_min": 24.4,
+     "path_km": 48,
+     "bbox_diag_km": 1,
+     "bbox": [
+      57.056,
+      22.28,
+      57.065,
+      22.289
+     ]
+    },
+    "4332 9E02 (ECG3476 ACC4083)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 289,
+     "first": "2016-07-27 09:52",
+     "last": "2016-08-23 10:57",
+     "days_with_fixes": 28,
+     "span_days": 27.0,
+     "per_day": 10,
+     "gap_min": 44.5,
+     "path_km": 17,
+     "bbox_diag_km": 1,
+     "bbox": [
+      57.055,
+      22.28,
+      57.064,
+      22.294
+     ]
+    },
+    "4334 9E07 (ECG3855 ACC4076)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 3064,
+     "first": "2016-08-07 21:47",
+     "last": "2018-06-21 05:08",
+     "days_with_fixes": 529,
+     "span_days": 682.3,
+     "per_day": 3,
+     "gap_min": 44.2,
+     "path_km": 15499,
+     "bbox_diag_km": 3290,
+     "bbox": [
+      51.217,
+      10.547,
+      68.208,
+      61.724
+     ]
+    },
+    "4363 9E08 (ECG3858 ACC4090)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 6086,
+     "first": "2016-07-28 12:46",
+     "last": "2017-07-01 12:00",
+     "days_with_fixes": 281,
+     "span_days": 338.0,
+     "per_day": 7,
+     "gap_min": 6.0,
+     "path_km": 5041,
+     "bbox_diag_km": 2378,
+     "bbox": [
+      52.937,
+      14.061,
+      66.781,
+      47.71
+     ]
+    },
+    "4421 9E10 (ECG3859 ACC4088)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 3481,
+     "first": "2016-07-27 04:56",
+     "last": "2017-06-17 04:53",
+     "days_with_fixes": 269,
+     "span_days": 325.0,
+     "per_day": 4,
+     "gap_min": 10.7,
+     "path_km": 4081,
+     "bbox_diag_km": 1937,
+     "bbox": [
+      53.842,
+      10.816,
+      64.864,
+      37.869
+     ]
+    },
+    "4388 9E09 (ECG3854 ACC4091)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 6,
+     "first": "2016-10-24 22:35",
+     "last": "2016-11-29 08:37",
+     "days_with_fixes": 4,
+     "span_days": 35.4,
+     "per_day": 2,
+     "gap_min": 694.0,
+     "path_km": 2,
+     "bbox_diag_km": 2,
+     "bbox": [
+      56.867,
+      22.022,
+      56.884,
+      22.032
+     ]
+    },
+    "4116 9E03": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 10385,
+     "first": "2016-08-06 23:05",
+     "last": "2019-12-27 11:12",
+     "days_with_fixes": 949,
+     "span_days": 1237.5,
+     "per_day": 6,
+     "gap_min": 22.7,
+     "path_km": 24535,
+     "bbox_diag_km": 3079,
+     "bbox": [
+      52.762,
+      10.971,
+      68.474,
+      60.241
+     ]
+    },
+    "4351 9E05 (ECG3853 ACC3386)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 3691,
+     "first": "2016-08-06 13:38",
+     "last": "2017-09-06 07:23",
+     "days_with_fixes": 290,
+     "span_days": 395.7,
+     "per_day": 5,
+     "gap_min": 15.5,
+     "path_km": 5906,
+     "bbox_diag_km": 1821,
+     "bbox": [
+      52.93,
+      14.084,
+      64.736,
+      36.481
+     ]
+    },
+    "4389 9E90": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 499,
+     "first": "2016-08-02 23:19",
+     "last": "2017-06-10 11:27",
+     "days_with_fixes": 125,
+     "span_days": 311.5,
+     "per_day": 2,
+     "gap_min": 63.5,
+     "path_km": 1713,
+     "bbox_diag_km": 784,
+     "bbox": [
+      54.145,
+      16.981,
+      59.491,
+      25.415
+     ]
+    },
+    "4392 9E01 (ECG3487 ACC4079)": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 3792,
+     "first": "2016-08-14 23:30",
+     "last": "2017-10-22 10:08",
+     "days_with_fixes": 269,
+     "span_days": 433.4,
+     "per_day": 9,
+     "gap_min": 20.5,
+     "path_km": 5385,
+     "bbox_diag_km": 1791,
+     "bbox": [
+      52.762,
+      11.38,
+      63.356,
+      34.729
+     ]
+    },
+    "4358 3E00": {
+     "sci": "Cygnus cygnus",
+     "sensor": "gps",
+     "n": 152,
+     "first": "2016-07-30 15:52",
+     "last": "2016-10-02 10:30",
+     "days_with_fixes": 45,
+     "span_days": 63.8,
+     "per_day": 3,
+     "gap_min": 144.7,
+     "path_km": 30,
+     "bbox_diag_km": 2,
+     "bbox": [
+      56.748,
+      21.809,
+      56.759,
+      21.824
+     ]
+    }
+   }
+  }
+ },
+ "cockatoo": {
+  "hits": []
+ },
+ "lemur": {
+  "hits": []
+ },
+ "capuchin": {
+  "hits": [
+   {
+    "name": "Data from: Multi-scale movement syndromes for comparative analyses of animal movement patterns",
+    "handle": "10255/move.1664",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "white-headed capuchin",
+    "handle": "10255/move.1663",
+    "rights": []
+   }
+  ]
+ },
+ "spider monkey": {
+  "hits": [
+   {
+    "name": "Data from: Multi-scale movement syndromes for comparative analyses of animal movement patterns",
+    "handle": "10255/move.1664",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Central American spider monkey",
+    "handle": "10255/move.1661",
+    "rights": []
+   }
+  ]
+ },
+ "kinkajou": {
+  "hits": [
+   {
+    "name": "Data from: The social organization of the kinkajou Potos flavus (Procyonidae)",
+    "handle": "10255/move.1112",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Data from: Multi-scale movement syndromes for comparative analyses of animal movement patterns",
+    "handle": "10255/move.1664",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Kinkajou",
+    "handle": "10255/move.42",
+    "rights": []
+   },
+   {
+    "name": "Data from: Stink or swim: techniques to meet the challenges for the study and conservation of small critters that hide, swim or climb and may otherwise make themselves unpleasant",
+    "handle": "10255/move.412",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   },
+   {
+    "name": "Data from: Stink or swim: techniques to meet the challenges for the study and conservation of small critters that hide, swim or climb and may otherwise make themselves unpleasant.",
+    "handle": "10255/move.461",
+    "rights": [
+     "CC0 1.0 Universal"
+    ]
+   }
+  ],
+  "picked": "Data from: The social organization of the kinkajou Potos flavus (Procyonidae)",
+  "rights": [
+   "CC0 1.0 Universal"
+  ],
+  "files": [
+   [
+    "Kinkajous on Pipeline Road, Panama (1995-1996)-reference-data.csv",
+    4439
+   ],
+   [
+    "README.txt",
+    11729
+   ],
+   [
+    "Kinkajous on Pipeline Road, Panama (1995-1996).csv",
+    523139
+   ]
+  ],
+  "tracks": {
+   "Kinkajous on Pipeline Road, Panama (1995-1996).csv": {
+    "Charlie": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 96,
+     "first": "1996-01-18 05:00",
+     "last": "1996-11-13 05:09",
+     "days_with_fixes": 18,
+     "span_days": 300.0,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 10,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.15,
+      -79.746,
+      9.158,
+      -79.737
+     ]
+    },
+    "Elvis": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 537,
+     "first": "1995-11-11 05:00",
+     "last": "1996-12-11 23:25",
+     "days_with_fixes": 80,
+     "span_days": 396.8,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 34,
+     "bbox_diag_km": 2,
+     "bbox": [
+      9.149,
+      -79.752,
+      9.16,
+      -79.744
+     ]
+    },
+    "Ernie": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 103,
+     "first": "1996-04-20 04:00",
+     "last": "1996-11-17 17:00",
+     "days_with_fixes": 19,
+     "span_days": 211.5,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 7,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.149,
+      -79.756,
+      9.154,
+      -79.751
+     ]
+    },
+    "Griz": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 237,
+     "first": "1995-12-02 05:00",
+     "last": "1996-11-27 05:00",
+     "days_with_fixes": 27,
+     "span_days": 361.0,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 10,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.149,
+      -79.755,
+      9.156,
+      -79.749
+     ]
+    },
+    "Luna": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 37,
+     "first": "1995-11-06 05:00",
+     "last": "1996-06-08 16:00",
+     "days_with_fixes": 29,
+     "span_days": 215.5,
+     "per_day": 1,
+     "gap_min": 1440.0,
+     "path_km": 3,
+     "bbox_diag_km": 0,
+     "bbox": [
+      9.154,
+      -79.749,
+      9.157,
+      -79.746
+     ]
+    },
+    "Mol": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 24,
+     "first": "1995-10-25 04:00",
+     "last": "1996-04-21 04:00",
+     "days_with_fixes": 23,
+     "span_days": 179.0,
+     "per_day": 1,
+     "gap_min": 4050.0,
+     "path_km": 2,
+     "bbox_diag_km": 0,
+     "bbox": [
+      9.159,
+      -79.746,
+      9.162,
+      -79.744
+     ]
+    },
+    "Orange": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 138,
+     "first": "1996-03-15 05:00",
+     "last": "1996-11-10 05:00",
+     "days_with_fixes": 17,
+     "span_days": 240.0,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 6,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.157,
+      -79.746,
+      9.163,
+      -79.741
+     ]
+    },
+    "Otis": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 247,
+     "first": "1996-03-19 05:00",
+     "last": "1996-11-10 05:00",
+     "days_with_fixes": 28,
+     "span_days": 236.0,
+     "per_day": 2,
+     "gap_min": 10.0,
+     "path_km": 8,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.149,
+      -79.756,
+      9.154,
+      -79.75
+     ]
+    },
+    "Patty": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 259,
+     "first": "1995-12-03 05:00",
+     "last": "1996-12-15 01:00",
+     "days_with_fixes": 26,
+     "span_days": 377.8,
+     "per_day": 3,
+     "gap_min": 10.0,
+     "path_km": 11,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.149,
+      -79.746,
+      9.156,
+      -79.739
+     ]
+    },
+    "Pokey": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 424,
+     "first": "1995-10-21 04:00",
+     "last": "1996-12-16 04:55",
+     "days_with_fixes": 87,
+     "span_days": 422.0,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 23,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.15,
+      -79.752,
+      9.16,
+      -79.745
+     ]
+    },
+    "Rob": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 21,
+     "first": "1996-03-23 05:00",
+     "last": "1996-11-26 05:00",
+     "days_with_fixes": 15,
+     "span_days": 248.0,
+     "per_day": 1,
+     "gap_min": 2880.0,
+     "path_km": 2,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.159,
+      -79.745,
+      9.163,
+      -79.741
+     ]
+    },
+    "Bear": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 418,
+     "first": "1995-10-27 04:00",
+     "last": "1996-12-12 04:51",
+     "days_with_fixes": 49,
+     "span_days": 412.0,
+     "per_day": 1,
+     "gap_min": 10.0,
+     "path_km": 19,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.154,
+      -79.753,
+      9.16,
+      -79.746
+     ]
+    },
+    "Maggie": {
+     "sci": "Potos flavus",
+     "sensor": "radio-transmitter",
+     "n": 326,
+     "first": "1996-06-03 16:00",
+     "last": "1996-12-11 17:00",
+     "days_with_fixes": 42,
+     "span_days": 191.0,
+     "per_day": 2,
+     "gap_min": 10.0,
+     "path_km": 18,
+     "bbox_diag_km": 1,
+     "bbox": [
+      9.153,
+      -79.751,
+      9.16,
+      -79.744
+     ]
+    }
+   }
+  }
+ },
+ "sloth": {
+  "hits": []
+ }
+}

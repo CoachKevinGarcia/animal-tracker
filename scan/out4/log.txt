@@ -1,111 +1,53 @@
-[    0s] phases ['round3'] budget min 40.0
-[    1s] fetch 200 16853 bytes 0.7 s https://api.datacite.org/dois?prefix=10.5441&query=jaguar&page%5Bsize%5D=40
-[    1s] datacite jaguar 3
-[   13s] fetch 200 73997 bytes 11.5 s https://api.datacite.org/dois?prefix=10.5441&query=elephant&page%5Bsize%5D=40
-[   13s] datacite elephant 14
-[   19s] fetch 200 72842 bytes 4.5 s https://api.datacite.org/dois?prefix=10.5441&query=baboon&page%5Bsize%5D=40
-[   19s] datacite baboon 17
-[   21s] fetch 200 34707 bytes 1.2 s https://api.datacite.org/dois?prefix=10.5441&query=monkey&page%5Bsize%5D=40
-[   21s] datacite monkey 8
-[   22s] fetch 200 159 bytes 0.5 s https://api.datacite.org/dois?prefix=10.5441&query=vervet&page%5Bsize%5D=40
-[   22s] datacite vervet 0
-[   28s] fetch 200 5654 bytes 4.8 s https://api.datacite.org/dois?prefix=10.5441&query=capuchin&page%5Bsize%5D=40
-[   28s] datacite capuchin 1
-[   31s] fetch 200 158 bytes 1.4 s https://api.datacite.org/dois?prefix=10.5441&query=lemur&page%5Bsize%5D=40
-[   31s] datacite lemur 0
-[   33s] fetch 200 162 bytes 1.2 s https://api.datacite.org/dois?prefix=10.5441&query=orangutan&page%5Bsize%5D=40
-[   33s] datacite orangutan 0
-[   38s] fetch 200 28578 bytes 4.3 s https://api.datacite.org/dois?prefix=10.5441&query=hornbill&page%5Bsize%5D=40
-[   38s] datacite hornbill 6
-[   42s] fetch 200 29252 bytes 3.1 s https://api.datacite.org/dois?prefix=10.5441&query=toucan&page%5Bsize%5D=40
-[   42s] datacite toucan 6
-[   50s] fetch 200 16804 bytes 7.1 s https://api.datacite.org/dois?prefix=10.5441&query=macaw&page%5Bsize%5D=40
-[   50s] datacite macaw 3
-[   58s] fetch 200 16805 bytes 7.1 s https://api.datacite.org/dois?prefix=10.5441&query=parrot&page%5Bsize%5D=40
-[   58s] datacite parrot 3
-[   63s] fetch 200 161 bytes 3.4 s https://api.datacite.org/dois?prefix=10.5441&query=cockatoo&page%5Bsize%5D=40
-[   63s] datacite cockatoo 0
-[   68s] fetch 200 201959 bytes 4.2 s https://api.datacite.org/dois?prefix=10.5441&query=stork&page%5Bsize%5D=40
-[   68s] datacite stork 40
-[   70s] fetch 200 80747 bytes 0.8 s https://api.datacite.org/dois?prefix=10.5441&query=crane&page%5Bsize%5D=40
-[   70s] datacite crane 18
-[   71s] fetch 200 161 bytes 0.5 s https://api.datacite.org/dois?prefix=10.5441&query=flamingo&page%5Bsize%5D=40
-[   71s] datacite flamingo 0
-[   73s] fetch 200 40574 bytes 0.6 s https://api.datacite.org/dois?prefix=10.5441&query=swan&page%5Bsize%5D=40
-[   73s] datacite swan 9
-[   76s] fetch 200 158 bytes 2.0 s https://api.datacite.org/dois?prefix=10.5441&query=sloth&page%5Bsize%5D=40
-[   76s] datacite sloth 0
-[   78s] fetch 200 160 bytes 1.4 s https://api.datacite.org/dois?prefix=10.5441&query=giraffe&page%5Bsize%5D=40
-[   78s] datacite giraffe 0
-[   81s] fetch 200 89375 bytes 1.5 s https://api.datacite.org/dois?prefix=10.5441&query=wolf&page%5Bsize%5D=40
-[   81s] datacite wolf 16
-[   83s] fetch 200 56213 bytes 0.7 s https://api.datacite.org/dois?prefix=10.5441&query=eagle&page%5Bsize%5D=40
-[   83s] datacite eagle 16
-[   85s] fetch 200 60638 bytes 1.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=jaguar
-[   86s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/8fed4a87-14d3-4f9d-b630-e1d406b15c68/bundles
-[   86s] fetch 200 6316 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/2dc15092-74ac-44f1-8fc4-12a793368825/bitstreams?size=40
-[   87s] fetch 200 305 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/b4135676-2c8d-4627-ab3c-b1178d028b70/bundles
-[   89s] fetch 200 3349 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/de1cccab-7744-4014-9f15-504740aa31a2/bundles
-[   89s] fetch 200 7889 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/025c69fc-c9bf-470f-9048-b575d35c4db4/bitstreams?size=40
-[   91s] fetch 200 91400 bytes 0.9 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=elephant%20Etosha
-[   92s] fetch 200 3345 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/f30fb6d4-803f-4b45-8313-716c3b21e087/bundles
-[   92s] fetch 200 7285 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/d2784668-7a00-496d-8ffe-acda3e7ad347/bitstreams?size=40
-[   93s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/48c93576-7b84-48f8-bdf5-4e5d4ee139b3/bundles
-[   94s] fetch 200 7909 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/eddd464c-64ee-4b9c-be71-e22170c6d73e/bitstreams?size=40
-[   95s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/3909516a-0178-4eec-869b-fd52522826e4/bundles
-[   96s] fetch 200 8249 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/dd584b42-c26a-48da-8d04-0da07d6c452f/bitstreams?size=40
-[   98s] fetch 200 100355 bytes 0.9 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=baboon
-[   98s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/5f9fad19-3079-47c7-9b2d-151fd3d79d3b/bundles
-[   98s] fetch 200 7292 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/1dc12a8a-eb49-40bb-ba9f-bd7ad5939ace/bitstreams?size=40
-[  100s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/b1e834a9-be3b-4604-9bda-346de4e7c257/bundles
-[  100s] fetch 200 6246 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/45bbd089-cfd1-4abd-85ef-c4edb4d64c1c/bitstreams?size=40
-[  102s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/82dd820c-de69-49b7-a792-c418c73153bf/bundles
-[  102s] fetch 200 19596 bytes 0.6 s https://datarepository.movebank.org/server/api/core/bundles/c62cff49-4de0-4478-bf4f-438380a6b05e/bitstreams?size=40
-[  104s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/75be45df-a641-483f-8f08-beb1975a9937/bundles
-[  104s] fetch 200 6167 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/22590483-641f-40b3-81e7-8dad6ac0af00/bitstreams?size=40
-[  105s] fetch 200 305 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/3fb94a4a-9b7d-4310-a9a5-b05fff1ab431/bundles
-[  107s] fetch 200 72469 bytes 0.8 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=hornbill
-[  108s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/35a868e5-72ba-4082-bbf3-7426c490e829/bundles
-[  108s] fetch 200 5991 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/4beb686e-cfec-4f69-8e45-6e668c6903f4/bitstreams?size=40
-[  109s] fetch 200 2330 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/a41015db-4632-46dc-abed-277b16daf97b/bundles
-[  110s] fetch 200 5993 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/4a9e0da6-bce0-4a80-8f25-aad3264e8c45/bitstreams?size=40
-[  111s] fetch 200 305 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/0dc97220-206f-474c-9e24-19787d9cb67c/bundles
-[  113s] fetch 200 305 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/cd93fe22-d362-4217-affb-8e000a320446/bundles
-[  114s] fetch 200 305 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/f28f53e1-9116-473a-9e75-5d5fb666d457/bundles
-[  116s] fetch 200 26451 bytes 0.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=vervet
-[  116s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/5f9fad19-3079-47c7-9b2d-151fd3d79d3b/bundles
-[  116s] fetch 200 7292 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/1dc12a8a-eb49-40bb-ba9f-bd7ad5939ace/bitstreams?size=40
-[  118s] fetch 200 32414 bytes 0.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=white%20stork%20Bavaria
-[  118s] fetch 200 3345 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/69cc5470-40cd-4fcd-8e65-4cf88801da0f/bundles
-[  119s] fetch 200 14263 bytes 0.5 s https://datarepository.movebank.org/server/api/core/bundles/1b80eac8-80d9-4907-bc9d-31437b1b845f/bitstreams?size=40
-[  121s] fetch 200 162380 bytes 1.3 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=8&query=black-necked%20crane
-[  122s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/5672a811-db2a-472f-bc42-35dd41ee5ea9/bundles
-[  122s] fetch 200 7185 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/4205d6c1-5d48-45fe-8987-16be0d8e9e8c/bitstreams?size=40
-[  123s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/1e31df42-edfa-4225-b923-d8b0de83ab20/bundles
-[  124s] fetch 200 5377 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/cb3c26f7-c780-4295-9fd9-31cc6da54db2/bitstreams?size=40
-[  125s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/26c82518-d17c-470c-8c9a-557d1b7fbe61/bundles
-[  126s] fetch 200 5407 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/de3b7798-c561-4506-891f-b7bc75aef342/bitstreams?size=40
-[  127s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/346009bb-5f5f-4363-890b-2e5119f78ed0/bundles
-[  127s] fetch 200 5413 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/01d77ae6-776c-4581-8863-39f0b1085a1b/bitstreams?size=40
-[  129s] fetch 200 1321 bytes 0.4 s https://datarepository.movebank.org/server/api/core/items/a19440b7-58a0-488a-a345-97f8d7afef87/bundles
-[  129s] fetch 200 5316 bytes 0.4 s https://datarepository.movebank.org/server/api/core/bundles/6f7467e9-93d0-4ba9-8e98-f9d4e0ca7a01/bitstreams?size=40
-[  131s] fetch 200 753 bytes 0.5 s https://datarepository.movebank.org/handle/10255/move.3331
-[  131s] fetch failed <HTTPError 404: 'Not Found'> https://doi.org/10.5441/001/1.v1cs4nn0_3
-[  133s] individuals 21231406 ok 6568 bytes 1.3 s
-[  133s] sw germany storks listed 94
-[  194s] storks all latest 0 ok 2121 bytes 55.0 s
-[  241s] storks all latest 8 ok 2420 bytes 41.4 s
-[  309s] storks all latest 16 ok 2412 bytes 61.9 s
-[  354s] storks all latest 24 ok 2122 bytes 38.6 s
-[  419s] storks all latest 32 ok 2426 bytes 59.9 s
-[  458s] storks all latest 40 failed <HTTPError 500: ''> 32.3 s
-[  547s] storks all latest 40 ok 2415 bytes 59.0 s
-[  601s] storks all latest 48 ok 2421 bytes 48.2 s
-[  673s] storks all latest 56 ok 2412 bytes 65.7 s
-[  727s] storks all latest 64 ok 2420 bytes 47.9 s
-[  787s] storks all latest 72 ok 2429 bytes 54.5 s
-[  834s] storks all latest 80 ok 2426 bytes 40.6 s
-[  885s] storks all latest 88 ok 1814 bytes 45.6 s
-[  885s] storks fresh in 10 days: ['Louis / DER AU050 (eobs 3264)']
-[  892s] baboons individuals not json: 0 bytes: 
-[  892s] baboons on the open feed: None
+[    0s] phases ['round4'] budget min 40.0
+[    1s] fetch 200 60638 bytes 1.4 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=jaguar
+[    2s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/8fed4a87-14d3-4f9d-b630-e1d406b15c68/bundles
+[    2s] fetch 200 6316 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/2dc15092-74ac-44f1-8fc4-12a793368825/bitstreams?size=40
+[    3s] downloaded Movement ecology of the jaguar in the largest floodplain of  8538558 bytes 1 s
+[    4s] animals in Movement ecology of the jaguar in the largest floo 13
+[    5s] fetch 200 91400 bytes 0.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=elephant%20Etosha
+[    5s] fetch 200 3345 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/f30fb6d4-803f-4b45-8313-716c3b21e087/bundles
+[    5s] fetch 200 7285 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/d2784668-7a00-496d-8ffe-acda3e7ad347/bitstreams?size=40
+[    8s] downloaded African elephants in Etosha National Park (data from Tsalyuk 43018855 bytes 2 s
+[   57s] animals in African elephants in Etosha National Park (data fr 15
+[   57s] fetch 200 27305 bytes 0.5 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=baboon%20Laikipia
+[   58s] fetch 200 1321 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/5f9fad19-3079-47c7-9b2d-151fd3d79d3b/bundles
+[   58s] fetch 200 7292 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/1dc12a8a-eb49-40bb-ba9f-bd7ad5939ace/bitstreams?size=40
+[   60s] downloaded Leopards vervets and baboons in Laikipia Kenya_part-gps.csv 36832578 bytes 2 s
+[   63s] animals in Leopards vervets and baboons in Laikipia Kenya_par 6
+[   63s] fetch 200 72469 bytes 0.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=hornbill
+[   64s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/35a868e5-72ba-4082-bbf3-7426c490e829/bundles
+[   64s] fetch 200 5991 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/4beb686e-cfec-4f69-8e45-6e668c6903f4/bitstreams?size=40
+[   65s] downloaded Hornbill telemetry in northeast India.csv 2904807 bytes 1 s
+[   65s] animals in Hornbill telemetry in northeast India.csv 6
+[   66s] fetch 200 40171 bytes 0.5 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=macaw
+[   66s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/1ae1fe9b-e1ae-445b-8b80-3b906fe5211b/bundles
+[   67s] fetch 200 6245 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/d151ce17-ea60-4c7e-9cbf-b1e6e320b36b/bitstreams?size=40
+[   67s] downloaded Satellite telemetry of Blue-throated Macaws in Barba Azul Na 56515 bytes 0 s
+[   67s] animals in Satellite telemetry of Blue-throated Macaws in Bar 3
+[   68s] fetch 200 64497 bytes 0.6 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=toucan
+[   68s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/d6f4da13-b1fb-4333-b2f0-8e9bcaf2d8b3/bundles
+[   68s] fetch 200 8303 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/d9da5a0a-0e03-4dae-9050-d22ef2b047ac/bitstreams?size=40
+[   69s] downloaded Toucan movement and seed dispersal, Gamboa, Panama (data fro 687151 bytes 1 s
+[   69s] animals in Toucan movement and seed dispersal, Gamboa, Panama 9
+[   69s] fetch 200 2977 bytes 0.3 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=chacma%20baboon%20Walton
+[   69s] no match for chacma baboon Walton
+[   70s] fetch 200 28792 bytes 0.5 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=whooper%20swan%20Latvia
+[   70s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/c9122aaa-745a-41a5-aa98-25ccc9964f52/bundles
+[   71s] fetch 200 7833 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/f56e328c-3d16-4f70-89ba-cbe9a3e5f0bb/bitstreams?size=40
+[   72s] downloaded Whooper swans in Latvia 2016-gps.csv 5766601 bytes 1 s
+[   72s] animals in Whooper swans in Latvia 2016-gps.csv 11
+[   73s] fetch 200 2833 bytes 0.3 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=cockatoo
+[   73s] no match for cockatoo
+[   73s] fetch 200 2806 bytes 0.3 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=lemur
+[   73s] no match for lemur
+[   73s] fetch 200 41720 bytes 0.5 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=capuchin
+[   73s] no match for capuchin
+[   74s] fetch 200 41996 bytes 0.5 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=spider%20monkey
+[   74s] no match for spider monkey
+[   75s] fetch 200 104082 bytes 0.8 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=kinkajou
+[   75s] fetch 200 2330 bytes 0.3 s https://datarepository.movebank.org/server/api/core/items/9fa86981-aeeb-41a3-baeb-43deacf96f3f/bundles
+[   75s] fetch 200 6037 bytes 0.3 s https://datarepository.movebank.org/server/api/core/bundles/cfd0bc6f-f06b-4956-a827-a4bb08231066/bitstreams?size=40
+[   76s] downloaded Kinkajous on Pipeline Road, Panama (1995-1996).csv 523139 bytes 1 s
+[   76s] animals in Kinkajous on Pipeline Road, Panama (1995-1996).csv 13
+[   77s] fetch 200 2806 bytes 0.3 s https://datarepository.movebank.org/server/api/discover/search/objects?dsoType=item&size=6&query=sloth
+[   77s] no match for sloth
