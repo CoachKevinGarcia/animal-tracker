@@ -1,0 +1,2761 @@
+{
+ "datacite": {
+  "jaguar": [
+   {
+    "doi": "10.5441/001/1.3c4fv0m4",
+    "title": "Data from: Jaguar movement database—a GPS-based movement dataset of an apex predator in the Neotropics",
+    "year": 2021,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1364",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.3c4fv0m4/2",
+    "title": "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1366",
+    "version_of": [
+     "10.5441/001/1.3c4fv0m4"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3c4fv0m4/1",
+    "title": "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1365",
+    "version_of": [
+     "10.5441/001/1.3c4fv0m4"
+    ]
+   }
+  ],
+  "elephant": [
+   {
+    "doi": "10.5441/001/1.f321pf80/1",
+    "title": "Elliptical Time-Density Model (Wall et al. 2014) African Elephant Dataset (Source-Save the Elephants)",
+    "year": 2014,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.373",
+    "version_of": [
+     "10.5441/001/1.f321pf80"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hm5nk220",
+    "title": "Data from: Suite of simple metrics reveals common movement syndromes across vertebrate taxa",
+    "year": 2017,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.670",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.3nj3qj45_2",
+    "title": "Data from: Study \"African elephants in Etosha National Park (data from Tsalyuk et al. 2018)\"",
+    "year": 2025,
+    "rights": [
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3432",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.f321pf80",
+    "title": "Data from: Elliptical Time-Density model to estimate wildlife utilization distributions",
+    "year": 2014,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.372",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.403h24q5",
+    "title": "Data from: Fine-scale tracking of ambient temperature and movement reveals shuttling behavior of elephants to water",
+    "year": 2019,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.980",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.3nj3qj45",
+    "title": "Data from: Temporal variation in resource selection of African elephants follows long term variability in resource availability",
+    "year": 2018,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.811",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.3nj3qj45/2",
+    "title": "African elephants in Etosha National Park (data from Tsalyuk et al. 2018)-reference-data",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.813",
+    "version_of": [
+     "10.5441/001/1.3nj3qj45"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3nj3qj45/1",
+    "title": "African elephants in Etosha National Park (data from Tsalyuk et al. 2018)",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.812",
+    "version_of": [
+     "10.5441/001/1.3nj3qj45"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.f321pf80/2",
+    "title": "Elliptical Time-Density Model (Wall et al. 2014) African Elephant Dataset (Source-Save the Elephants)-reference-data",
+    "year": 2014,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.374",
+    "version_of": [
+     "10.5441/001/1.f321pf80"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hm5nk220/3",
+    "title": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-reference-data",
+    "year": 2017,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.676",
+    "version_of": [
+     "10.5441/001/1.hm5nk220"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hm5nk220/2",
+    "title": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-gps",
+    "year": 2017,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.672",
+    "version_of": [
+     "10.5441/001/1.hm5nk220"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hm5nk220/1",
+    "title": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-argos",
+    "year": 2017,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.671",
+    "version_of": [
+     "10.5441/001/1.hm5nk220"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.403h24q5/1",
+    "title": "ThermochronTracking Elephants Kruger 2007",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.981",
+    "version_of": [
+     "10.5441/001/1.403h24q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.403h24q5/2",
+    "title": "ThermochronTracking Elephants Kruger 2007-reference-data",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.982",
+    "version_of": [
+     "10.5441/001/1.403h24q5"
+    ]
+   }
+  ],
+  "baboon": [
+   {
+    "doi": "10.5441/001/1.625",
+    "title": "Data from: Study \"Leopards, vervets, and baboons in Laikipia, Kenya\" [baboons]",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3331",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.kn0816jn",
+    "title": "Data from: Shared decision-making drives collective movement in wild baboons",
+    "year": 2015,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.405",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5",
+    "title": "Data from: Study \"Collective movement in wild baboons\"",
+    "year": 2021,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1221",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.t2212r18",
+    "title": "Data from: Direction matching for sparse movement datasets: determining interaction rules in social groups",
+    "year": 2017,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.560",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.kn0816jn/3",
+    "title": "Collective movement in wild baboons (data from Strandburg-Peshkin et al. 2015)-reference-data",
+    "year": 2015,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.468",
+    "version_of": [
+     "10.5441/001/1.kn0816jn"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.kn0816jn/1",
+    "title": "Collective movement in wild baboons (data from Strandburg-Peshkin et al. 2015).csv",
+    "year": 2015,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.406",
+    "version_of": [
+     "10.5441/001/1.kn0816jn"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/9",
+    "title": "Collective movement in wild baboons-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1361",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/8",
+    "title": "Collective movement in wild baboons-acc-4of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1360",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/7",
+    "title": "Collective movement in wild baboons-acc-3of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1359",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/6",
+    "title": "Collective movement in wild baboons-acc-2of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1358",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/5",
+    "title": "Collective movement in wild baboons-acc-1of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1357",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/4",
+    "title": "Collective movement in wild baboons-gps-4of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1225",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/3",
+    "title": "Collective movement in wild baboons-gps-3of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1224",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/2",
+    "title": "Collective movement in wild baboons-gps-2of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1223",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.3q2131q5/1",
+    "title": "Collective movement in wild baboons-gps-1of4.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1222",
+    "version_of": [
+     "10.5441/001/1.3q2131q5"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.t2212r18/2",
+    "title": "Baboon group movement, South Africa (data from Bonnell et al. 2016)-reference-data",
+    "year": 2017,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.562",
+    "version_of": [
+     "10.5441/001/1.t2212r18"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.t2212r18/1",
+    "title": "Baboon group movement, South Africa (data from Bonnell et al. 2016)",
+    "year": 2017,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.561",
+    "version_of": [
+     "10.5441/001/1.t2212r18"
+    ]
+   }
+  ],
+  "monkey": [
+   {
+    "doi": "10.5441/001/1.k5v5539n",
+    "title": "Data from: Monthly variations in feeding and activity patterns of the mangabey, Cercocebus albigena (Lydekker)",
+    "year": 2016,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.523",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.295",
+    "title": "Data from: Multi-scale movement syndromes for comparative analyses of animal movement patterns",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1664",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/6",
+    "title": "mangabey-plants",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.529",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/1",
+    "title": "Mangabey monkeys in Uganda (data from Waser 1975)",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.524",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/4",
+    "title": "mangabey-individual-data-original",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.527",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/2",
+    "title": "Mangabey monkeys in Uganda (data from Waser 1975)-reference-data",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.525",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/3",
+    "title": "mangabey-group-data-original",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.526",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k5v5539n/5",
+    "title": "mangabey-notes",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.528",
+    "version_of": [
+     "10.5441/001/1.k5v5539n"
+    ]
+   }
+  ],
+  "vervet": [],
+  "capuchin": [
+   {
+    "doi": "10.5441/001/1.295",
+    "title": "Data from: Multi-scale movement syndromes for comparative analyses of animal movement patterns",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1664",
+    "version_of": []
+   }
+  ],
+  "lemur": [],
+  "orangutan": [],
+  "hornbill": [
+   {
+    "doi": "10.5441/001/1.cp97k9j1",
+    "title": "Data from: Hierarchical multi-grain models improve descriptions of species’ environmental associations, distribution, and abundance",
+    "year": 2020,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1052",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.cp97k9j1/2",
+    "title": "Von der Decken's hornbill (Jetz Kenya)-reference-data",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1054",
+    "version_of": [
+     "10.5441/001/1.cp97k9j1"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.cp97k9j1/1",
+    "title": "Von der Decken's hornbill (Jetz Kenya)",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1053",
+    "version_of": [
+     "10.5441/001/1.cp97k9j1"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.14sm8k1d",
+    "title": "Data from: How far do Asian forest hornbills disperse seeds?",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.990",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.14sm8k1d/2",
+    "title": "Hornbill telemetry in northeast India-reference-data",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.992",
+    "version_of": [
+     "10.5441/001/1.14sm8k1d"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.14sm8k1d/1",
+    "title": "Hornbill telemetry in northeast India",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.991",
+    "version_of": [
+     "10.5441/001/1.14sm8k1d"
+    ]
+   }
+  ],
+  "toucan": [
+   {
+    "doi": "10.5441/001/1.f32gn841",
+    "title": "Data from: The effect of feeding time on dispersal of Virola seeds by toucans determined from GPS tracking and accelerometers",
+    "year": 2016,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.506",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.f32gn841/1",
+    "title": "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-acc.csv",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.507",
+    "version_of": [
+     "10.5441/001/1.f32gn841"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.f32gn841/2",
+    "title": "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-gps",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.508",
+    "version_of": [
+     "10.5441/001/1.f32gn841"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.f32gn841/3",
+    "title": "Toucan movement and seed dispersal, Gamboa, Panama (data from Kays et al. 2011)-reference-data",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.509",
+    "version_of": [
+     "10.5441/001/1.f32gn841"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.62r58302/2",
+    "title": "Toucan-metadata",
+    "year": 2012,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.274",
+    "version_of": [
+     "10.5441/001/1.62r58302"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.62r58302/1",
+    "title": "Toucan",
+    "year": 2012,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.273",
+    "version_of": [
+     "10.5441/001/1.62r58302"
+    ]
+   }
+  ],
+  "macaw": [
+   {
+    "doi": "10.5441/001/1.5nd951n8/2",
+    "title": "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1378",
+    "version_of": [
+     "10.5441/001/1.5nd951n8"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5nd951n8/1",
+    "title": "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1377",
+    "version_of": [
+     "10.5441/001/1.5nd951n8"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5nd951n8",
+    "title": "Data from: Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve (Beni, Bolivia) reveals likely breeding areas",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1376",
+    "version_of": []
+   }
+  ],
+  "parrot": [
+   {
+    "doi": "10.5441/001/1.5nd951n8/2",
+    "title": "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1378",
+    "version_of": [
+     "10.5441/001/1.5nd951n8"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5nd951n8/1",
+    "title": "Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve Bolivia",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1377",
+    "version_of": [
+     "10.5441/001/1.5nd951n8"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5nd951n8",
+    "title": "Data from: Satellite telemetry of Blue-throated Macaws in Barba Azul Nature Reserve (Beni, Bolivia) reveals likely breeding areas",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1376",
+    "version_of": []
+   }
+  ],
+  "cockatoo": [],
+  "stork": [
+   {
+    "doi": "10.5441/001/1.v1cs4nn0_2",
+    "title": "Data from: Study \"LifeTrack White Stork Bavaria\" (2014-2023)",
+    "year": 2024,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1686",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.bj96m274",
+    "title": "Data from: Wind estimation based on thermal soaring of birds",
+    "year": 2017,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.602",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.r0h6725k",
+    "title": "Data from: Study \"Wood stork (Mycteria americana) Southeastern US 2004–2019\"",
+    "year": 2021,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1320",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.71r7pp6q_2",
+    "title": "Data from: Study \"LifeTrack White Stork Vorarlberg\" (2016-2023)",
+    "year": 2024,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1684",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.c42j3js7_2",
+    "title": "Data from: Study \"LifeTrack White Stork Oberschwaben\" (2014-2023)",
+    "year": 2024,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1683",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.4192t2j4_2",
+    "title": "Data from: Study \"LifeTrack White Stork Rheinland-Pfalz\" (2015-2023)",
+    "year": 2024,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1687",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.ck04mn78_2",
+    "title": "Data from: Study \"LifeTrack White Stork SW Germany\" (2013-2023)",
+    "year": 2024,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1685",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.303",
+    "title": "Data from: Study \"NC Wood Stork Tracking\"",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1676",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.283",
+    "title": "Data from: Fitness, behavioral, and energetic trade-offs of different migratory strategies in a partially migratory species",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1641",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.rj21g1p1",
+    "title": "Data from: Individual environmental niches in mobile organisms",
+    "year": 2021,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1253",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.271",
+    "title": "Data from: The price of being late: short- and long-term consequences of a delayed migration timing [control birds]",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1627",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.276",
+    "title": "Data from: The price of being late: short- and long-term consequences of a delayed migration timing [delayed birds]",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1632",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.78152p3q",
+    "title": "Data from: Costs of migratory decisions: a comparison across eight white stork populations",
+    "year": 2015,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.417",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.1j802v05",
+    "title": "Data from: Satellite telemetry tracks flyways of Asian Openbill storks in relation to H5N1 avian influenza spread and ecological change",
+    "year": 2018,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.776",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.4v8q16qf",
+    "title": "Data from: Study \"LifeTrack White Stork Sicily\"",
+    "year": 2021,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1343",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.277",
+    "title": "Data from: The price of being late: short- and long-term consequences of a delayed migration timing [naturally-timed birds]",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.1633",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.137cn005",
+    "title": "Data from: Timing is critical: consequences of asynchronous migration for the performance and destination of a long-distance migrant",
+    "year": 2023,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.258",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.v8d24552",
+    "title": "Data from: Early arrival at breeding grounds: causes, costs and a trade-off with overwintering latitude",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.791",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.c42j3js7",
+    "title": "Data from: Study \"LifeTrack White Stork Oberschwaben\" (2014-2019)",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.922",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.71r7pp6q",
+    "title": "Data from: Study \"LifeTrack White Stork Vorarlberg\" (2016-2019)",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.917",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.v1cs4nn0",
+    "title": "Data from: Study \"LifeTrack White Stork Bavaria\" (2014-2019)",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.902",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.k29d81dh/3",
+    "title": "MPIAB Argos white stork tracking (1991-2017)-reference-data",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.746",
+    "version_of": [
+     "10.5441/001/1.k29d81dh"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k29d81dh/2",
+    "title": "MPIAB Argos white stork tracking (1991-2017)-gps",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.745",
+    "version_of": [
+     "10.5441/001/1.k29d81dh"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k29d81dh/1",
+    "title": "MPIAB Argos white stork tracking (1991-2017)-argos",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.744",
+    "version_of": [
+     "10.5441/001/1.k29d81dh"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.k29d81dh",
+    "title": "Data from: Study \"MPIAB Argos white stork tracking (1991-2017)\"",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.743",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/3",
+    "title": "LifeTrack White Stork Kosova-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1342",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/2",
+    "title": "LifeTrack White Stork Kosova-acceleration.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1341",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/1",
+    "title": "LifeTrack White Stork Kosova-gps",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1340",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k",
+    "title": "Data from: Study \"LifeTrack White Stork Kosova\"",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1339",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.4v8q16qf/3",
+    "title": "LifeTrack White Stork Sicily-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1346",
+    "version_of": [
+     "10.5441/001/1.4v8q16qf"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.4v8q16qf/2",
+    "title": "LifeTrack White Stork Sicily-acceleration",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1345",
+    "version_of": [
+     "10.5441/001/1.4v8q16qf"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.4v8q16qf/1",
+    "title": "LifeTrack White Stork Sicily-gps",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1344",
+    "version_of": [
+     "10.5441/001/1.4v8q16qf"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.r0h6725k/2",
+    "title": "Wood stork (Mycteria americana) Southeastern US 2004-2019-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1322",
+    "version_of": [
+     "10.5441/001/1.r0h6725k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.r0h6725k/1",
+    "title": "Wood stork (Mycteria americana) Southeastern US 2004-2019",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1321",
+    "version_of": [
+     "10.5441/001/1.r0h6725k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.rj21g1p1/1",
+    "title": "HUJ MPIAB White Stork E-Obs (subset for Carlson et al. 2021)",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1254",
+    "version_of": [
+     "10.5441/001/1.rj21g1p1"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.rj21g1p1/2",
+    "title": "HUJ MPIAB White Stork E-Obs (subset for Carlson et al. 2021)-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1255",
+    "version_of": [
+     "10.5441/001/1.rj21g1p1"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hn1bd23k/1",
+    "title": "Fall migrations of juvenile vs. adult white storks (data from Rotics et al. 2016)-gps.csv",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.531",
+    "version_of": [
+     "10.5441/001/1.hn1bd23k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hn1bd23k/4",
+    "title": "Fall migrations of juvenile vs. adult white storks (data from Rotics et al. 2016)-acceleration-3of4.csv",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.542",
+    "version_of": [
+     "10.5441/001/1.hn1bd23k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hn1bd23k/3",
+    "title": "Fall migrations of juvenile vs. adult white storks (data from Rotics et al. 2016)-acceleration-2of4.csv",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.533",
+    "version_of": [
+     "10.5441/001/1.hn1bd23k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.hn1bd23k/2",
+    "title": "Fall migrations of juvenile vs. adult white storks (data from Rotics et al. 2016)-acceleration-1of4.csv",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.532",
+    "version_of": [
+     "10.5441/001/1.hn1bd23k"
+    ]
+   }
+  ],
+  "crane": [
+   {
+    "doi": "10.5441/001/1.650",
+    "title": "Data from: Study \"Sandhill Cranes; Minnesota, USA\"",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3434",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.599",
+    "title": "Data from: Study \"LifeTrack Mongolia Demoiselle cranes\"",
+    "year": 2024,
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3263",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.600",
+    "title": "Data from: Study \"White-naped crane Mongolia WSCC\"",
+    "year": 2024,
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3264",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.598",
+    "title": "Data from: Study \"1000 Cranes. Mongolia.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3262",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.601",
+    "title": "Data from: Study \"Black-necked crane Bhutan (UWICE-MPIAB)\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3265",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.604",
+    "title": "Data from: Study \"Common Crane Lithuania GPS, 2015-2016\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3268",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.597",
+    "title": "Data from: Study \"GPS telemetry of Common Cranes, Sweden\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3261",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.596",
+    "title": "Data from: Study \"1000 Cranes. Russia. Altai.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3260",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.595",
+    "title": "Data from: Study \"1000 Cranes. Russia. Volga-Ural Interfluve.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3259",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.594",
+    "title": "Data from: Study \"1000 Cranes. Russia. Taman. Azov.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3258",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.593",
+    "title": "Data from: Study \"1000 Cranes. Russia. Common Crane.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3257",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.590",
+    "title": "Data from: Study \"1000 Cranes. Ukraine.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3254",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.592",
+    "title": "Data from: Study \"1000 Cranes. Russia. Transbaikalia.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3256",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.591",
+    "title": "Data from: Study \"1000 Cranes. Southern Kazakhstan.\"",
+    "year": 2024,
+    "rights": [
+     "Attribution 4.0 International",
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3255",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.t23vm852",
+    "title": "Data from: Ontogenetic shifts from social to experiential learning drive avian migration timing",
+    "year": 2022,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1379",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.t23vm852/3",
+    "title": "Eastern Whooping Crane Population Migration Timing-reference-data",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1382",
+    "version_of": [
+     "10.5441/001/1.t23vm852"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.t23vm852/2",
+    "title": "Eastern Whooping Crane Population Migration Timing-gps",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1381",
+    "version_of": [
+     "10.5441/001/1.t23vm852"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.t23vm852/1",
+    "title": "Eastern Whooping Crane Population Migration Timing-argos",
+    "year": 2022,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1380",
+    "version_of": [
+     "10.5441/001/1.t23vm852"
+    ]
+   }
+  ],
+  "flamingo": [],
+  "swan": [
+   {
+    "doi": "10.5441/001/1.f89984gn",
+    "title": "Data from: Moulting sites of Latvian whooper swan Cygnus cygnus cygnets fitted with GPS-GSM transmitters",
+    "year": 2019,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1022",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.8ms7mm80",
+    "title": "Data from: Less is more: on-board lossy compression of accelerometer data increases biologging capacity",
+    "year": 2020,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1017",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.f89984gn/3",
+    "title": "Whooper swans in Latvia 2016-reference-data",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1025",
+    "version_of": [
+     "10.5441/001/1.f89984gn"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.f89984gn/2",
+    "title": "Whooper swans in Latvia 2016-gps",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1024",
+    "version_of": [
+     "10.5441/001/1.f89984gn"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.f89984gn/1",
+    "title": "Whooper swans in Latvia 2016-acc",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1023",
+    "version_of": [
+     "10.5441/001/1.f89984gn"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.8ms7mm80/3",
+    "title": "Biotelemetry of Bewick's swans-gps",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1020",
+    "version_of": [
+     "10.5441/001/1.8ms7mm80"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.8ms7mm80/4",
+    "title": "Biotelemetry of Bewick's swans-reference-data",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1021",
+    "version_of": [
+     "10.5441/001/1.8ms7mm80"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.8ms7mm80/2",
+    "title": "Biotelemetry of Bewick's swans-accessory",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1019",
+    "version_of": [
+     "10.5441/001/1.8ms7mm80"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.8ms7mm80/1",
+    "title": "Biotelemetry of Bewick's swans-acceleration",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1018",
+    "version_of": [
+     "10.5441/001/1.8ms7mm80"
+    ]
+   }
+  ],
+  "sloth": [],
+  "giraffe": [],
+  "wolf": [
+   {
+    "doi": "10.5441/001/1.717",
+    "title": "Data from: Study \"Wolves, Stahler, Yellowstone National Park\" [part]",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3646",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.662",
+    "title": "Data from: Study \"Hebblewhite Alberta-BC Wolves\"",
+    "year": 2025,
+    "rights": [
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3469",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.7vr1k987",
+    "title": "Data from: Wolf ecology and caribou-primary prey-wolf spatial relationships in low productivity peatland complexes in northeastern Alberta",
+    "year": 2019,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.948",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.5g4h5t6c",
+    "title": "Data from: Study \"Ya Ha Tinda elk project, Banff National Park, 2001-2020 (females)\"",
+    "year": 2020,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1129",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.p5bn656k",
+    "title": "Data from: Science update for the South Peace Northern Caribou (Rangifer tarandus caribou pop. 15) in British Columbia",
+    "year": 2019,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.955",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.p5bn656k/3",
+    "title": "Mountain caribou in British Columbia-reference-data",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.958",
+    "version_of": [
+     "10.5441/001/1.p5bn656k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.7vr1k987/2",
+    "title": "Latham Alberta Wolves-reference-data",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.950",
+    "version_of": [
+     "10.5441/001/1.7vr1k987"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.7vr1k987/1",
+    "title": "Latham Alberta Wolves",
+    "year": 2019,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.949",
+    "version_of": [
+     "10.5441/001/1.7vr1k987"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/3",
+    "title": "LifeTrack White Stork Kosova-reference-data",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1342",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/2",
+    "title": "LifeTrack White Stork Kosova-acceleration.csv",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1341",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k/1",
+    "title": "LifeTrack White Stork Kosova-gps",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1340",
+    "version_of": [
+     "10.5441/001/1.s367rd3k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s367rd3k",
+    "title": "Data from: Study \"LifeTrack White Stork Kosova\"",
+    "year": 2021,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1339",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.p5bn656k/2",
+    "title": null,
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.957",
+    "version_of": [
+     "10.5441/001/1.p5bn656k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.p5bn656k/1",
+    "title": null,
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.956",
+    "version_of": [
+     "10.5441/001/1.p5bn656k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5g4h5t6c/2",
+    "title": "Ya Ha Tinda elk project Banff National Park 2001-2020 (females)-reference-data",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1131",
+    "version_of": [
+     "10.5441/001/1.5g4h5t6c"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.5g4h5t6c/1",
+    "title": "Ya Ha Tinda elk project Banff National Park 2001-2020 (females)",
+    "year": 2020,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.1130",
+    "version_of": [
+     "10.5441/001/1.5g4h5t6c"
+    ]
+   }
+  ],
+  "eagle": [
+   {
+    "doi": "10.5441/001/1.693",
+    "title": "Data from: Study \"Golden Eagle Nevada\"",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3540",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.704",
+    "title": "Data from: Study \"Bald Eagle - Haliaeetus leucocephalus - Biodiversity Research Institute\" [part]",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3600",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.702",
+    "title": "Data from: Study \"Bald Eagle (Haliaeetus leucocephalus) in the Pacific Northwest\"",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Attribution Non Commercial 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3594",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.642",
+    "title": "Data from: Study \"LifeTrack Bald Eagle\"",
+    "year": 2026,
+    "rights": [
+     "Creative Commons Attribution 4.0 International"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3397",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.695",
+    "title": "Data from: Age-dependent response to anthropogenic habitat during migration of an endangered raptor",
+    "year": 2025,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://datarepository.movebank.org/handle/10255/move.3548",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.s65q50j0",
+    "title": "Data from: New York State bald eagle report 2010",
+    "year": 2018,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.817",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.95r77m9k",
+    "title": "Data from: Study \"HawkWatch International Golden Eagles\"",
+    "year": 2019,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.951",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.c6q8353q",
+    "title": "Data from: Multidimensional differentiation in foraging resource use during breeding of two sympatric raptors: space, habitat type, time and food",
+    "year": 2016,
+    "rights": [
+     "CC0 1.0 Universal",
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.483",
+    "version_of": []
+   },
+   {
+    "doi": "10.5441/001/1.s65q50j0/3",
+    "title": "NYSDEC Raptor Tracking-reference-data",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.820",
+    "version_of": [
+     "10.5441/001/1.s65q50j0"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s65q50j0/2",
+    "title": "NYSDEC Raptor Tracking-gps",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.819",
+    "version_of": [
+     "10.5441/001/1.s65q50j0"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.s65q50j0/1",
+    "title": "NYSDEC Raptor Tracking-argos",
+    "year": 2018,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.818",
+    "version_of": [
+     "10.5441/001/1.s65q50j0"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.c6q8353q/1",
+    "title": "Movements of long-legged buzzards and short-toed eagles",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.484",
+    "version_of": [
+     "10.5441/001/1.c6q8353q"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.c6q8353q/2",
+    "title": "Movements of long-legged buzzards and short-toed eagles-reference-data",
+    "year": 2016,
+    "rights": [
+     "Creative Commons Zero v1.0 Universal"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.485",
+    "version_of": [
+     "10.5441/001/1.c6q8353q"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.95r77m9k/2",
+    "title": null,
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.953",
+    "version_of": [
+     "10.5441/001/1.95r77m9k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.95r77m9k/3",
+    "title": null,
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.954",
+    "version_of": [
+     "10.5441/001/1.95r77m9k"
+    ]
+   },
+   {
+    "doi": "10.5441/001/1.95r77m9k/1",
+    "title": null,
+    "year": 2019,
+    "rights": [
+     "Creative Commons Universal Public Domain Dedication (CC0 1.0)"
+    ],
+    "sizes": [],
+    "url": "https://www.datarepository.movebank.org/handle/10255/move.952",
+    "version_of": [
+     "10.5441/001/1.95r77m9k"
+    ]
+   }
+  ]
+ },
+ "dspace": {
+  "jaguar": [
+   {
+    "uuid": "8fed4a87-14d3-4f9d-b630-e1d406b15c68",
+    "name": "Data from: Jaguar movement database—a GPS-based movement dataset of an apex predator in the Neotropics",
+    "handle": "10255/move.1364",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.1364"
+    ],
+    "files": [
+     {
+      "name": "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal-reference-data.csv",
+      "bytes": 2656,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/36c08be6-c879-4655-aebc-f9eafc4df17c/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 16573,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/b36b2921-e4f3-48c8-96f7-54a2e9a69eb8/content"
+     },
+     {
+      "name": "Movement ecology of the jaguar in the largest floodplain of the world the Brazilian Pantanal.csv",
+      "bytes": 8538558,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/6e6e50c2-5ca9-4092-af15-d3bf967dd8e5/content"
+     }
+    ]
+   },
+   {
+    "uuid": "b4135676-2c8d-4627-ab3c-b1178d028b70",
+    "name": "Jaguar",
+    "handle": "10255/move.159",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.159",
+     "180593"
+    ],
+    "files": []
+   },
+   {
+    "uuid": "de1cccab-7744-4014-9f15-504740aa31a2",
+    "name": "Data from: Ámbito de hogar y actividad circadiana del ocelote (Leopardus pardalis) en la Isla de Barro Colorado, Panamá",
+    "handle": "10255/move.1103",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.1103"
+    ],
+    "files": [
+     {
+      "name": "Ocelots on Barro Colorado Island Panama.csv",
+      "bytes": 463424,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/11d9ef50-0b4a-463b-9b3f-edd7ced33c65/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 11778,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/5b95bcaf-c19f-410a-8283-7a044416a029/content"
+     },
+     {
+      "name": "Ocelots on Barro Colorado Island Panama-reference-data.csv",
+      "bytes": 2117,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/ba1605c1-c74f-4a12-8c4c-826cd4305f59/content"
+     },
+     {
+      "name": "Moreno_et_al_2012_Mesoamericana.pdf",
+      "bytes": 439604,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/e8c1d68d-609d-4185-b0c6-9330704612bb/content"
+     }
+    ]
+   }
+  ],
+  "elephant Etosha": [
+   {
+    "uuid": "f30fb6d4-803f-4b45-8313-716c3b21e087",
+    "name": "Data from: Study \"African elephants in Etosha National Park (data from Tsalyuk et al. 2018)\"",
+    "handle": "10255/move.3432",
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "http://creativecommons.org/licenses/by-nc/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3432"
+    ],
+    "files": [
+     {
+      "name": "African elephants in Etosha National Park (data from Tsalyuk et al. 2018).csv.zip",
+      "bytes": 43018855,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/b0eb0919-9265-40c5-953c-770abc223e08/content"
+     },
+     {
+      "name": "African elephants in Etosha National Park (data from Tsalyuk et al. 2018)-reference-data.csv",
+      "bytes": 4719,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/a6b84691-a1e1-4cc5-a3d3-4bed21d6d670/content"
+     },
+     {
+      "name": "enp fence poly.zip",
+      "bytes": 7553,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/52dd67d4-5788-4f48-a85e-48f559be66bb/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 18131,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/98567d0d-83d5-4503-8280-2071208bd0b4/content"
+     }
+    ]
+   },
+   {
+    "uuid": "48c93576-7b84-48f8-bdf5-4e5d4ee139b3",
+    "name": "Data from: Resource-driven encounters among consumers and implications for the spread of infectious disease",
+    "handle": "10255/move.706",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.706"
+    ],
+    "files": [
+     {
+      "name": "carcassLocations.csv",
+      "bytes": 17342,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/3d82d563-d2f6-4b9c-b744-36d1850aea95/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 14000,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/c89c506b-3813-4c5a-a211-721967c8b6b0/content"
+     },
+     {
+      "name": "Black-backed jackal, Etosha National Park, Namibia.csv",
+      "bytes": 19835832,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/751e4679-3e89-45cb-9627-cbd812adfc85/content"
+     },
+     {
+      "name": "Black-backed jackal, Etosha National Park, Namibia-reference-data.csv",
+      "bytes": 4848,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/cf01d9c2-e9a4-4921-95c6-a12690ed1624/content"
+     }
+    ]
+   },
+   {
+    "uuid": "3909516a-0178-4eec-869b-fd52522826e4",
+    "name": "Data from: Suite of simple metrics reveals common movement syndromes across vertebrate taxa",
+    "handle": "10255/move.670",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.670"
+    ],
+    "files": [
+     {
+      "name": "README.txt",
+      "bytes": 15564,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/195b14ac-a32a-4e32-8be1-cee46df45642/content"
+     },
+     {
+      "name": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-gps.csv",
+      "bytes": 99199589,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/861ad504-667b-476d-832b-b5d7b7e03563/content"
+     },
+     {
+      "name": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-reference-data.csv",
+      "bytes": 18211,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/5e6bdc4a-a9be-4e33-bd47-52f66024e86f/content"
+     },
+     {
+      "name": "Movement syndromes across vertebrate taxa (data from Abrahms et al. 2017)-argos.csv",
+      "bytes": 20220071,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/f239a393-deba-4953-943e-ec9ac6a47a97/content"
+     }
+    ]
+   }
+  ],
+  "baboon": [
+   {
+    "uuid": "5f9fad19-3079-47c7-9b2d-151fd3d79d3b",
+    "name": "Data from: Study \"Leopards, vervets, and baboons in Laikipia, Kenya\" [baboons]",
+    "handle": "10255/move.3331",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3331"
+    ],
+    "files": [
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-acc.csv.zip",
+      "bytes": 489649730,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/6e4f68da-b276-4b4a-85b4-8bdf4b6bb298/content"
+     },
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-gps.csv",
+      "bytes": 36832578,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/a30e3fa2-d9e1-42b7-a710-42000ca5899a/content"
+     },
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-reference-data.csv",
+      "bytes": 4477,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/811a0229-dfa6-4905-afcb-83ae607b717a/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 29001,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/fa3a5786-c755-4ba8-9820-6625962b9f9f/content"
+     }
+    ]
+   },
+   {
+    "uuid": "b1e834a9-be3b-4604-9bda-346de4e7c257",
+    "name": "Data from: Shared decision-making drives collective movement in wild baboons",
+    "handle": "10255/move.405",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.405"
+    ],
+    "files": [
+     {
+      "name": "Collective movement in wild baboons (data from Strandburg-Peshkin et al. 2015)-reference-data.csv",
+      "bytes": 12136,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/73aaba30-6beb-4570-9391-19e008325bc7/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 9770,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/e0c4ec6a-dda1-40fd-9690-01b8d42675f1/content"
+     },
+     {
+      "name": "Collective movement in wild baboons (data from Strandburg-Peshkin et al. 2015).csv.zip",
+      "bytes": 80702799,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/67ae8dda-1ab2-4f32-8b4e-635c7c019fea/content"
+     }
+    ]
+   },
+   {
+    "uuid": "82dd820c-de69-49b7-a792-c418c73153bf",
+    "name": "Data from: Study \"Collective movement in wild baboons\"",
+    "handle": "10255/move.1221",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.1221"
+    ],
+    "files": [
+     {
+      "name": "Collective movement in wild baboons-acc-2of4.csv.zip",
+      "bytes": 391279821,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/2fa134ee-19b2-4c0f-b7a7-c2816717d839/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 24161,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/fc1550cd-8288-427b-8255-f49bd8df98d9/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-acc-1of4.csv.zip",
+      "bytes": 484821100,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/27cce701-481a-4ec5-8cfe-35f33dbfc7fa/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-reference-data.csv",
+      "bytes": 12222,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/7a97155c-f79c-44c2-9d33-008d5187e01c/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-gps-1of4.csv.zip",
+      "bytes": 176183224,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/e986a130-dc64-4a1c-8dfe-5ecaa83f82c3/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-acc-4of4.csv.zip",
+      "bytes": 458939091,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/e019c146-34fd-41c2-8669-86dfcae7f241/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-acc-3of4.csv.zip",
+      "bytes": 302213532,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/202e9612-1844-44ce-8225-33dbfac91dac/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-gps-2of4.csv.zip",
+      "bytes": 144500722,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/f414d3e0-610d-42fb-b811-c704991f0cbf/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-gps-4of4.csv.zip",
+      "bytes": 164209749,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/511bd990-9fc7-4e4b-88d0-e445b505f7f7/content"
+     },
+     {
+      "name": "Collective movement in wild baboons-gps-3of4.csv.zip",
+      "bytes": 109116168,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/845d5746-fd24-4dd8-b322-bb20e077d364/content"
+     }
+    ]
+   },
+   {
+    "uuid": "75be45df-a641-483f-8f08-beb1975a9937",
+    "name": "Data from: Direction matching for sparse movement datasets: determining interaction rules in social groups",
+    "handle": "10255/move.560",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.560"
+    ],
+    "files": [
+     {
+      "name": "Baboon group movement, South Africa (data from Bonnell et al. 2016)-reference-data.csv",
+      "bytes": 2306,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/590046f1-de8e-47f9-9e93-c4855d740aa6/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 8169,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/46d26920-b2ac-4e99-80d5-c20ed0201757/content"
+     },
+     {
+      "name": "Baboon group movement, South Africa (data from Bonnell et al. 2016).csv",
+      "bytes": 11024677,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/08b8b92b-db18-499e-8c79-3624d0e6c06b/content"
+     }
+    ]
+   },
+   {
+    "uuid": "3fb94a4a-9b7d-4310-a9a5-b05fff1ab431",
+    "name": "Olive Baboon",
+    "handle": "10255/move.76",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.76",
+     "944211"
+    ],
+    "files": []
+   }
+  ],
+  "hornbill": [
+   {
+    "uuid": "35a868e5-72ba-4082-bbf3-7426c490e829",
+    "name": "Data from: How far do Asian forest hornbills disperse seeds?",
+    "handle": "10255/move.990",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.990"
+    ],
+    "files": [
+     {
+      "name": "Hornbill telemetry in northeast India.csv",
+      "bytes": 2904807,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/f96bfcbc-efda-4982-ba0b-bba8587ac0dc/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 11092,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/7875f22b-54e8-4594-aeda-7b0815acffa2/content"
+     },
+     {
+      "name": "Hornbill telemetry in northeast India-reference-data.csv",
+      "bytes": 1469,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/670ca449-b4b4-442b-a254-cf8ee82be1ac/content"
+     }
+    ]
+   },
+   {
+    "uuid": "a41015db-4632-46dc-abed-277b16daf97b",
+    "name": "Data from: Hierarchical multi-grain models improve descriptions of species’ environmental associations, distribution, and abundance",
+    "handle": "10255/move.1052",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.1052"
+    ],
+    "files": [
+     {
+      "name": "Von der Decken's hornbill (Jetz Kenya).csv",
+      "bytes": 30203173,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/8f5335c6-4453-4e60-96a3-0f3fcde7f9fb/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 10512,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/29730029-c693-452e-973b-59f7c7c6968d/content"
+     },
+     {
+      "name": "Von der Decken's hornbill (Jetz Kenya)-reference-data.csv",
+      "bytes": 3025,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/aaabc5ee-358d-4b4a-a091-1fb7ee6ff2b3/content"
+     }
+    ]
+   },
+   {
+    "uuid": "0dc97220-206f-474c-9e24-19787d9cb67c",
+    "name": "Wreathed Hornbill",
+    "handle": "10255/move.181",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.181",
+     "707790"
+    ],
+    "files": []
+   },
+   {
+    "uuid": "cd93fe22-d362-4217-affb-8e000a320446",
+    "name": "Great Hornbill",
+    "handle": "10255/move.180",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.180",
+     "554426"
+    ],
+    "files": []
+   },
+   {
+    "uuid": "f28f53e1-9116-473a-9e75-5d5fb666d457",
+    "name": "Von der Decken's Hornbill",
+    "handle": "10255/move.60",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.60",
+     "554410"
+    ],
+    "files": []
+   }
+  ],
+  "vervet": [
+   {
+    "uuid": "5f9fad19-3079-47c7-9b2d-151fd3d79d3b",
+    "name": "Data from: Study \"Leopards, vervets, and baboons in Laikipia, Kenya\" [baboons]",
+    "handle": "10255/move.3331",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3331"
+    ],
+    "files": [
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-acc.csv.zip",
+      "bytes": 489649730,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/6e4f68da-b276-4b4a-85b4-8bdf4b6bb298/content"
+     },
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-gps.csv",
+      "bytes": 36832578,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/a30e3fa2-d9e1-42b7-a710-42000ca5899a/content"
+     },
+     {
+      "name": "Leopards vervets and baboons in Laikipia Kenya_part-reference-data.csv",
+      "bytes": 4477,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/811a0229-dfa6-4905-afcb-83ae607b717a/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 29001,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/fa3a5786-c755-4ba8-9820-6625962b9f9f/content"
+     }
+    ]
+   }
+  ],
+  "white stork Bavaria": [
+   {
+    "uuid": "69cc5470-40cd-4fcd-8e65-4cf88801da0f",
+    "name": "Data from: Study \"LifeTrack White Stork Bavaria\" (2014-2023)",
+    "handle": "10255/move.902_3",
+    "rights": [
+     "CC0 1.0 Universal",
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.902_3"
+    ],
+    "files": [
+     {
+      "name": "LifeTrack White Stork Bavaria 2014-2023-acc-1of5.csv.zip",
+      "bytes": 360692457,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/384e9daf-a52e-4271-8718-50f7a0acbf75/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria 2014-2023-acc-2of5.csv.zip",
+      "bytes": 348894067,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/b3e336e9-b2fb-44c4-86e8-533cc392a264/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria 2014-2023-acc-3of5.csv.zip",
+      "bytes": 351793392,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/c52beffd-130c-437c-9e56-2b3674812407/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria 2014-2023-acc-4of5.csv.zip",
+      "bytes": 466370081,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/74c81ba6-7f2a-44f2-a890-c3ae3f0a45fc/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria 2014-2023-acc-5of5.csv.zip",
+      "bytes": 292520405,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/c253e8dc-3097-4a7d-9a90-3fff575ca64a/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria_2014-2023-gps.csv.zip",
+      "bytes": 196267588,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/0c36fb5d-cb62-41f5-919a-84651494fc6b/content"
+     },
+     {
+      "name": "LifeTrack White Stork Bavaria_2014-2023-reference-data.csv",
+      "bytes": 48575,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/3db7b6de-c505-4fd2-ad2e-4430432ce7ae/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 32456,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/b6670536-210a-4abb-96b6-f34cd0f37eb5/content"
+     }
+    ]
+   }
+  ],
+  "black-necked crane": [
+   {
+    "uuid": "5672a811-db2a-472f-bc42-35dd41ee5ea9",
+    "name": "Data from: Study \"Black-necked crane Bhutan (UWICE-MPIAB)\"",
+    "handle": "10255/move.3265",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3265"
+    ],
+    "files": [
+     {
+      "name": "Black-necked crane Bhutan (UWICE-MPIAB)-acc.csv.zip",
+      "bytes": 170247407,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/22785757-48e3-472f-ba05-3e1c80019f98/content"
+     },
+     {
+      "name": "Black-necked crane Bhutan (UWICE-MPIAB)-gps.csv",
+      "bytes": 128769094,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/c903dc18-3cb5-45e0-80ca-5c146a553437/content"
+     },
+     {
+      "name": "Black-necked crane Bhutan (UWICE-MPIAB)-reference-data.csv",
+      "bytes": 6353,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/e96bd382-6246-4522-9c53-0f74b615e3c9/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 27781,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/518961e1-5b8e-44c0-b875-e55e886cc941/content"
+     }
+    ]
+   },
+   {
+    "uuid": "1e31df42-edfa-4225-b923-d8b0de83ab20",
+    "name": "Data from: Study \"White-naped crane Mongolia WSCC\"",
+    "handle": "10255/move.3264",
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "http://creativecommons.org/licenses/by-nc/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3264"
+    ],
+    "files": [
+     {
+      "name": "White-naped crane Mongolia WSCC.csv",
+      "bytes": 42453951,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/c25f3610-f3f0-46ee-817f-b12445d2292f/content"
+     },
+     {
+      "name": "White-naped crane Mongolia WSCC-reference-data.csv",
+      "bytes": 1113,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/86501ec3-3b97-44b5-ac42-91e06d6cd1a3/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 13228,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/59b45dfd-e8b0-49f4-ac33-c176b6fe8f0c/content"
+     }
+    ]
+   },
+   {
+    "uuid": "26c82518-d17c-470c-8c9a-557d1b7fbe61",
+    "name": "Data from: Study \"LifeTrack Mongolia Demoiselle cranes\"",
+    "handle": "10255/move.3263",
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "http://creativecommons.org/licenses/by-nc/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3263"
+    ],
+    "files": [
+     {
+      "name": "LifeTrack Mongolia Demoiselle cranes.csv",
+      "bytes": 13732736,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/780db48d-431b-47a5-87e1-09df881561f6/content"
+     },
+     {
+      "name": "LifeTrack Mongolia Demoiselle cranes-reference-data.csv",
+      "bytes": 6036,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/46b560fb-a7ed-42d4-98e9-a2c9da2ceac4/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 19300,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/cb29346b-88ac-4de9-aa96-a5a5f0cabdf4/content"
+     }
+    ]
+   },
+   {
+    "uuid": "346009bb-5f5f-4363-890b-2e5119f78ed0",
+    "name": "Data from: Study \"GPS telemetry of Common Cranes, Sweden\"",
+    "handle": "10255/move.3261",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3261"
+    ],
+    "files": [
+     {
+      "name": "GPS telemetry of Common Cranes Sweden.csv",
+      "bytes": 99585007,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/66d8b420-8e6b-48a8-b586-a1cad04cff58/content"
+     },
+     {
+      "name": "GPS telemetry of Common Cranes Sweden-reference-data.csv",
+      "bytes": 4586,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/2473c86f-3e7a-4ba3-bd3c-568871bbe987/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 18645,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/9d275e6c-af8d-4de3-b72b-965672bb7c7b/content"
+     }
+    ]
+   },
+   {
+    "uuid": "a19440b7-58a0-488a-a345-97f8d7afef87",
+    "name": "Data from: Study \"1000 Cranes. Mongolia.\"",
+    "handle": "10255/move.3262",
+    "rights": [
+     "Attribution-NonCommercial 4.0 International",
+     "http://creativecommons.org/licenses/by-nc/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3262"
+    ],
+    "files": [
+     {
+      "name": "1000 Cranes. Mongolia.csv",
+      "bytes": 3528535,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/20372a88-c1a7-4fae-9d1d-dfcd61db86d2/content"
+     },
+     {
+      "name": "1000 Cranes. Mongolia-reference-data.csv",
+      "bytes": 2854,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/d781b64f-1af7-4c0c-a8a4-499e8d1991db/content"
+     },
+     {
+      "name": "README.txt",
+      "bytes": 16088,
+      "content": "https://datarepository.movebank.org/server/api/core/bitstreams/f1b7d2c8-d724-444a-88ba-a07166479835/content"
+     }
+    ]
+   },
+   {
+    "uuid": "e68f2847-c651-47f3-84e5-c429ec8e27d9",
+    "name": "Data from: Study \"1000 Cranes. Ukraine.\"",
+    "handle": "10255/move.3254",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3254"
+    ],
+    "files": []
+   },
+   {
+    "uuid": "e5aaa9b0-15e5-4aa7-8118-e7946ed53e09",
+    "name": "Black-necked Crane",
+    "handle": "10255/move.3250",
+    "rights": [],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3250"
+    ],
+    "files": []
+   },
+   {
+    "uuid": "e82ecc51-ad30-4e52-b956-47b51a3ee19a",
+    "name": "Data from: Study \"1000 Cranes. Russia. Common Crane.\"",
+    "handle": "10255/move.3257",
+    "rights": [
+     "Attribution 4.0 International",
+     "http://creativecommons.org/licenses/by/4.0/"
+    ],
+    "doi": [
+     "https://datarepository.movebank.org/handle/10255/move.3257"
+    ],
+    "files": []
+   }
+  ]
+ },
+ "pages": {
+  "10.5441/001/1.625": {
+   "final": "https://datarepository.movebank.org/handle/10255/move.3331",
+   "head": "<!DOCTYPE html>\n<html data-critters-container>\n\n<head>\n  <meta charset=\"UTF-8\">\n  <base href=\"/\">\n  <title>Movebank</title>\n  <meta name=\"viewport\" content=\"width=device-width,minimum-scale=1\">\n  <meta http-equiv=\"cache-control\" content=\"no-store\">\n<link rel=\"stylesheet\" href=\"styles.e382c7dd35ca1222.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles.e382c7dd35ca1222.css\"></noscript></head>\n\n<body>\n  <ds-app></ds-app>\n<script src=\"runtime.81ef9be87cba7aee.js\" type=\"module\"></script><script src=\"polyfills.0ada798d50a9ccb5.js\" type=\"module\"></script><script src=\"main.6e947596aebdddc2.js\" type=\"module\"></script></body>\n\n<!-- do not include client bundle, it is injected with Zone already loaded -->\n\n</html>\n"
+  },
+  "10.5441/001/1.v1cs4nn0_3": {
+   "final": null,
+   "head": ""
+  }
+ }
+}
