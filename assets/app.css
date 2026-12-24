@@ -75,8 +75,9 @@ button, input { font: inherit; color: inherit; }
 #species i { color: var(--kelp); }
 
 dl { margin: 0; }
-#where, #stats, #facts { display: grid; gap: 0; border-top: 1px solid var(--line); }
-#where div, #stats div, #facts div { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+#where, #stats, #facts, #about dl { display: grid; gap: 0; border-top: 1px solid var(--line); }
+#where div, #stats div, #facts div, #about dl div { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+#about dl div { grid-template-columns: 6.5em 1fr; }
 #stats { margin-top: 22px; }
 #facts { margin-top: 22px; }
 #facts:empty { display: none; }

@@ -52,7 +52,7 @@
 
   /* ---------------- data ---------------- */
   let M = null;               // manifest
-  let PLACES = [], SEAS = [];
+  let PLACES = [], SEAS = [], ABOUT = {};
   const S = { mode: 'live', subjects: { live: [], past: [] }, sel: null, day: 0, t: 0, span: 1, playing: false, raf: 0 };
   const FLIES = /eagle|stork|hornbill|swan|crane|osprey|vulture/i;
 
@@ -576,8 +576,28 @@
     $('#h2-label').textContent = s.sea ? 'Sea temperature' : 'Nearest water';
     $('#h1').textContent = $('#h2').textContent = '\u2026';
     $('#r-h2').hidden = !s.sea; hereToken++;
+    renderAbout();
     renderHistory();
     renderExtras();
+  }
+
+  /* fact card for the kind of animal, with a line for the time of year (wording lives in assets/about.json) */
+  function seasonLine(a, t) {
+    const d = new Date(t * 1000), md = String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
+    for (const [from, to, text] of a.seasons || []) if (from <= to ? md >= from && md <= to : md >= from || md <= to) return text;
+    return '';
+  }
+  function renderAbout() {
+    const s = S.sel, a = ABOUT[s.sci], box = $('#about');
+    box.hidden = !a; if (!a) return;
+    box.querySelector('h3').textContent = a.title || '';
+    box.querySelector('dl').innerHTML = (a.rows || []).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('') +
+      ((a.seasons || []).length ? `<div id="r-season"><dt>${esc((ABOUT._labels || {}).season || '')}</dt><dd id="season"></dd></div>` : '');
+  }
+  function renderSeason(ds) {
+    const s = S.sel, a = s && ABOUT[s.sci], el = $('#season'); if (!a || !el) return;
+    const line = seasonLine(a, s.realT(ds + DAY / 2));
+    el.textContent = line; $('#r-season').hidden = !line;
   }
 
   /* favorite spots and records for the animal on screen */
@@ -703,6 +723,7 @@
       const read = dayRead(s, cd);
       $('#s-act').innerHTML = read ? esc(read) + (S.wide ? `<small>${fmtShort(cd)}</small>` : '') : '\u2014';
       S.wxDay = null;
+      renderSeason(cd);
     }
     if (!S.playing && S.wxDay !== cd) { S.wxDay = cd; clearTimeout(S.wxTimer); if (S.wide) S.wxTimer = setTimeout(loadWeather, 350); else loadWeather(); }
   }
@@ -887,13 +908,14 @@
     initGlobe();
     try {
       M = await getJSON('data/manifest.json');
-      const [liveTracks, pastFiles, places, seas] = await Promise.all([
+      const [liveTracks, pastFiles, places, seas, about] = await Promise.all([
         Promise.all(M.live.map((e) => getJSON(`data/tracks/${e.track}.json`).catch(() => ({ id: e.track, pts: [] })))),
         Promise.all(M.past.map((p) => getJSON('data/' + p.file).catch(() => ({ segments: [] })))),
         getJSON('data/geo/places.json').catch(() => []),
         getJSON('data/geo/seas.json').catch(() => []),
+        getJSON('assets/about.json').catch(() => ({})),
       ]);
-      PLACES = places; SEAS = seas;
+      PLACES = places; SEAS = seas; ABOUT = about || {};
       S.subjects.live = M.live.map((e, i) => liveSubject(e, liveTracks[i]));
       S.pastFiles = pastFiles; buildPast();
       const sources = [...new Set([...S.subjects.live, ...S.subjects.past].map((s) => s.source))].join(', ');
