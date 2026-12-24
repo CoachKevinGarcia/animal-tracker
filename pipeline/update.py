@@ -6,7 +6,7 @@ If an animal has been silent longer than `silent_days`, its slot moves to anothe
 animal of the same species and the old one is kept in the slot's history.
 Past animals: builds data/past/<slot>.json once from cached archive tracks.
 """
-import csv, datetime as dt, glob, gzip, html, io, json, math, os, re, statistics, sys, time, urllib.parse, urllib.request
+import calendar, csv, datetime as dt, glob, gzip, html, io, json, math, os, re, statistics, sys, time, urllib.parse, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -318,18 +318,10 @@ def build_past(cfg_slot, adoption):
     print("past", cfg_slot["slot"], "segments", len(segs), "total days", start, "first:", [(s["tag"], s["days"], s["per_day"]) for s in segs[:5]])
     return out
 
-def build_past_mb(c):
-    """Past animals from a Movebank study: each animal's longest unbroken stretch, one after another."""
-    out_path = os.path.join(DATA, "past", c["slot"] + ".json")
-    prev = jload(out_path)
-    if prev and prev.get("key") == c["key"] and prev.get("v") == 4 and prev.get("segments"): return prev
-    names = c.get("animals") or mb_names(c["study"])
+def past_segments(c, tracks):
+    """tracks: (name, [[t, lat, lon], ...]) pairs. Each animal's longest unbroken stretch, one after another."""
     segs, total = [], 0
-    for n in names[:c.get("max_animals", 12)]:
-        got = mb_locs(c["study"], [n])
-        raw = (got or {}).get(n)
-        if not raw:
-            print("  past", c["slot"], "nothing for", n, flush=True); continue
+    for n, raw in tracks:
         pts = clean(raw, c["vmax_kmh"], bin_s=c.get("bin_s", 3600))
         if len(pts) < 30: continue
         runs, cur = [], [pts[0]]
@@ -345,11 +337,15 @@ def build_past_mb(c):
         if days < c.get("min_days", 14): continue
         days = min(days, c.get("max_days_each", 400))
         run = [q for q in run if q[0] < day0 + days * 86400]
-        segs.append({"tag": mb_display(n), "sex": "", "stage": "", "rec_start": dt.datetime.fromtimestamp(day0, dt.timezone.utc).strftime("%Y-%m-%d"), "days": days,
-                     "pts": [[int(q[0] - day0), q[1], q[2]] for q in run], "per_day": round(len(run) / days, 1)})
+        segs.append({"tag": n, "sex": "", "stage": "", "rec_start": dt.datetime.fromtimestamp(day0, dt.timezone.utc).strftime("%Y-%m-%d"), "days": days,
+                     "pts": [[int(q[0] - day0), round(q[1], 5), round(q[2], 5)] for q in run], "per_day": round(len(run) / days, 1)})
         total += days
-        print("  past", c["slot"], mb_display(n), "days", days, "points", len(run), flush=True)
+        print("  past", c["slot"], n, "days", days, "points", len(run), flush=True)
         if total >= c.get("max_days", 1500): break
+    return segs
+
+def past_save(c, segs, prev):
+    out_path = os.path.join(DATA, "past", c["slot"] + ".json")
     if not segs:
         print("  past", c["slot"], "has no usable tracks yet", flush=True)
         return prev or {"v": 4, "slot": c["slot"], "key": c["key"], "species": c["species"], "sci": c["sci"], "total_days": 0, "segments": []}
@@ -361,6 +357,66 @@ def build_past_mb(c):
     jsave(out_path, out)
     print("past", c["slot"], "segments", len(segs), "total days", start)
     return out
+
+def build_past_mb(c):
+    """Past animals from a Movebank study on the open feed."""
+    prev = jload(os.path.join(DATA, "past", c["slot"] + ".json"))
+    if prev and prev.get("key") == c["key"] and prev.get("v") == 4 and prev.get("segments"): return prev
+    names = c.get("animals") or mb_names(c["study"])
+    def tracks():
+        for n in names[:c.get("max_animals", 12)]:
+            raw = (mb_locs(c["study"], [n]) or {}).get(n)
+            if raw: yield mb_display(n), raw
+            else: print("  past", c["slot"], "nothing for", n, flush=True)
+    return past_save(c, past_segments(c, tracks()), prev)
+
+def repo_csv(c):
+    """Path of the dataset's track file, downloaded once from the Movebank Data Repository."""
+    path = os.path.join(CACHE, "repo", c["slot"] + (".csv.zip" if c.get("zip") else ".csv"))
+    if os.path.exists(path) and os.path.getsize(path) > 1000: return path
+    if OFFLINE: return None
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    try:
+        req = urllib.request.Request(c["url"], headers={"User-Agent": MB_UA})
+        with urllib.request.urlopen(req, timeout=300) as r, open(path + ".part", "wb") as f:
+            while True:
+                chunk = r.read(1 << 20)
+                if not chunk: break
+                f.write(chunk)
+        os.replace(path + ".part", path)
+        print("  past", c["slot"], "downloaded", os.path.getsize(path), "bytes", flush=True)
+        return path
+    except Exception as e:
+        print("  past", c["slot"], "download failed:", repr(e)[:160], flush=True)
+        return None
+
+def build_past_repo(c):
+    """Past animals from a published Movebank Data Repository file (plain or zipped CSV)."""
+    prev = jload(os.path.join(DATA, "past", c["slot"] + ".json"))
+    if prev and prev.get("key") == c["key"] and prev.get("v") == 4 and prev.get("segments"): return prev
+    path = repo_csv(c)
+    if not path: return prev or {"v": 4, "slot": c["slot"], "key": c["key"], "species": c["species"], "sci": c["sci"], "total_days": 0, "segments": []}
+    if c.get("zip"):
+        z = zipfile.ZipFile(path)
+        f = io.TextIOWrapper(z.open([n for n in z.namelist() if n.endswith(".csv")][0]), encoding="utf-8", errors="replace")
+    else:
+        f = open(path, encoding="utf-8", errors="replace")
+    per, step = {}, c.get("bin_s", 3600) / 4.0      # thin very dense tags while reading, to keep memory small
+    with f:
+        for r in csv.DictReader(f):
+            if (r.get("visible") or "true").lower() == "false": continue
+            if c.get("sci") and r.get("individual-taxon-canonical-name") not in (None, "", c["sci"]): continue
+            try:
+                ts = r["timestamp"]
+                t = calendar.timegm((int(ts[0:4]), int(ts[5:7]), int(ts[8:10]), int(ts[11:13]), int(ts[14:16]), int(ts[17:19])))
+                la, lo = float(r["location-lat"]), float(r["location-long"])
+            except Exception:
+                continue
+            lst = per.setdefault(r.get("individual-local-identifier") or "?", [])
+            if lst and 0 <= t - lst[-1][0] < step: continue
+            lst.append([t, la, lo])
+    order = sorted(per.items(), key=lambda kv: -len(kv[1]))[:c.get("max_animals", 12)]
+    return past_save(c, past_segments(c, order), prev)
 
 # ---------------------------------------------------------------- main
 def main():
@@ -438,7 +494,7 @@ def main():
     past_out = []
     for c in cfg["past"]:
         try:
-            p = build_past_mb(c) if c.get("source") == "movebank" else build_past(c, adoption)
+            p = build_past_mb(c) if c.get("source") == "movebank" else build_past_repo(c) if c.get("source") == "repo" else build_past(c, adoption)
         except Exception as e:  # noqa
             print("  past", c["slot"], "failed:", repr(e)[:200], flush=True); continue
         if not p.get("segments"): continue

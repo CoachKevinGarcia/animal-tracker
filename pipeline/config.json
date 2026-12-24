@@ -12,7 +12,10 @@
   ],
   "past": [
     {"slot": "seal", "species": "Bearded seal", "sci": "Erignathus barbatus", "source": "atn", "key": "bearded-seal", "vmax_kmh": 12, "wiki": "Bearded seal"},
-    {"slot": "whale", "species": "False killer whale", "sci": "Pseudorca crassidens", "source": "atn", "key": "false-killer-whale", "vmax_kmh": 25, "wiki": "False killer whale"}
+    {"slot": "whale", "species": "False killer whale", "sci": "Pseudorca crassidens", "source": "atn", "key": "false-killer-whale", "vmax_kmh": 25, "wiki": "False killer whale"},
+    {"slot": "baboon", "species": "Olive baboon", "sci": "Papio anubis", "source": "repo", "key": "laikipia-baboons-1", "url": "https://datarepository.movebank.org/server/api/core/bitstreams/a30e3fa2-d9e1-42b7-a710-42000ca5899a/content", "vmax_kmh": 25, "bin_s": 1800, "max_days_each": 400, "max_days": 1100, "wiki": "Olive baboon", "credit": "L. Isbell and L. Bidner, via Movebank Data Repository", "land": true},
+    {"slot": "jaguar", "species": "Jaguar", "sci": "Panthera onca", "source": "repo", "key": "pantanal-jaguars-1", "url": "https://datarepository.movebank.org/server/api/core/bitstreams/6e6e50c2-5ca9-4092-af15-d3bf967dd8e5/content", "vmax_kmh": 30, "bin_s": 3600, "max_days_each": 400, "max_days": 1800, "wiki": "Jaguar", "credit": "R. Morato and team, via Movebank Data Repository", "land": true},
+    {"slot": "elephant", "species": "Elephant", "sci": "Loxodonta africana", "source": "repo", "key": "etosha-elephants-1", "url": "https://datarepository.movebank.org/server/api/core/bitstreams/b0eb0919-9265-40c5-953c-770abc223e08/content", "zip": true, "vmax_kmh": 30, "bin_s": 3600, "max_days_each": 365, "max_days": 1500, "wiki": "African bush elephant", "credit": "W. Getz, M. Tsalyuk and team, via Movebank Data Repository", "land": true}
   ],
   "wiki": {
     "Chelonia mydas": "Green sea turtle",
