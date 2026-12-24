@@ -243,6 +243,86 @@ def look_at_study(st, group, deep=False):
     return row
 
 
+def fetch(url, timeout=60, cap=3_000_000, accept="application/json"):
+    t = time.time()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            body = r.read(cap)
+            say("fetch", r.status, len(body), "bytes", "%.1f s" % (time.time() - t), r.geturl()[:150])
+            return body, r.geturl()
+    except Exception as e:  # noqa
+        say("fetch failed", repr(e)[:160], url[:150])
+        return None, None
+
+
+def round3():
+    out = {"datacite": {}, "dspace": {}, "pages": {}}
+    words = ["jaguar", "elephant", "baboon", "monkey", "vervet", "capuchin", "lemur", "orangutan", "hornbill", "toucan", "macaw",
+             "parrot", "cockatoo", "stork", "crane", "flamingo", "swan", "sloth", "giraffe", "wolf", "eagle"]
+    for w in words:
+        b, _ = fetch("https://api.datacite.org/dois?prefix=10.5441&query=" + urllib.parse.quote(w) + "&page%5Bsize%5D=40")
+        rows = []
+        try:
+            for d in json.loads(b)["data"]:
+                a = d["attributes"]
+                rows.append({"doi": a.get("doi"), "title": (a.get("titles") or [{}])[0].get("title"), "year": a.get("publicationYear"),
+                             "rights": [r.get("rights") or r.get("rightsIdentifier") for r in a.get("rightsList") or []], "sizes": a.get("sizes"),
+                             "url": a.get("url"), "version_of": [r.get("relatedIdentifier") for r in a.get("relatedIdentifiers") or [] if r.get("relationType") in ("IsVersionOf", "IsPartOf")][:2]})
+        except Exception as e:  # noqa
+            say("datacite", w, "unreadable", repr(e)[:100])
+        out["datacite"][w] = rows
+        say("datacite", w, len(rows))
+        save("repo.json", out)
+        time.sleep(1)
+    base = "https://datarepository.movebank.org/server/api"
+    for w in ["jaguar", "elephant Etosha", "baboon", "hornbill", "vervet", "white stork Bavaria", "black-necked crane"]:
+        b, _ = fetch(base + "/discover/search/objects?dsoType=item&size=8&query=" + urllib.parse.quote(w))
+        items = []
+        try:
+            objs = json.loads(b)["_embedded"]["searchResult"]["_embedded"]["objects"]
+            for o in objs:
+                it = o["_embedded"]["indexableObject"]
+                md = it.get("metadata", {})
+                row = {"uuid": it.get("uuid"), "name": it.get("name"), "handle": it.get("handle"),
+                       "rights": [x.get("value") for x in md.get("dc.rights", []) + md.get("dc.rights.uri", [])],
+                       "doi": [x.get("value") for x in md.get("dc.identifier.uri", []) + md.get("dc.identifier", [])][:3], "files": []}
+                items.append(row)
+        except Exception as e:  # noqa
+            say("dspace", w, "unreadable", repr(e)[:100], (b or b"")[:200])
+        for row in items[:5]:
+            b2, _ = fetch(base + "/core/items/%s/bundles" % row["uuid"])
+            try:
+                for bu in json.loads(b2)["_embedded"]["bundles"]:
+                    if bu.get("name") != "ORIGINAL":
+                        continue
+                    b3, _ = fetch(bu["_links"]["bitstreams"]["href"] + "?size=40")
+                    for bs in json.loads(b3)["_embedded"]["bitstreams"]:
+                        row["files"].append({"name": bs.get("name"), "bytes": bs.get("sizeBytes"), "content": bs["_links"]["content"]["href"]})
+            except Exception as e:  # noqa
+                say("dspace files", row["name"], "unreadable", repr(e)[:100])
+            time.sleep(1)
+        out["dspace"][w] = items
+        save("repo.json", out)
+    for doi in ["10.5441/001/1.625", "10.5441/001/1.v1cs4nn0_3"]:
+        b, final = fetch("https://doi.org/" + doi, accept="text/html")
+        out["pages"][doi] = {"final": final, "head": (b or b"")[:1500].decode("utf-8", "replace")}
+    save("repo.json", out)
+    names = individuals(21231406) or []
+    say("sw germany storks listed", len(names))
+    rows = {}
+    for i in range(0, len(names), 8):
+        got = events(21231406, names[i:i + 8], label="storks all latest %d" % i, max_events_per_individual=1) or {}
+        for n in names[i:i + 8]:
+            pp = pts_of((got.get(n) or {}).get("locs"))
+            rows[n] = [iso(pp[-1][0]), round((NOW - pp[-1][0]) / 86400, 1), round(pp[-1][1], 3), round(pp[-1][2], 3)] if pp else None
+        save("storks_all.json", rows)
+    say("storks fresh in 10 days:", [n for n, v in rows.items() if v and v[1] <= 10])
+    j = get({"entity_type": "individual", "study_id": 53460105}, label="baboons individuals", tries=1)
+    say("baboons on the open feed:", len(j) if isinstance(j, list) else j)
+
+
+
 def main():
     say("phases", sorted(PHASES), "budget min", BUDGET / 60)
     if "eagles" in PHASES:
@@ -313,6 +393,8 @@ def main():
             save("candidates2.json", rows)
         if left() > 120:
             storks(24442409, "storks_bavaria")
+    if "round3" in PHASES:
+        round3()
     save("done.json", {"finished": iso(time.time()), "seconds": round(time.time() - T0)})
 
 
