@@ -10,6 +10,8 @@ A gift site that follows real, tagged animals day by day.
 - Jaguars: Morato RG and others (2018), Data from: Jaguar movement database, Movebank Data Repository, doi:10.5441/001/1.3c4fv0m4 (CC0)
 - Elephants: Data from: Study "African elephants in Etosha National Park (data from Tsalyuk et al. 2018)", Movebank Data Repository, doi:10.5441/001/1.3nj3qj45_2 (CC BY-NC 4.0)
 - Imagery: Esri World Imagery, NASA Blue Marble
+- Water depth: NOAA NCEI bathymetry (DEM mosaic). Sea temperature: Open-Meteo Marine (live animals), NOAA OISST v2.1 (past animals). Ground elevation: Open-Meteo (Copernicus DEM)
+- Rivers, lakes and waterholes near the past land animals: © OpenStreetMap contributors (ODbL), via Overpass
 - Place names: Natural Earth. Weather: Open-Meteo. Species photos: Wikimedia Commons (credited on the page)
 
 `pipeline/update.py` runs on a schedule (see `.github/workflows/update.yml`), refreshes `data/`, and publishes the site with GitHub Pages.

@@ -402,8 +402,12 @@
       put('#h1', once(`d:${lat.toFixed(3)},${lon.toFixed(3)}`, () => jget(`https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/DEM_all/ImageServer/identify?geometry=${g}&geometryType=esriGeometryPoint&returnGeometry=false&returnCatalogItems=false&f=json`)
         .then((j) => { const v = j ? parseFloat(j.value) : NaN; return v < -0.5 ? feet(-v) : null; })));
       const date = new Date(s.realT(t) * 1000).toISOString().slice(0, 10);
-      put('#h2', once(`t:${lat.toFixed(1)},${lon.toFixed(1)},${date}`, () => jget(`https://marine-api.open-meteo.com/v1/marine?latitude=${lat.toFixed(2)}&longitude=${lon.toFixed(2)}&daily=sea_surface_temperature_mean&start_date=${date}&end_date=${date}`)
-        .then((j) => { const v = j && j.daily && j.daily.sea_surface_temperature_mean ? j.daily.sea_surface_temperature_mean[0] : null; return v == null ? null : `${Math.round(v * 9 / 5 + 32)}\u00b0F (${Math.round(v)}\u00b0C)`; })));
+      const temp = (v) => v == null ? null : `${Math.round(v * 9 / 5 + 32)}\u00b0F (${Math.round(v)}\u00b0C)`;
+      // past journeys read the day's sea temperature from NOAA's daily record, saved beside the track
+      if (s.kind === 'past') put('#h2', once(`sst:${s.slot}`, () => fetch(`data/sst/${s.slot}.json`, { cache: 'no-cache' }).then((r) => r.ok ? r.json() : null))
+        .then((f) => { const a = f && f[s.seg.tag]; return temp(a ? a[dayDiff(s.since, dayStart(Math.min(t, s.until - 1)))] : null); }));
+      else put('#h2', once(`t:${lat.toFixed(1)},${lon.toFixed(1)},${date}`, () => jget(`https://marine-api.open-meteo.com/v1/marine?latitude=${lat.toFixed(2)}&longitude=${lon.toFixed(2)}&daily=sea_surface_temperature_mean&start_date=${date}&end_date=${date}`)
+        .then((j) => temp(j && j.daily && j.daily.sea_surface_temperature_mean ? j.daily.sea_surface_temperature_mean[0] : null))));
     } else {
       put('#h1', once(`e:${lat.toFixed(3)},${lon.toFixed(3)}`, () => jget(`https://api.open-meteo.com/v1/elevation?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}`)
         .then((j) => j && j.elevation && j.elevation[0] != null ? feet(Math.max(0, j.elevation[0])) : null)));
@@ -893,7 +897,7 @@
       S.subjects.live = M.live.map((e, i) => liveSubject(e, liveTracks[i]));
       S.pastFiles = pastFiles; buildPast();
       const sources = [...new Set([...S.subjects.live, ...S.subjects.past].map((s) => s.source))].join(', ');
-      $('#credits').innerHTML = `Tracks: ${esc(sources)}. Imagery: Esri, NASA. Places: Natural Earth. Weather: Open-Meteo.<br>Updated ${new Date(M.generated).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}.`;
+      $('#credits').innerHTML = `Tracks: ${esc(sources)}. Imagery: Esri, NASA. Places: Natural Earth. Weather, sea temperature and elevation: Open-Meteo, NOAA. Water depth: NOAA NCEI. Water map: \u00a9 OpenStreetMap contributors.<br>Updated ${new Date(M.generated).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}.`;
       const saved = store.get('mode');
       setMode(saved === 'past' && S.subjects.past.length ? 'past' : 'live');
       if (globe) drawGlobe('jump');
