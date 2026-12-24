@@ -44,15 +44,17 @@
     const f = (v) => v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(1);
     return `${f(mi)} mi <span>(${f(kmv)} km)</span>`;
   }
+  const distText = (kmv) => { const mi = kmv * 0.621371, f = (v) => v >= 100 ? Math.round(v).toLocaleString() : v.toFixed(1); return `${f(mi)} mi (${f(kmv)} km)`; };
   function dur(sec) {
-    const h = Math.floor(sec / 3600), m = Math.round((sec % 3600) / 60);
+    const mins = Math.round(sec / 60), h = Math.floor(mins / 60), m = mins % 60;
     return h ? `${h} h ${m} min` : `${m} min`;
   }
 
   /* ---------------- data ---------------- */
   let M = null;               // manifest
   let PLACES = [], SEAS = [];
-  const S = { mode: 'live', subjects: { live: [], past: [] }, sel: null, day: 0, t: 0, playing: false, raf: 0 };
+  const S = { mode: 'live', subjects: { live: [], past: [] }, sel: null, day: 0, t: 0, span: 1, playing: false, raf: 0 };
+  const FLIES = /eagle|stork|hornbill|swan|crane|osprey|vulture/i;
 
   const getJSON = (url) => fetch(url, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
 
@@ -69,7 +71,7 @@
       kind: 'live', slot: e.slot, key: track.id, defName: track.name || e.name, species: track.species || e.species, sci: track.sci || e.sci,
       info: track.info || e.info || {}, photo: e.photo, source: e.source, group: e.group, pts: track.pts || [],
       since: parseYMD(hist ? hist.from : e.since), until: hist ? addDays(parseYMD(hist.to), 1) : null,
-      entry: e, historic: !!hist, events: hist ? [] : (e.events || []), stopKm: 1.5, sea: !e.land,
+      entry: e, historic: !!hist, events: hist ? [] : (e.events || []), stopKm: 1.5, sea: !e.land, flies: FLIES.test((e.group || '') + ' ' + (track.species || e.species || '')),
       realT: (t) => t, recDay: () => null,
     };
     if (sub.until) sub.pts = sub.pts.filter((p) => p[0] < sub.until);
@@ -95,7 +97,7 @@
       kind: 'past', slot: p.slot, key: `past:${p.slot}:${seg.tag}`, defName: p.species, species: p.species, sci: p.sci,
       info: {}, photo: p.photo, source: p.source, group: p.species, pts,
       since: startLocal, until: addDays(startLocal, seg.days), entry: p, file, segIdx, seg, historic: !!historic,
-      events: segIdx > 0 && !historic ? [{ n: segIdx }] : [], stopKm: 1.5, sea: !p.land,
+      events: segIdx > 0 && !historic ? [{ n: segIdx }] : [], stopKm: 1.5, sea: !p.land, flies: FLIES.test(p.species || ''),
       realT: (t) => { const ds = dayStart(t); return recStart + dayDiff(startLocal, ds) * DAY + (t - ds); },
       recDay: (ds) => recStart + dayDiff(startLocal, ds) * DAY,
       recStart, recEnd: recStart + seg.days * DAY,
@@ -127,17 +129,24 @@
   }
   const lastT = (sub) => sub.pts.length ? sub.pts[sub.pts.length - 1][0] : 0;
 
-  function dayTrack(sub, ds) {
-    const de = Math.min(addDays(ds, 1), Math.max(lastT(sub), ds));
-    const fixes = sub.pts.filter((p) => p[0] >= ds && p[0] < addDays(ds, 1));
+  /* first index whose time is at or after t */
+  function lb(a, t) { let lo = 0, hi = a.length; while (lo < hi) { const mid = (lo + hi) >> 1; (a[mid][0] < t ? (lo = mid + 1) : (hi = mid)); } return lo; }
+  function rangeTrack(sub, t0, t1) {
+    const de = Math.min(t1, Math.max(lastT(sub), t0));
+    const i0 = lb(sub.pts, t0), i1 = lb(sub.pts, t1);
+    const fixes = sub.pts.slice(i0, i1);
     const out = [];
-    const first = sub.pts.length && sub.pts[0][0] < ds ? posAt(sub, ds) : null;
-    if (first) out.push([ds, first[0], first[1]]);
+    const first = sub.pts.length && sub.pts[0][0] < t0 ? posAt(sub, t0) : null;
+    if (first) out.push([t0, first[0], first[1]]);
     out.push(...fixes);
     const end = posAt(sub, de);
     if (end && (!out.length || out[out.length - 1][0] < de)) out.push([de, end[0], end[1]]);
-    return { pts: out, fixes, end: de };
+    // the longest silence that touches this stretch
+    let gap = 0;
+    for (let i = Math.max(1, i0); i <= Math.min(i1, sub.pts.length - 1); i++) gap = Math.max(gap, sub.pts[i][0] - sub.pts[i - 1][0]);
+    return { pts: out, fixes, start: t0, end: de, gap };
   }
+  const dayTrack = (sub, ds) => rangeTrack(sub, ds, addDays(ds, 1));
 
   function findStops(fixes, radiusKm) {
     const stops = []; let i = 0;
@@ -153,6 +162,125 @@
     return stops;
   }
   const pathKm = (pts) => { let s = 0; for (let i = 1; i < pts.length; i++) s += km([pts[i - 1][1], pts[i - 1][2]], [pts[i][1], pts[i][2]]); return s; };
+
+  /* ---------------- reads worked out from the track ---------------- */
+  /* is the sun up at this place and moment (real time, not replay time) */
+  function sunUp(t, lat, lon) {
+    const s = subsolar(new Date(t * 1000));
+    return Math.sin(rad(lat)) * Math.sin(rad(s.lat)) + Math.cos(rad(lat)) * Math.cos(rad(s.lat)) * Math.cos(rad(lon - s.lng)) > -0.0145;
+  }
+
+  /* Traveling: ended the day far from where it began. Resting: never left a small patch. */
+  function dayRead(sub, ds) {
+    if (!sub.reads) sub.reads = new Map();
+    if (sub.reads.has(ds)) return sub.reads.get(ds);
+    const tr = dayTrack(sub, ds), p = tr.pts;
+    let out = '';
+    if (p.length >= 2 && tr.gap <= 36 * 3600) {
+      const a = [p[0][1], p[0][2]];
+      let reach = 0; for (const q of p) reach = Math.max(reach, km(a, [q[1], q[2]]));
+      if (reach >= (sub.sea || sub.flies ? 25 : 8)) out = 'Likely traveling';
+      else if (tr.fixes.length >= 3 && reach < (sub.sea ? 1.5 : 0.4)) out = 'Likely resting';
+      else out = 'Likely staying close';
+    }
+    if (ds < todayStart() || sub.kind === 'past') sub.reads.set(ds, out);
+    return out;
+  }
+
+  /* distance covered with the sun up and with it down */
+  function dayNight(sub, tr) {
+    const p = tr.pts, days = Math.max(1, (tr.end - tr.start) / DAY);
+    if (p.length < 2 || tr.fixes.length / days < 4 || tr.gap > 12 * 3600) return null;
+    const o = { sun: 0, dark: 0, sunH: 0, darkH: 0 };
+    for (let i = 1; i < p.length; i++) {
+      const a = p[i - 1], b = p[i], dt = b[0] - a[0]; if (dt <= 0) continue;
+      const d = km([a[1], a[2]], [b[1], b[2]]), n = Math.min(48, Math.max(1, Math.ceil(dt / 900)));
+      const lonB = unwrap(b[2], a[2]);
+      for (let k = 0; k < n; k++) {
+        const f = (k + 0.5) / n, up = sunUp(sub.realT(a[0] + dt * f), a[1] + (b[1] - a[1]) * f, a[2] + (lonB - a[2]) * f);
+        if (up) { o.sun += d / n; o.sunH += dt / n / 3600; } else { o.dark += d / n; o.darkH += dt / n / 3600; }
+      }
+    }
+    o.read = '';
+    if (o.sunH >= 2 && o.darkH >= 2 && o.sun + o.dark >= (sub.sea ? 5 : 2)) {
+      const r = (o.sun / o.sunH + 1e-9) / (o.dark / o.darkH + 1e-9);
+      o.read = r > 1.5 && o.sun >= o.dark ? 'Likely more active by day' : r < 1 / 1.5 && o.dark >= o.sun ? 'Likely more active after dark' : 'Likely active day and night';
+    }
+    return o;
+  }
+
+  /* stretches of the scrub bar when it is night where the animal is */
+  function nightBands(sub, t0, t1) {
+    const n = 288, step = (t1 - t0) / n, out = [];
+    let from = -1;
+    for (let i = 0; i <= n; i++) {
+      const t = t0 + (i + 0.5) * step, pos = i < n ? posAt(sub, Math.min(t, lastT(sub))) : null;
+      const night = pos ? !sunUp(sub.realT(t), pos[0], pos[1]) : false;
+      if (night && from < 0) from = i;
+      if (!night && from >= 0) { out.push([from / n, i / n]); from = -1; }
+    }
+    return out;
+  }
+
+  /* places the animal keeps coming back to */
+  function favSpots(sub) {
+    if (sub.spots && sub.spotsN === sub.pts.length) return sub.spots;
+    const a = sub.pts, R = sub.sea ? 5 : 0.3, dLat = R / 111.2, cells = new Map();
+    for (const p of a) {
+      const iy = Math.floor(p[1] / dLat), ix = Math.floor(wrap(p[2]) / (dLat / Math.max(0.15, Math.cos(rad((iy + 0.5) * dLat)))));
+      const k = iy + ':' + ix, d = Math.floor(p[0] / DAY);
+      let c = cells.get(k); if (!c) cells.set(k, c = { n: 0, la: 0, lo: 0, lo0: p[2], days: 0, last: -1 });
+      c.n++; c.la += p[1]; c.lo += unwrap(p[2], c.lo0) - c.lo0;
+      if (d !== c.last) { c.days++; c.last = d; }
+    }
+    const cand = [...cells.values()].filter((c) => c.days >= 3).sort((x, y) => y.days - x.days || y.n - x.n).slice(0, 40)
+      .map((c) => ({ lat: c.la / c.n, lon: wrap(c.lo0 + c.lo / c.n) }));
+    for (const c of cand) {
+      c.visits = 0; c.n = 0; c.night = 0; c.last = 0;
+      let lastIn = -1e12, out = true;
+      for (const p of a) {
+        if (Math.abs(p[1] - c.lat) > dLat * 1.2 || km([c.lat, c.lon], [p[1], p[2]]) > R) { out = true; continue; }
+        if (out && p[0] - lastIn >= 6 * 3600) c.visits++;
+        out = false; lastIn = p[0]; c.last = p[0]; c.n++;
+        if (!sunUp(sub.realT(p[0]), p[1], p[2])) c.night++;
+      }
+    }
+    cand.sort((x, y) => y.visits - x.visits || y.n - x.n);
+    const top = [];
+    for (const c of cand) {
+      if (c.visits < (sub.sea ? 5 : 3) || top.length >= 5) break;
+      if (top.every((q) => km([q.lat, q.lon], [c.lat, c.lon]) > 2.5 * R)) top.push(c);
+    }
+    sub.spots = top; sub.spotsN = a.length;
+    return top;
+  }
+
+  /* longest day, top speed, farthest from the first fix */
+  function records(sub) {
+    if (sub.recs && sub.recsN === sub.pts.length) return sub.recs;
+    const a = sub.pts, out = [];
+    if (a.length > 2 && sub.days.length >= 2) {
+      let best = null;
+      for (const ds of sub.days) { const tr = dayTrack(sub, ds); if (tr.gap > 36 * 3600 || (sub.sea && tr.fixes.length < 3)) continue; const d = pathKm(tr.pts); if (!best || d > best.v) best = { v: d, day: ds }; }
+      if (best && best.v > 0) out.push({ label: 'Longest day', text: distText(best.v), day: best.day });
+      const minDt = 1800, maxDt = 4 * 3600;
+      let fast = null;
+      // only for the fliers: at sea the positions are too rough, and on foot the fixes are too far apart
+      for (let i = sub.flies ? 0 : a.length, j = 1; i < a.length - 1; i++) {
+        if (j <= i) j = i + 1;
+        while (j < a.length - 1 && a[j][0] - a[i][0] < minDt) j++;
+        const dt = a[j][0] - a[i][0]; if (dt < minDt || dt > maxDt) continue;
+        const v = km([a[i][1], a[i][2]], [a[j][1], a[j][2]]) / (dt / 3600);
+        if (!fast || v > fast.v) fast = { v, day: dayStart(a[i][0]) };
+      }
+      if (fast && fast.v >= 0.5) out.push({ label: 'Top speed', text: `${(fast.v * 0.621371).toFixed(fast.v < 16 ? 1 : 0)} mph (${fast.v.toFixed(fast.v < 16 ? 1 : 0)} km/h)`, day: fast.day });
+      let far = null; const o = [a[0][1], a[0][2]];
+      for (const p of a) { const d = km(o, [p[1], p[2]]); if (!far || d > far.v) far = { v: d, day: dayStart(p[0]) }; }
+      if (far && far.v > 0) out.push({ label: 'Farthest from start', text: distText(far.v), day: far.day });
+    }
+    sub.recs = out; sub.recsN = a.length;
+    return out;
+  }
 
   /* ---------------- place names ---------------- */
   const DIRS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
@@ -204,10 +332,10 @@
   let wxToken = 0;
   function loadWeather() {
     const sub = S.sel; if (!sub) return;
-    const noon = Math.min(S.day + DAY / 2, lastT(sub));
+    const noon = Math.min((S.cday || S.day) + DAY / 2, lastT(sub));
     const pos = posAt(sub, noon); if (!pos) return;
     const real = sub.realT(noon);
-    const date = sub.kind === 'past' ? new Date(real * 1000).toISOString().slice(0, 10) : ymd(S.day);
+    const date = sub.kind === 'past' ? new Date(real * 1000).toISOString().slice(0, 10) : ymd(S.cday || S.day);
     const lat = pos[0].toFixed(1), lon = pos[1].toFixed(1);
     const key = `${lat},${lon},${date}`;
     const token = ++wxToken;
@@ -385,6 +513,29 @@
     const upto = s.until || Infinity;
     $('#s-total').innerHTML = dist(pathKm(s.pts.filter((p) => p[0] >= s.since && p[0] < upto)));
     renderHistory();
+    renderExtras();
+  }
+
+  /* favorite spots and records for the animal on screen */
+  function toMap() { if (window.innerWidth <= 860) $('#stage').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); }
+  function renderExtras() {
+    const s = S.sel;
+    const fill = (box, items, make) => {
+      const ul = box.querySelector('ul'); ul.innerHTML = ''; box.hidden = !items.length;
+      items.forEach((it, i) => {
+        const li = document.createElement('li'), b = document.createElement('button');
+        b.type = 'button'; make(b, it, i); li.appendChild(b); ul.appendChild(li);
+      });
+    };
+    fill($('#spots'), favSpots(s), (b, x, i) => {
+      const share = x.night / x.n;
+      b.innerHTML = `<b><i class="num">${i + 1}</i>${x.visits.toLocaleString()} visits</b><span>${share >= 0.7 ? 'Mostly at night' : share <= 0.3 ? 'Mostly by day' : ''}</span>`;
+      b.addEventListener('click', () => { stop(); if (map) { map.setView([x.lat, unwrap(x.lon, mapRef)], Math.max(map.getZoom(), s.sea ? 9 : 14), { animate: !reduceMotion }); if (x.mark) x.mark.openTooltip(); } toMap(); });
+    });
+    fill($('#records'), records(s), (b, x) => {
+      b.innerHTML = `<b>${x.label}</b><span>${x.text}<small>${fmtShort(x.day, true)}</small></span>`;
+      b.addEventListener('click', () => { S.span = 1; gotoDay(x.day, true); toMap(); });
+    });
   }
 
   function historyItems(s) {
@@ -416,56 +567,90 @@
     }
   }
 
+  /* the stretch on screen: one day, or the week or month that ends with it */
+  function windowOf(s) {
+    const w1 = addDays(S.day, 1);
+    return [S.span > 1 ? Math.max(addDays(S.day, 1 - S.span), s.days[0]) : S.day, w1];
+  }
+  const SPAN_WORD = { 1: 'day', 7: 'week', 30: 'month' };
+
   function renderDay(refit) {
     const s = S.sel; if (!s) return;
-    const tr = dayTrack(s, S.day);
-    S.track = tr;
-    $('#daytext').textContent = fmtDay(S.day);
+    const [w0, w1] = windowOf(s), wide = S.span > 1 && w0 < S.day, len = w1 - w0;
+    const tr = rangeTrack(s, w0, w1);
+    S.track = tr; S.w0 = w0; S.w1 = w1; S.wide = wide; S.cday = null;
+    document.querySelectorAll('.spans button').forEach((b) => { b.setAttribute('aria-pressed', String(+b.dataset.span === S.span)); b.disabled = +b.dataset.span > 1 && s.days.length < 2; });
+    const thisYear = new Date(S.day * 1000).getFullYear() === new Date().getFullYear();
+    $('#daytext').textContent = wide ? `${fmtShort(w0)} to ${fmtShort(S.day, !thisYear)}` : fmtDay(S.day);
     const pick = $('#daypick'); pick.value = ymd(S.day); pick.min = ymd(s.days[0]); pick.max = ymd(s.days[s.days.length - 1]);
     const idx = s.days.indexOf(S.day);
-    $('#prev').disabled = idx <= 0; $('#next').disabled = idx < 0 || idx >= s.days.length - 1;
-    const rec = s.recDay(S.day);
-    $('#recdate').textContent = rec ? `Recorded ${new Date(rec * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}` : '';
+    $('#prev').disabled = wide ? w0 <= s.days[0] : idx <= 0; $('#next').disabled = idx < 0 || idx >= s.days.length - 1;
+    const rec = s.recDay(S.day), recFmt = (r, y) => new Date(r * 1000).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: y ? 'numeric' : undefined, timeZone: 'UTC' });
+    $('#recdate').textContent = rec ? `Recorded ${wide ? recFmt(s.recDay(w0), false) + ' to ' : ''}${recFmt(rec, true)}` : '';
 
     const stops = findStops(tr.fixes, s.stopKm);
     S.stops = stops;
+    $('#s-day-label').textContent = `Distance this ${SPAN_WORD[wide ? S.span : 1]}`;
     $('#s-day').innerHTML = dist(pathKm(tr.pts));
     $('#s-rest').textContent = stops.length ? dur(Math.max(...stops.map((x) => x.t1 - x.t0))) : 'None';
+    const dn = dayNight(s, tr);
+    $('#r-dn').hidden = !dn || !dn.read; $('#r-sun').hidden = $('#r-dark').hidden = !dn;
+    if (dn) { $('#s-dn').textContent = dn.read; $('#s-sun').innerHTML = dist(dn.sun); $('#s-dark').innerHTML = dist(dn.dark); }
 
-    const ticks = $('#ticks');
-    ticks.innerHTML = stops.map((x) => `<u style="left:${(x.t0 - S.day) / DAY * 100}%;width:${Math.max(0.6, (x.t1 - x.t0) / DAY * 100)}%"></u>`).join('') +
-      tr.fixes.map((p) => `<i style="left:${(p[0] - S.day) / DAY * 100}%"></i>`).join('');
+    const pct = (t) => (t - w0) / len * 100;
+    let marks = nightBands(s, w0, w1).map(([x, y]) => `<s style="left:${x * 100}%;width:${(y - x) * 100}%"></s>`).join('') +
+      stops.map((x) => `<u style="left:${pct(x.t0)}%;width:${Math.max(0.6, (x.t1 - x.t0) / len * 100)}%"></u>`).join('');
+    if (wide) { for (let d = addDays(w0, 1); d < w1; d = addDays(d, 1)) marks += `<i class="d" style="left:${pct(d)}%"></i>`; }
+    else marks += tr.fixes.map((p) => `<i style="left:${pct(p[0])}%"></i>`).join('');
+    $('#ticks').innerHTML = marks;
+    const scrub = $('#scrub'); scrub.max = Math.round(len / 60);
 
     if (map) {
       layer.clearLayers();
       mapRef = tr.pts.length ? tr.pts[0][2] : 0;
-      const trail = s.pts.filter((p) => p[0] >= S.day - 6 * DAY && p[0] <= S.day);
+      const trail = s.pts.slice(lb(s.pts, w0 - 6 * DAY), lb(s.pts, w0) + 1);
       if (trail.length > 1) L.polyline(trail.map(LL), { color: '#ffffff', weight: 2, opacity: 0.4, interactive: false }).addTo(layer);
       if (tr.pts.length > 1) L.polyline(tr.pts.map(LL), { color: '#ffc233', weight: 3, opacity: 0.5, dashArray: '2 7', interactive: false }).addTo(layer);
       done = L.polyline([], { color: '#ffc233', weight: 4, opacity: 1, interactive: false }).addTo(layer);
-      for (const p of tr.fixes) L.circleMarker(LL(p), { radius: 3.5, color: '#071824', weight: 1, fillColor: '#ffffff', fillOpacity: 1 }).bindTooltip(fmtClock(p[0]), { className: 'lbl', direction: 'top' }).addTo(layer);
-      for (const x of stops) L.circleMarker([x.lat, unwrap(x.lon, mapRef)], { radius: 13, color: '#f0674f', weight: 3, fillColor: '#f0674f', fillOpacity: 0.25 }).bindTooltip(`Rested ${dur(x.t1 - x.t0)}`, { className: 'lbl', direction: 'bottom', offset: [0, 14], permanent: stops.length === 1 }).addTo(layer);
+      if (tr.fixes.length <= 300) for (const p of tr.fixes) L.circleMarker(LL(p), { radius: 3.5, color: '#071824', weight: 1, fillColor: '#ffffff', fillOpacity: 1 }).bindTooltip(wide ? `${fmtShort(p[0])}, ${fmtClock(p[0])}` : fmtClock(p[0]), { className: 'lbl', direction: 'top' }).addTo(layer);
+      for (const x of stops) L.circleMarker([x.lat, unwrap(x.lon, mapRef)], { radius: wide ? 9 : 13, color: '#f0674f', weight: wide ? 2 : 3, fillColor: '#f0674f', fillOpacity: 0.25 }).bindTooltip(`Rested ${dur(x.t1 - x.t0)}`, { className: 'lbl', direction: 'bottom', offset: [0, 14], permanent: !wide && stops.length === 1 }).addTo(layer);
+      favSpots(s).forEach((x, i) => {
+        x.mark = L.marker([x.lat, unwrap(x.lon, mapRef)], { icon: L.divIcon({ className: '', html: `<div class="spot">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }), zIndexOffset: 500 })
+          .bindTooltip(`${x.visits.toLocaleString()} visits`, { className: 'lbl', direction: 'top', offset: [0, -12] }).addTo(layer);
+      });
       here = L.marker([0, 0], { icon: L.divIcon({ className: '', html: '<div class="here"></div>', iconSize: [22, 22], iconAnchor: [11, 11] }), interactive: false, zIndexOffset: 1000 }).addTo(layer);
       here.bindTooltip(nameOf(s), { className: 'lbl', direction: 'top', offset: [0, -12], permanent: true });
       if (refit !== false && tr.pts.length) {
         const b = L.latLngBounds(tr.pts.map(LL));
         const small = window.innerWidth <= 860;
-        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 150 : 170], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
+        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 190 : 170], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
       }
     }
     const mid = posAt(s, Math.min(S.day + DAY / 2, lastT(s)));
     S.offset = mid ? Math.round(mid[1] / 15) * 3600 : 0;      // rough, until the weather lookup returns the real zone
     renderTime();
-    loadWeather();
+  }
+
+  /* the day under the scrub handle: its read, and its weather once playback rests */
+  function syncDay(t) {
+    const s = S.sel, cd = S.wide ? Math.max(S.w0, dayStart(Math.min(t, S.track.end - 1))) : S.day;
+    if (cd !== S.cday) {
+      S.cday = cd;
+      const read = dayRead(s, cd);
+      $('#s-act').innerHTML = read ? esc(read) + (S.wide ? `<small>${fmtShort(cd)}</small>` : '') : '\u2014';
+      S.wxDay = null;
+    }
+    if (!S.playing && S.wxDay !== cd) { S.wxDay = cd; clearTimeout(S.wxTimer); if (S.wide) S.wxTimer = setTimeout(loadWeather, 350); else loadWeather(); }
   }
 
   function renderTime() {
     const s = S.sel; if (!s || !S.track) return;
-    const t = Math.max(S.day, Math.min(S.t, S.track.end));
+    const t = Math.max(S.w0, Math.min(S.t, S.track.end));
     const scrub = $('#scrub');
-    const v = Math.round((t - S.day) / 60);
-    scrub.value = v; scrub.style.setProperty('--p', (v / 1440 * 100) + '%');
-    $('#clock').textContent = fmtClock(t);
+    const v = Math.round((t - S.w0) / 60);
+    scrub.value = v; scrub.style.setProperty('--p', (v / (+scrub.max || 1440) * 100) + '%');
+    $('#clock').innerHTML = fmtClock(t) + (S.wide ? `<small>${fmtShort(Math.min(t, S.w1 - 1))}</small>` : '');
+    syncDay(t);
     const pos = posAt(s, t); if (!pos) return;
     if (map && here) {
       here.setLatLng([pos[0], unwrap(pos[1], mapRef)]);
@@ -500,7 +685,7 @@
   function select(sub, direct) {
     stop();
     if (!sub.pts.length) return;
-    S.sel = sub;
+    S.sel = sub; S.span = 1;
     const today = todayStart();
     let day = sub.days[sub.days.length - 1];
     if (sub.kind === 'past' && !sub.historic) { const le = sub.days.filter((d) => d <= today); if (le.length) day = le[le.length - 1]; }
@@ -529,30 +714,40 @@
     const s = S.sel; if (!s || !s.days.length) return;
     let best = s.days[0];
     for (const d of s.days) if (Math.abs(d - ds) < Math.abs(best - ds)) best = d;
-    S.day = best; S.t = atEnd ? addDays(best, 1) : best;
+    S.day = best; S.t = atEnd ? addDays(best, 1) : windowOf(s)[0];
     renderDay();
   }
   function stepDay(n) {
     const s = S.sel, i = s.days.indexOf(S.day), j = i + n;
-    if (j >= 0 && j < s.days.length) gotoDay(s.days[j], false);
+    if (S.span > 1) {
+      const first = Math.min(S.day, addDays(s.days[0], S.span - 1));
+      gotoDay(Math.max(first, addDays(S.day, n * S.span)), false);
+    } else if (j >= 0 && j < s.days.length) gotoDay(s.days[j], false);
+  }
+  function setSpan(n) {
+    if (!S.sel || n === S.span) return;
+    stop();
+    S.span = n; S.t = addDays(S.day, 1);
+    renderDay();
   }
 
   function stop() {
     S.playing = false; cancelAnimationFrame(S.raf);
-    const b = $('#play'); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Play the day');
+    const b = $('#play'); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Play');
   }
   function play() {
-    if (S.playing) { stop(); return; }
+    if (S.playing) { stop(); syncDay(S.t); return; }
     if (!S.track) return;
-    if (S.t >= S.track.end - 60) S.t = S.day;
+    if (S.t >= S.track.end - 60) S.t = S.w0;
     S.playing = true;
     const b = $('#play'); b.setAttribute('aria-pressed', 'true'); b.setAttribute('aria-label', 'Pause');
     let prev = performance.now();
-    const speed = DAY / 24;                       // a full day plays in 24 seconds
+    const nDays = (S.w1 - S.w0) / DAY;
+    const speed = (S.w1 - S.w0) / (24 + (nDays - 1) * 1.6);   // a day plays in 24 seconds, a week in about 34, a month in about 70
     const frame = (now) => {
       if (!S.playing) return;
       S.t += (now - prev) / 1000 * speed; prev = now;
-      if (S.t >= S.track.end) { S.t = S.track.end; renderTime(); stop(); return; }
+      if (S.t >= S.track.end) { S.t = S.track.end; stop(); renderTime(); return; }
       renderTime();
       S.raf = requestAnimationFrame(frame);
     };
@@ -589,7 +784,8 @@
   $('#next').addEventListener('click', () => stepDay(1));
   $('#play').addEventListener('click', play);
   $('#daypick').addEventListener('change', (e) => { if (e.target.value) gotoDay(parseYMD(e.target.value), false); });
-  $('#scrub').addEventListener('input', (e) => { stop(); S.t = S.day + e.target.value * 60; renderTime(); });
+  $('#scrub').addEventListener('input', (e) => { stop(); S.t = S.w0 + e.target.value * 60; renderTime(); });
+  document.querySelectorAll('.spans button').forEach((b) => b.addEventListener('click', () => setSpan(+b.dataset.span)));
   $('#rename').addEventListener('click', () => {
     $('#nameform').hidden = false; $('#rename').hidden = true;
     const i = $('#nameinput'); i.value = nameOf(S.sel); i.focus(); i.select();

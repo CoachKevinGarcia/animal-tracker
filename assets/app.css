@@ -91,6 +91,15 @@ dd small { display: block; color: var(--mist); font-size: 0.94rem; }
 #history button span { color: var(--mist); font-size: 0.94rem; }
 #history button[aria-current="true"] b { color: var(--buoy); }
 
+.rows { margin-top: 26px; }
+.rows h3 { font: 600 1.2rem var(--display); margin: 0 0 6px; }
+.rows ul { list-style: none; margin: 0; padding: 0; }
+.rows button { width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 11px 0; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+.rows button:hover b { color: var(--buoy); }
+.rows button > span { color: var(--mist); font-size: 0.94rem; text-align: right; }
+.rows button small { display: block; font-size: 0.8rem; }
+.rows .num { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: 10px; border-radius: 50%; background: var(--kelp); color: #06202a; font: 700 0.85rem var(--text); font-style: normal; vertical-align: 0.1em; }
+
 #credits { margin-top: auto; padding: 16px 28px 22px; color: var(--mist); font-size: 0.74rem; line-height: 1.45; }
 #credits a { color: inherit; }
 
@@ -107,7 +116,11 @@ dd small { display: block; color: var(--mist); font-size: 0.94rem; }
 .pin:hover i { background: #fff; }
 
 #deck { position: absolute; left: 20px; right: 20px; bottom: 20px; z-index: 500; background: rgba(7, 24, 36, 0.92); border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px 16px; backdrop-filter: blur(6px); max-width: 860px; margin: 0 auto; }
-.dayrow { display: flex; align-items: center; gap: 10px; }
+.spans { position: absolute; top: 14px; right: 18px; display: inline-grid; grid-auto-flow: column; background: var(--abyss); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.spans button { border: 0; background: none; padding: 5px 14px; border-radius: 999px; cursor: pointer; color: var(--mist); font-weight: 700; font-size: 0.94rem; }
+.spans button:disabled { opacity: 0.35; cursor: default; }
+.spans button[aria-pressed="true"] { background: var(--buoy); color: #1b1300; }
+.dayrow { display: flex; align-items: center; gap: 10px; padding-right: 232px; min-height: 40px; }
 .daylabel { position: relative; font: 600 1.3rem/1.2 var(--display); cursor: pointer; padding: 4px 6px; border-radius: 8px; }
 .daylabel:hover { background: var(--shoal); }
 .daylabel input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
@@ -118,6 +131,8 @@ dd small { display: block; color: var(--mist); font-size: 0.94rem; }
 .scrub { position: relative; padding-top: 14px; }
 #ticks { position: absolute; left: 11px; right: 11px; top: 0; height: 10px; }
 #ticks i { position: absolute; top: 0; width: 2px; height: 10px; margin-left: -1px; background: var(--kelp); opacity: 0.7; border-radius: 1px; }
+#ticks s { position: absolute; top: 0; height: 10px; background: #5a6fd0; opacity: 0.45; border-radius: 2px; }
+#ticks i.d { background: var(--foam); opacity: 0.55; }
 #ticks u { position: absolute; top: 5px; height: 5px; background: var(--coral); border-radius: 3px; opacity: 0.9; }
 #clock { min-width: 6.2em; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 #clock small { display: block; font-weight: 400; color: var(--mist); font-size: 0.74rem; }
@@ -131,6 +146,7 @@ input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius
 
 /* map marks */
 .here { width: 22px; height: 22px; border-radius: 50%; background: var(--buoy); border: 4px solid #fff; box-shadow: 0 0 0 6px rgba(255, 194, 51, 0.35), 0 2px 8px rgba(0, 0, 0, 0.6); }
+.spot { width: 26px; height: 26px; border-radius: 50%; background: var(--kelp); border: 2px solid #fff; color: #06202a; font-weight: 700; font-size: 0.85rem; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); }
 .leaflet-container { font: inherit; background: #0a1f2c; }
 .leaflet-tooltip.lbl { background: rgba(7, 24, 36, 0.9); color: var(--foam); border: 1px solid var(--line); border-radius: 8px; padding: 4px 9px; font-size: 0.9rem; box-shadow: none; }
 .leaflet-tooltip.lbl::before { display: none; }
@@ -166,6 +182,9 @@ dialog button { justify-self: start; }
   #title { font-size: 1.6rem; margin-bottom: 12px; }
   #note { max-width: none; margin-top: 12px; }
   #deck { left: 8px; right: 8px; bottom: 8px; padding: 10px 12px 12px; }
+  .spans { position: static; display: grid; width: max-content; margin: 0 auto 8px; }
+  .spans button { padding: 4px 16px; }
+  .dayrow { padding-right: 0; }
   .daylabel { font-size: 1.1rem; }
   #recdate { font-size: 0.8rem; }
   #clock { min-width: 4.6em; }
