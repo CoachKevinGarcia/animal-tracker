@@ -1,0 +1,82 @@
+[
+ {
+  "id": 6919912890,
+  "name": "Flamingo Sardinia",
+  "group": "bird",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 6354078716,
+  "name": "Whooper Swan Iceland 2025",
+  "group": "bird",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 2016993973,
+  "name": "Hornbill e-obs Cameroon",
+  "group": "bird",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 37350671,
+  "name": "Hornbill northeast India",
+  "group": "bird-past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 9291121074,
+  "name": "Chacma baboon Walton",
+  "group": "primate-past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 17629305,
+  "name": "Laikipia leopards vervets baboons",
+  "group": "primate-past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 177002088,
+  "name": "Baboon troop Bonnell",
+  "group": "primate-past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 19411459,
+  "name": "Jaguar Pantanal",
+  "group": "past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 605129389,
+  "name": "Elephants Etosha",
+  "group": "past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ },
+ {
+  "id": 4124813,
+  "name": "Black-necked crane Bhutan",
+  "group": "bird-past",
+  "sensors": null,
+  "terms_suspended": null,
+  "animals": null
+ }
+]
