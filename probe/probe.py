@@ -1,6 +1,7 @@
 """One-off probe of outside data sources, run on GitHub Actions. Not part of the site."""
 import json, math, os, sys, time, urllib.request, urllib.parse, glob
 OUT = "probe/out"
+os.makedirs(OUT, exist_ok=True)
 LOG = []
 ORIGIN = "https://coachkevingarcia.github.io"
 def log(*a):
@@ -34,14 +35,16 @@ if "a" in phase:
     show("open-meteo elevation", "https://api.open-meteo.com/v1/elevation?latitude=-19.24,0.318,-16.87,49.0956&longitude=16.30,36.91,-57.54,-122.9982")
 if "b" in phase:
     M = "https://marine-api.open-meteo.com/v1/marine?"
-    show("marine hourly now (Priscilla)", M + "latitude=32.77&longitude=-79.67&hourly=sea_surface_temperature&start_date=2026-12-22&end_date=2026-12-22&temperature_unit=fahrenheit")
-    show("marine daily mean now", M + "latitude=32.77&longitude=-79.67&daily=sea_surface_temperature_mean&start_date=2026-12-22&end_date=2026-12-22")
-    show("marine hourly 2026-06 (6 months back)", M + "latitude=27.0&longitude=-79.9&hourly=sea_surface_temperature&start_date=2026-06-10&end_date=2026-06-10")
-    show("marine hourly 2024-04", M + "latitude=34.0&longitude=-74.0&hourly=sea_surface_temperature&start_date=2024-04-03&end_date=2024-04-03")
-    show("marine hourly 2020-11", M + "latitude=45.0&longitude=-59.0&hourly=sea_surface_temperature&start_date=2020-11-20&end_date=2020-11-20")
-    show("marine hourly 2009-12 (whale)", M + "latitude=20.07&longitude=-156.16&hourly=sea_surface_temperature&start_date=2009-12-12&end_date=2009-12-12")
-    show("marine hourly 2005-09 (seal)", M + "latitude=66.44&longitude=-162.66&hourly=sea_surface_temperature&start_date=2005-09-26&end_date=2005-09-26")
-    show("archive era5 sst 2009?", "https://archive-api.open-meteo.com/v1/archive?latitude=20.07&longitude=-156.16&hourly=sea_surface_temperature&start_date=2009-12-12&end_date=2009-12-12")
+    for nm, la, lo, d in [("now Priscilla", 32.77, -79.67, "2026-12-22"), ("2026-06", 27.0, -79.9, "2026-06-10"), ("2024-04", 34.0, -74.0, "2024-04-03"), ("2020-11", 45.0, -59.0, "2020-11-20"), ("2013-10 whale", 21.0, -157.5, "2013-10-24"), ("2009-12 whale", 20.07, -156.16, "2009-12-12"), ("2009-06 seal", 66.44, -162.66, "2009-06-24"), ("2005-09 seal", 66.44, -162.66, "2005-09-26"), ("2010-01 seal ice", 62.0, -170.0, "2010-01-20")]:
+        for host, var in [(M, "daily=sea_surface_temperature_mean"), ("https://archive-api.open-meteo.com/v1/archive?", "hourly=sea_surface_temperature")]:
+            st, hd, body, dt = get(f"{host}latitude={la}&longitude={lo}&{var}&start_date={d}&end_date={d}")
+            try:
+                j = json.loads(body); v = (j.get("daily") or j.get("hourly") or {})
+                vals = v.get("sea_surface_temperature_mean") or v.get("sea_surface_temperature")
+                log(f"## sst {nm} {host[8:22]}: status {st} vals {vals[:3] if vals else vals} n={len(vals) if vals else 0} nonnull={sum(1 for x in (vals or []) if x is not None)}")
+            except Exception as e:
+                log(f"## sst {nm} {host[8:22]}: status {st} {body[:200]}")
+            time.sleep(0.3)
 if "c" in phase:
     show("opentopodata gebco2020", "https://api.opentopodata.org/v1/gebco2020?locations=32.77,-79.67|24.6934,-80.9505|34.1698,-74.1945|66.4408,-162.663|20.071,-156.158")
     time.sleep(1.2)
@@ -57,44 +60,80 @@ if "e" in phase:
     show("ERDDAP etopo point", "https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.json?altitude%5B(34.17)%5D%5B(-74.19)%5D")
 if "f" in phase:
     OV = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+    def seg_km(p, a, b):
+        c = math.cos(math.radians(p[0])); ax = (a[1] - p[1]) * c; ay = a[0] - p[0]; bx = (b[1] - p[1]) * c; by = b[0] - p[0]
+        dx = bx - ax; dy = by - ay; L = dx * dx + dy * dy
+        t = 0 if L == 0 else max(0, min(1, -(ax * dx + ay * dy) / L))
+        return math.hypot(ax + t * dx, ay + t * dy) * 111.2
     for f in ["baboon", "jaguar", "elephant"]:
         d = json.load(open(f"data/past/{f}.json"))
         pts = [p for s in d["segments"] for p in s["pts"]]
         la = [p[1] for p in pts]; lo = [p[2] for p in pts]
-        box = (min(la) - 0.03, min(lo) - 0.03, max(la) + 0.03, max(lo) + 0.03)
+        box = (min(la) - 0.05, min(lo) - 0.05, max(la) + 0.05, max(lo) + 0.05)
         log(f"## overpass {f}: bbox {box}, {len(pts)} fixes")
         bb = ",".join(f"{v:.4f}" for v in box)
-        q = f"""[out:json][timeout:120];
+        q = f"""[out:json][timeout:170];
 (
   nwr["natural"="water"]({bb});
   nwr["natural"="spring"]({bb});
-  nwr["man_made"~"^(water_well|watering_place|water_tap|reservoir_covered)$"]({bb});
-  nwr["amenity"~"^(watering_place|drinking_water)$"]({bb});
+  nwr["man_made"~"^(water_well|watering_place)$"]({bb});
+  nwr["amenity"="watering_place"]({bb});
   nwr["landuse"~"^(reservoir|basin)$"]({bb});
   way["waterway"~"^(river|stream|canal)$"]({bb});
-  nwr["natural"="wetland"]({bb});
 );
-out tags center qt;"""
+out tags geom qt;"""
         body = None
         for ov in OV:
-            st, hd, body, dt = get(ov, data=urllib.parse.urlencode({"data": q}).encode(), timeout=180)
+            st, hd, body, dt = get(ov, data=urllib.parse.urlencode({"data": q}).encode(), timeout=200)
             log(f"   {ov}: status {st}, {len(body)} bytes, {dt:.1f}s")
             if st == 200: break
             time.sleep(5)
         if not body or st != 200:
             log("   ", body[:300]); continue
         els = json.loads(body).get("elements", [])
-        kinds = {}
-        feats = []
+        kinds = {}; lines = []; names = set()
+        def thin(g, step_km=0.04):
+            out = [g[0]]
+            for p in g[1:-1]:
+                if km(out[-1], p) >= step_km: out.append(p)
+            if len(g) > 1: out.append(g[-1])
+            return [[round(p[0], 5), round(p[1], 5)] for p in out]
         for e in els:
             t = e.get("tags", {})
-            k = t.get("waterway") and "waterway=" + t["waterway"] or t.get("natural") and "natural=" + t["natural"] + ("/" + t.get("water", "") if t.get("water") else "") + ("/intermittent" if t.get("intermittent") == "yes" else "") or t.get("man_made") and "man_made=" + t["man_made"] or t.get("amenity") and "amenity=" + t["amenity"] or t.get("landuse") and "landuse=" + t["landuse"] or "other"
+            k = t.get("waterway") or t.get("water") or t.get("natural") or t.get("man_made") or t.get("amenity") or t.get("landuse") or "other"
+            if t.get("intermittent") == "yes" or t.get("seasonal") == "yes": k += "~"
             kinds[k] = kinds.get(k, 0) + 1
-            c = e.get("center") or ({"lat": e["lat"], "lon": e["lon"]} if "lat" in e else None)
-            if c: feats.append([round(c["lat"], 5), round(c["lon"], 5), k, t.get("name", "")])
+            nm = t.get("name", "")
+            if nm: names.add(nm)
+            geoms = []
+            if e["type"] == "node": geoms.append([[e["lat"], e["lon"]]])
+            elif e["type"] == "way" and e.get("geometry"): geoms.append([[g["lat"], g["lon"]] for g in e["geometry"]])
+            elif e["type"] == "relation":
+                for m in e.get("members", []):
+                    if m.get("geometry") and m.get("role") != "inner": geoms.append([[g["lat"], g["lon"]] for g in m["geometry"]])
+            for g in geoms:
+                lines.append({"k": k, "n": nm, "g": thin(g)})
         log("   kinds:", json.dumps(dict(sorted(kinds.items(), key=lambda x: -x[1]))))
-        log("   named:", [x[3] for x in feats if x[3]][:60])
-        json.dump(feats, open(f"{OUT}/water_{f}.json", "w"))
+        log("   names:", sorted(names)[:80])
+        nseg = sum(max(1, len(l["g"]) - 1) for l in lines)
+        json.dump(lines, open(f"{OUT}/water_{f}.json", "w"), separators=(",", ":"))
+        log(f"   features {len(lines)}, segments {nseg}, file {os.path.getsize(f'{OUT}/water_{f}.json')} bytes")
+        # how close do the animals get? sample fixes, perennial-looking features only vs all
+        import random
+        random.seed(1); samp = random.sample(pts, min(1500, len(pts)))
+        def nearest(p, feats):
+            best = 1e9
+            for l in feats:
+                g = l["g"]
+                if abs(g[0][0] - p[0]) > 0.6 and abs(g[-1][0] - p[0]) > 0.6: continue
+                if len(g) == 1: best = min(best, km(p, g[0]))
+                else:
+                    for i in range(len(g) - 1): best = min(best, seg_km(p, g[i], g[i + 1]))
+            return best
+        for label, feats in [("all", lines), ("no streams, no intermittent", [l for l in lines if not l["k"].endswith("~") and l["k"] != "stream"])]:
+            ds = sorted(nearest([p[1], p[2]], feats) for p in samp)
+            qq = lambda f: round(ds[int(f * (len(ds) - 1))], 2)
+            log(f"   distance to water ({label}, {len(feats)} feats): p5 {qq(.05)} p25 {qq(.25)} p50 {qq(.5)} p75 {qq(.75)} p95 {qq(.95)} km; within 0.2 km: {sum(1 for x in ds if x <= 0.2) / len(ds):.0%}")
         time.sleep(3)
 
 open(f"{OUT}/log.txt", "w").write("\n".join(LOG) + "\n")

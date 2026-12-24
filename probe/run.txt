@@ -1,2 +1,2 @@
-PHASES=abcdef
-RUN=1
+PHASES=bf
+RUN=2
