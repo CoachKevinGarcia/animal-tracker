@@ -82,6 +82,7 @@ dd { margin: 0; }
 dd small { display: block; color: var(--mist); font-size: 0.94rem; }
 #stats dd { font-weight: 700; font-variant-numeric: tabular-nums; }
 #stats dd span { font-weight: 400; color: var(--mist); }
+#stats dd small { font-weight: 400; }
 
 #history { margin-top: 26px; }
 #history h3 { font: 600 1.2rem var(--display); margin: 0 0 6px; }

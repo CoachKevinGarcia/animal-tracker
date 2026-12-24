@@ -190,10 +190,10 @@
   /* distance covered with the sun up and with it down */
   function dayNight(sub, tr) {
     const p = tr.pts, days = Math.max(1, (tr.end - tr.start) / DAY);
-    if (p.length < 2 || tr.fixes.length / days < 4 || tr.gap > 12 * 3600) return null;
+    if (p.length < 2 || tr.fixes.length / days < 4) return null;
     const o = { sun: 0, dark: 0, sunH: 0, darkH: 0 };
     for (let i = 1; i < p.length; i++) {
-      const a = p[i - 1], b = p[i], dt = b[0] - a[0]; if (dt <= 0) continue;
+      const a = p[i - 1], b = p[i], dt = b[0] - a[0]; if (dt <= 0 || dt > 8 * 3600) continue;   // a long silence tells nothing about day or night
       const d = km([a[1], a[2]], [b[1], b[2]]), n = Math.min(48, Math.max(1, Math.ceil(dt / 900)));
       const lonB = unwrap(b[2], a[2]);
       for (let k = 0; k < n; k++) {
@@ -201,6 +201,7 @@
         if (up) { o.sun += d / n; o.sunH += dt / n / 3600; } else { o.dark += d / n; o.darkH += dt / n / 3600; }
       }
     }
+    if (o.sunH + o.darkH < 0.6 * (tr.end - tr.start) / 3600) return null;
     o.read = '';
     if (o.sunH >= 2 && o.darkH >= 2 && o.sun + o.dark >= (sub.sea ? 5 : 2)) {
       const r = (o.sun / o.sunH + 1e-9) / (o.dark / o.darkH + 1e-9);
