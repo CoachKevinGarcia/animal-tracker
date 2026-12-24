@@ -68,16 +68,16 @@
   const isFav = (s) => !s.historic && store.get('fav') === subId(s);
   const STAR = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="m10 2.2 2.4 4.9 5.4.8-3.9 3.8.9 5.4L10 14.5l-4.8 2.6.9-5.4L2.2 7.9l5.4-.8Z" fill="currentColor"/></svg>';
   const VISIT_GAP = 3 * 3600;      // coming back within three hours counts as the same visit
-  let BASE = null;                 // how things stood when her visit before this one ended
+  let BASE = null, madeUp = false; // how things stood when her visit before this one ended (made up for a preview with no earlier visit)
   function snapshot() { const last = {}; for (const s of S.subjects.live) last[s.key] = lastT(s); return { t: Math.round(NOW()), ahead: ahead(), last }; }
-  function saveSeen() { if (M) store.set('seen', JSON.stringify({ base: BASE, cur: snapshot() })); }
+  function saveSeen() { if (M) store.set('seen', JSON.stringify({ base: madeUp ? null : BASE, cur: snapshot() })); }
   function loadSeen() {
     let seen = null; try { seen = JSON.parse(store.get('seen') || 'null'); } catch (e) { /* start over */ }
     const ok = (x) => x && typeof x.t === 'number' ? x : null;
     const cur = seen && ok(seen.cur);
     BASE = cur && NOW() - cur.t >= VISIT_GAP ? cur : seen && ok(seen.base) || null;
     saveSeen();
-    if (!BASE && PREVIEW) BASE = { t: NOW() - DAY, ahead: ahead(), last: {} };
+    if (!BASE && PREVIEW) { madeUp = true; BASE = { t: NOW() - DAY, ahead: ahead(), last: {} }; }
   }
   /* how far an animal has gone since then; for a live animal that means the positions that have come in since */
   function movedSince(s) {
