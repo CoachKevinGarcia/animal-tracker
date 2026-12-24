@@ -1,39 +1,4 @@
-## sst now Priscilla marine-api.ope: status 200 vals [14.1] n=1 nonnull=1
-## sst now Priscilla archive-api.op: status 200 vals [11.1, 11.1, 11.1] n=24 nonnull=24
-## sst 2026-06 marine-api.ope: status 0 b"URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))"
-## sst 2026-06 archive-api.op: status 200 vals [28.8, 28.8, 28.7] n=24 nonnull=24
-## sst 2024-04 marine-api.ope: status 200 vals [23.3] n=1 nonnull=1
-## sst 2024-04 archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## sst 2020-11 marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2020-11 archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## sst 2013-10 whale marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2013-10 whale archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## sst 2009-12 whale marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2009-12 whale archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## sst 2009-06 seal marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2009-06 seal archive-api.op: status 0 b"URLError(TimeoutError('_ssl.c:994: The handshake operation timed out'))"
-## sst 2005-09 seal marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2005-09 seal archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## sst 2010-01 seal ice marine-api.ope: status 200 vals [None] n=1 nonnull=0
-## sst 2010-01 seal ice archive-api.op: status 200 vals [None, None, None] n=24 nonnull=0
-## overpass baboon: bbox (0.1799, 36.790800000000004, 0.46849999999999997, 37.011599999999994), 45527 fixes
-   https://overpass-api.de/api/interpreter: status 200, 281232 bytes, 41.9s
-   kinds: {"stream~": 21, "pond": 12, "river": 10, "stream": 9, "reservoir": 9, "basin~": 4, "basin": 4, "river~": 3, "water": 2, "water_well": 1, "shallow": 1, "lake": 1}
-   names: ['Nanyuki', 'Ngare Ngiro']
-   features 77, segments 3318, file 65928 bytes
-   distance to water (all, 77 feats): p5 0.02 p25 0.26 p50 0.35 p75 0.91 p95 1.82 km; within 0.2 km: 16%
-   distance to water (no streams, no intermittent, 40 feats): p5 0.02 p25 0.26 p50 0.35 p75 0.92 p95 1.84 km; within 0.2 km: 16%
-## overpass jaguar: bbox (-17.2928, -57.674, -16.7781, -57.284200000000006), 22395 fixes
-   https://overpass-api.de/api/interpreter: status 200, 1042012 bytes, 0.9s
-   kinds: {"water": 74, "lake": 34, "river": 29, "pond": 1, "stream": 1}
-   names: ['Rio Bracinho', 'Rio Cassange', 'Rio Conceição', 'Rio Formoso', 'Rio Paraguai', 'Rio Sararé']
-   features 121, segments 9271, file 207957 bytes
-   distance to water (all, 121 feats): p5 0.01 p25 0.05 p50 0.1 p75 0.34 p95 1.24 km; within 0.2 km: 62%
-   distance to water (no streams, no intermittent, 120 feats): p5 0.01 p25 0.05 p50 0.11 p75 0.34 p95 1.28 km; within 0.2 km: 62%
-## overpass elephant: bbox (-19.521800000000002, 14.567599999999999, -18.4606, 16.8169), 32586 fixes
-   https://overpass-api.de/api/interpreter: status 200, 983164 bytes, 0.8s
-   kinds: {"water_well": 153, "water~": 108, "stream~": 94, "lake~": 65, "water": 59, "reservoir": 21, "river~": 16, "pond": 10, "pond~": 9, "basin": 5, "lake": 5, "reservoir~": 4, "basin~": 2, "watering_place": 1, "pan~": 1, "stream": 1, "waterhole~": 1, "watering_place~": 1}
-   names: ['Adamax Pan', 'Agab', 'Andoni Waterhole', 'Arendsnes Waterhole', 'Aus Waterhole', 'Batia', 'Bitterwater Waterhole', 'Brakpan', 'Charagas', 'Charitsaub', 'Charl Marais Dam', 'Duikerdrink Waterhole', 'Duineveld Waterhole', 'Duiwelsvuur Waterhole', 'Dungaries', 'Eindpaal', 'Ekuma', 'Etosha Pan', 'Gaseb Waterhole', 'Gemsbokvlakte Waterhole', 'Goas', 'Gobaub', 'Gonob', 'Grunewald', 'Helio', 'Homob Waterhole', 'Jakkalswater Waterhole', 'Kamaseb', 'Kapupuhedi Waterhole', 'Koinseb', 'Leeukamp', 'Moringa', 'Natco', 'Natukanaoka Pan', 'Nebrowni Waterhole', 'New Olifrantrus Waterhole', 'Ngandjela Pan', 'Ngobib', 'Nipele', 'Nomab', 'Noniams', 'Nuamses', 'Okahakana', 'Okatjongeama', 'Okaukuejo', 'Okavao Waterhole', 'Okondeka (natural waterhole)', 'Okotumare', 'Olifantsbad', 'Olifantsrus Waterhole', 'Ombika', 'Onangombati', 'Onautinda', 'Onautinda Natural Waterhole', 'Ondongab', 'Oshigambo', 'Otjivalunda Saltpan #1', 'Otjivalunda Saltpan #2', "Ozonjuitji m'Bari", 'Paradyspan', 'Pionierdam', 'Rietfontein', 'Salvadora', 'Sonderkop Waterhole', 'Sueda', 'Tobieroen Waterhole', 'Tsam', 'Waterhole']
-   features 552, segments 8584, file 206188 bytes
-   distance to water (all, 552 feats): p5 0.37 p25 1.59 p50 3.21 p75 5.55 p95 11.22 km; within 0.2 km: 3%
-   distance to water (no streams, no intermittent, 254 feats): p5 0.83 p25 3.53 p50 6.56 p75 12.55 p95 31.11 km; within 0.2 km: 2%
+   seal 53608 days 0-19: status 503 b'Error {\n    code=503;\n    message="Service Unavailable: There was a (temporary?) problem.  Wait a minute, then try again'
+## oisst seal: 206 requests, 3786 days, 20 without a value, 423s; first days of 74627: [1.0, 1.4, 2.0, 2.2, 2.5, 1.7, 0.3, 0.9]
+   whale 77252 days 0-19: status 503 b'Error {\n    code=503;\n    message="Service Unavailable: There was a (temporary?) problem.  Wait a minute, then try again'
+## oisst whale: 65 requests, 989 days, 20 without a value, 165s; first days of 94818: [25.6, 25.7, 25.5, 25.3, 25.0, 25.2, 25.3, 25.2]
