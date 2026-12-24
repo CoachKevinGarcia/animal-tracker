@@ -846,6 +846,7 @@
     $('#roster').hidden = true; $('#detail').hidden = false;
     renderDetail();
     $('#side').scrollTop = 0;
+    if (window.innerWidth <= 860) window.scrollTo(0, 0);   // on a phone the list sits below the globe: bring the map back into view
     const open = () => {
       if (S.sel !== sub) return;
       app.dataset.view = 'map';
@@ -994,7 +995,6 @@
       btn.textContent = i === steps.length - 1 ? tw.done : tw.next;
       if (target) target.scrollIntoView({ block: 'center' });
       place(); setTimeout(place, 80); setTimeout(place, 450);
-      btn.focus({ preventScroll: true });
     };
     const end = () => {
       touring = false; store.set('tour', '1');
