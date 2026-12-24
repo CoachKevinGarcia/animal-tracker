@@ -1,0 +1,2 @@
+PHASES=abcdef
+RUN=1
