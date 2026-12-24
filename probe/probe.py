@@ -136,4 +136,55 @@ out tags geom qt;"""
             log(f"   distance to water ({label}, {len(feats)} feats): p5 {qq(.05)} p25 {qq(.25)} p50 {qq(.5)} p75 {qq(.75)} p95 {qq(.95)} km; within 0.2 km: {sum(1 for x in ds if x <= 0.2) / len(ds):.0%}")
         time.sleep(3)
 
+if "g" in phase:
+    import datetime
+    E = "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21Agg_LonPM180.csv0?sst"
+    snap = lambda v: round(round((v - 0.125) / 0.25) * 0.25 + 0.125, 3)
+    for slot in ["seal", "whale"]:
+        d = json.load(open(f"data/past/{slot}.json")); out = {}; nreq = 0; nnull = 0; ntot = 0; t00 = time.time()
+        for s in d["segments"]:
+            y, m, dd = map(int, s["rec_start"].split("-")); base = datetime.date(y, m, dd)
+            per = {}
+            for p in s["pts"]:
+                k = p[0] // 86400
+                per.setdefault(k, []).append(p)
+            pos = {}
+            for k, ps in per.items():
+                q = min(ps, key=lambda p: abs(p[0] % 86400 - 43200)); pos[k] = (q[1], q[2])
+            # days without a fix borrow the nearest day's place
+            keys = sorted(pos); vals = [None] * s["days"]
+            place = [pos[min(keys, key=lambda k: abs(k - i))] for i in range(s["days"])] if keys else []
+            i = 0
+            while i < len(place):
+                j = i; la0 = la1 = place[i][0]; lo0 = lo1 = place[i][1]
+                while j + 1 < len(place) and j + 1 - i < 20:
+                    a, b = place[j + 1]
+                    if max(la1, a) - min(la0, a) > 6 or max(lo1, b) - min(lo0, b) > 12: break
+                    j += 1; la0 = min(la0, a); la1 = max(la1, a); lo0 = min(lo0, b); lo1 = max(lo1, b)
+                A0, A1 = max(-89.875, snap(la0) - 0.5), min(89.875, snap(la1) + 0.5); B0, B1 = max(-179.875, snap(lo0) - 0.5), min(179.875, snap(lo1) + 0.5)
+                d0 = base + datetime.timedelta(days=i); d1 = base + datetime.timedelta(days=j)
+                url = E + urllib.parse.quote(f"[({d0}T12:00:00Z):1:({d1}T12:00:00Z)][(0.0)][({A0}):1:({A1})][({B0}):1:({B1})]")
+                st, hd, body, dt_ = get(url, timeout=120); nreq += 1
+                if st != 200:
+                    time.sleep(3); st, hd, body, dt_ = get(url, timeout=120); nreq += 1
+                grid = {}
+                if st == 200:
+                    for line in body.decode("utf-8", "replace").splitlines():
+                        c = line.split(",")
+                        if len(c) < 5 or c[4] in ("", "NaN"): continue
+                        grid.setdefault(c[0][:10], []).append((float(c[2]), float(c[3]), float(c[4])))
+                else:
+                    log(f"   {slot} {s['tag']} days {i}-{j}: status {st} {body[:120]}")
+                for k in range(i, j + 1):
+                    cells = grid.get(str(base + datetime.timedelta(days=k)))
+                    if cells:
+                        a, b = place[k]; best = min(cells, key=lambda c: (c[0] - a) ** 2 + ((c[1] - b) * math.cos(math.radians(a))) ** 2)
+                        if km((a, b), (best[0], best[1])) <= 80: vals[k] = round(best[2], 1)
+                i = j + 1
+                time.sleep(0.15)
+            out[s["tag"]] = vals; ntot += len(vals); nnull += sum(1 for v in vals if v is None)
+        json.dump(out, open(f"{OUT}/sst_{slot}.json", "w"), separators=(",", ":"))
+        first = d["segments"][0]["tag"]
+        log(f"## oisst {slot}: {nreq} requests, {ntot} days, {nnull} without a value, {time.time() - t00:.0f}s; first days of {first}: {out[first][:8]}")
+
 open(f"{OUT}/log.txt", "w").write("\n".join(LOG) + "\n")

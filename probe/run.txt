@@ -1,2 +1,2 @@
-PHASES=bf
-RUN=2
+PHASES=g
+RUN=3
