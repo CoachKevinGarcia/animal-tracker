@@ -707,7 +707,7 @@
       if (refit !== false && tr.pts.length) {
         const b = L.latLngBounds(tr.pts.map(LL));
         const small = window.innerWidth <= 860;
-        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 190 : 170], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
+        map.fitBounds(b.pad(0.25), { paddingBottomRight: [20, small ? 250 : 190], paddingTopLeft: [20, 20], maxZoom: s.sea ? SEA_ZOOM : LAND_ZOOM, animate: false });
       }
     }
     const mid = posAt(s, Math.min(S.day + DAY / 2, lastT(s)));
@@ -901,6 +901,13 @@
     store.set('name:' + S.sel.key, v && v !== S.sel.defName ? v : null);
     renderDetail(); renderRoster();
     if (here) here.setTooltipContent(nameOf(S.sel));
+  });
+
+  /* opened from the home screen there is no reload button: come back after a while and the page fetches fresh data */
+  let hiddenAt = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) hiddenAt = Date.now();
+    else if (hiddenAt && Date.now() - hiddenAt > 30 * 60000) location.reload();
   });
 
   /* ---------------- start ---------------- */
