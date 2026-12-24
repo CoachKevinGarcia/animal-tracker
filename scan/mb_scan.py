@@ -225,6 +225,7 @@ def look_at_study(st, group, deep=False):
             lasts.append((p[-1][0], n, p[-1][1], p[-1][2], v.get("sci")))
     lasts.sort(reverse=True)
     row["answered"] = len(got)
+    row["latest_by_animal"] = {x[1]: [iso(x[0]), x[4]] for x in lasts[:45]}
     row["species"] = sorted({x[4] for x in lasts if x[4]})
     if lasts:
         row["newest"] = iso(lasts[0][0])
@@ -286,6 +287,32 @@ def main():
                 say("out of time in", group)
                 break
         save("candidates.json", rows)
+    if "round2" in PHASES:
+        rows = []
+
+        def storks(sid, key):
+            names = individuals(sid) or []
+            alive = [n for n in names if " + " not in n]
+            say(key, "listed", len(names), "without a plus sign", len(alive))
+            if alive:
+                deep_look(sid, alive, 120, key)
+
+        storks(212096177, "storks_oberschwaben")
+        for sid, name, group, deep in [(6919912890, "Flamingo Sardinia", "bird", True), (6354078716, "Whooper Swan Iceland 2025", "bird", True),
+                                       (2016993973, "Hornbill e-obs Cameroon", "bird", True), (37350671, "Hornbill northeast India", "bird-past", True),
+                                       (9291121074, "Chacma baboon Walton", "primate-past", True), (17629305, "Laikipia leopards vervets baboons", "primate-past", True),
+                                       (177002088, "Baboon troop Bonnell", "primate-past", True), (19411459, "Jaguar Pantanal", "past", True),
+                                       (605129389, "Elephants Etosha", "past", True), (4124813, "Black-necked crane Bhutan", "bird-past", True)]:
+            if left() < 600:
+                say("skipping", name)
+                continue
+            try:
+                rows.append(look_at_study({"id": sid, "name": name}, group, deep))
+            except Exception as e:  # noqa
+                say("study", sid, "error", repr(e)[:160])
+            save("candidates2.json", rows)
+        if left() > 120:
+            storks(24442409, "storks_bavaria")
     save("done.json", {"finished": iso(time.time()), "seconds": round(time.time() - T0)})
 
 

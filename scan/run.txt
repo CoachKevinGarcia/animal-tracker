@@ -1,3 +1,2 @@
-# settings for scan/mb_scan.py; changing this file starts a new scan
-SCAN_PHASES=eagles,storks,studies,cands
-SCAN_MINUTES=44
+SCAN_PHASES=round2
+SCAN_MINUTES=40
