@@ -1,0 +1,370 @@
+{
+ "_labels": {
+  "season": "This time of year"
+ },
+ "Chelonia mydas": {
+  "title": "About green sea turtles",
+  "rows": [
+   [
+    "Size",
+    "3 to 4 ft long, 300 to 350 lb (0.9 to 1.2 m, 136 to 159 kg)"
+   ],
+   [
+    "Eats",
+    "Seagrass and algae"
+   ],
+   [
+    "Roams",
+    "Hundreds to thousands of miles between feeding grounds and nesting beaches. Florida nesters tracked by scientists settled 15 to 126 mi (24 to 204 km) from their beach."
+   ],
+   [
+    "Good to know",
+    "Can live 70 years or more."
+   ]
+  ],
+  "seasons": [
+   [
+    "06-01",
+    "09-30",
+    "Nesting season on Florida beaches. A female comes ashore to nest every two to three years."
+   ],
+   [
+    "10-01",
+    "05-31",
+    "Outside nesting season, Florida green turtles stay near one feeding ground and graze on seagrass."
+   ]
+  ]
+ },
+ "Dermochelys coriacea": {
+  "title": "About leatherback sea turtles",
+  "rows": [
+   [
+    "Size",
+    "5 to 6 ft long, 750 to 1,000 lb (1.5 to 1.8 m, 340 to 454 kg)"
+   ],
+   [
+    "Eats",
+    "Jellyfish and other soft-bodied sea animals"
+   ],
+   [
+    "Roams",
+    "Some swim more than 10,000 mi (16,000 km) a year between nesting and feeding grounds."
+   ],
+   [
+    "Good to know",
+    "Dives to about 4,000 ft (1,200 m) and can stay down up to 85 minutes."
+   ]
+  ],
+  "seasons": [
+   [
+    "03-01",
+    "07-31",
+    "Nesting season in Florida, mostly from March through July."
+   ],
+   [
+    "08-01",
+    "02-29",
+    "Between nesting seasons, Florida leatherbacks roam the Atlantic coast as far north as Canada, feeding on jellyfish."
+   ]
+  ]
+ },
+ "Carcharodon carcharias": {
+  "title": "About white sharks",
+  "rows": [
+   [
+    "Size",
+    "Males grow 11 to 13 ft (3.4 to 4 m), females 15 to 16 ft (4.6 to 4.9 m). The largest weigh more than 4,000 lb (1,800 kg)."
+   ],
+   [
+    "Eats",
+    "Fish, smaller sharks and rays when young. Bigger sharks also hunt seals and feed on dead whales."
+   ],
+   [
+    "Roams",
+    "Atlantic white sharks make a round trip each year between Canada or New England and the southeastern US."
+   ],
+   [
+    "Good to know",
+    "Can live 70 years or more."
+   ]
+  ],
+  "seasons": [
+   [
+    "07-01",
+    "10-15",
+    "Summer and early fall off New England and Atlantic Canada, near seal colonies."
+   ],
+   [
+    "10-16",
+    "11-30",
+    "Heading south as the water cools."
+   ],
+   [
+    "12-01",
+    "05-15",
+    "Wintering between Cape Hatteras and the Gulf of Mexico."
+   ],
+   [
+    "05-16",
+    "06-30",
+    "Heading back north."
+   ]
+  ]
+ },
+ "Haliaeetus leucocephalus": {
+  "title": "About bald eagles",
+  "rows": [
+   [
+    "Size",
+    "28 to 38 in long with a wingspan near 80 in (71 to 96 cm, wingspan 204 cm). 6.6 to 14 lb (3 to 6.3 kg)."
+   ],
+   [
+    "Eats",
+    "Mostly fish, especially salmon. Also birds, small mammals and carrion."
+   ],
+   [
+    "Roams",
+    "Eagles from the Vancouver area fly a round trip of 1,900 to 3,100 mi (3,000 to 5,000 km) north each summer, up to 124 mi (200 km) in a day."
+   ],
+   [
+    "Good to know",
+    "The oldest known wild bald eagle was at least 38."
+   ]
+  ],
+  "seasons": [
+   [
+    "07-01",
+    "09-20",
+    "Summer trip north for the early salmon runs in Alaska and northern British Columbia."
+   ],
+   [
+    "09-21",
+    "10-31",
+    "Returning to the Fraser River delta near Vancouver."
+   ],
+   [
+    "11-01",
+    "02-20",
+    "Winter gathering. Thousands of eagles feed on spawned-out salmon along the rivers near Vancouver. Nest building starts in January."
+   ],
+   [
+    "02-21",
+    "06-30",
+    "Nesting season. Eggs are laid from late February through March and hatch in April."
+   ]
+  ]
+ },
+ "Ciconia ciconia": {
+  "title": "About white storks",
+  "rows": [
+   [
+    "Size",
+    "37 to 43 in tall with a wingspan up to 7.2 ft (95 to 110 cm, wingspan 2.2 m). 6.6 to 9.9 lb (3 to 4.5 kg)."
+   ],
+   [
+    "Eats",
+    "Mice, frogs, reptiles, earthworms and insects"
+   ],
+   [
+    "Roams",
+    "Storks from western Germany fly about 620 mi (1,000 km) to Spain for the winter. Some go on to Africa, nearly 2,500 mi (4,000 km)."
+   ],
+   [
+    "Good to know",
+    "Storks have almost no voice. They greet each other by clattering their bills."
+   ]
+  ],
+  "seasons": [
+   [
+    "08-01",
+    "01-31",
+    "Storks from western Germany leave in August. Many now spend the winter in Spain, feeding in rice fields and at landfills, instead of crossing to Africa."
+   ],
+   [
+    "02-01",
+    "03-31",
+    "Returning to the nest in Germany. The first storks are back in February."
+   ],
+   [
+    "04-01",
+    "07-31",
+    "Nesting season. Eggs are laid in April or May and the young stay in the nest about two months."
+   ]
+  ]
+ },
+ "Erignathus barbatus": {
+  "title": "About bearded seals",
+  "rows": [
+   [
+    "Size",
+    "7 to 8 ft long, 575 to 800 lb (2.1 to 2.4 m, 261 to 363 kg)"
+   ],
+   [
+    "Eats",
+    "Shrimp, crabs, clams and fish from the sea floor"
+   ],
+   [
+    "Roams",
+    "North and south each year with the sea ice, through the Bering Strait."
+   ],
+   [
+    "Good to know",
+    "Finds food on the sea floor with its long whiskers."
+   ]
+  ],
+  "seasons": [
+   [
+    "10-20",
+    "12-10",
+    "Moving south through the Bering Strait as the sea ice spreads."
+   ],
+   [
+    "12-11",
+    "03-14",
+    "Wintering in the Bering Sea, near the edge of the ice."
+   ],
+   [
+    "03-15",
+    "05-31",
+    "Pupping season. Pups are born on the ice from mid-March to May."
+   ],
+   [
+    "06-01",
+    "10-19",
+    "Summer and early fall in the north, along the edge of the Arctic ice. Young seals often stay near the coast."
+   ]
+  ]
+ },
+ "Pseudorca crassidens": {
+  "title": "About false killer whales",
+  "rows": [
+   [
+    "Size",
+    "Females reach 16 ft (4.9 m) and males almost 20 ft (6.1 m). Up to 3,000 lb (1,360 kg)."
+   ],
+   [
+    "Eats",
+    "Fish and squid. In Hawaii they catch tuna and mahi mahi."
+   ],
+   [
+    "Roams",
+    "Tagged whales in Hawaii swam about 2,050 mi (3,300 km) in a month while staying within about 260 mi (420 km) of where they were tagged."
+   ],
+   [
+    "Good to know",
+    "They share their catch with each other."
+   ]
+  ],
+  "seasons": [
+   [
+    "01-01",
+    "12-31",
+    "Hawaii's island false killer whales do not migrate. They stay within about 50 mi (80 km) of the islands all year."
+   ]
+  ]
+ },
+ "Papio anubis": {
+  "title": "About olive baboons",
+  "rows": [
+   [
+    "Size",
+    "Males stand about 28 in (70 cm) at the shoulder and weigh about 53 lb (24 kg). Females weigh about 28 to 32 lb (13 to 15 kg)."
+   ],
+   [
+    "Eats",
+    "Almost anything. Mostly roots, fruit, grass and seeds, plus small animals."
+   ],
+   [
+    "Roams",
+    "About 3.5 mi (5.6 km) a day inside a home range of about 17 sq mi (44 sq km)."
+   ],
+   [
+    "Good to know",
+    "At night the troop sleeps up in trees or on rocky outcrops."
+   ]
+  ],
+  "seasons": [
+   [
+    "12-01",
+    "03-15",
+    "Dry season in this part of Kenya. January is usually the driest month."
+   ],
+   [
+    "03-16",
+    "05-31",
+    "The main rains, heaviest in April and May."
+   ],
+   [
+    "06-01",
+    "11-30",
+    "More rain comes in July and August and again in October and November."
+   ]
+  ]
+ },
+ "Panthera onca": {
+  "title": "About jaguars",
+  "rows": [
+   [
+    "Size",
+    "126 to 249 lb (57 to 113 kg). Body 3.7 to 6.1 ft (1.1 to 1.9 m) long, plus the tail."
+   ],
+   [
+    "Eats",
+    "In the Pantanal: caiman, peccaries and cattle, plus fish and turtles."
+   ],
+   [
+    "Roams",
+    "Pantanal jaguars keep home ranges of about 20 sq mi (52 sq km) for females and 56 sq mi (144 sq km) for males, covering 3.5 to 10 mi (6 to 16 km) a day."
+   ],
+   [
+    "Good to know",
+    "Has the strongest bite of any cat for its size, and loves the water."
+   ]
+  ],
+  "seasons": [
+   [
+    "10-01",
+    "03-31",
+    "Flood season. Rivers spill across the Pantanal, caiman spread out with the water, and jaguars hunt more of them."
+   ],
+   [
+    "04-01",
+    "09-30",
+    "Dry season. The water drains back and jaguars range wider."
+   ]
+  ]
+ },
+ "Loxodonta africana": {
+  "title": "About elephants",
+  "rows": [
+   [
+    "Size",
+    "Bulls stand 9.5 to 12 ft (2.9 to 3.7 m) at the shoulder and weigh about 13,000 lb (6,000 kg). Cows weigh about 6,100 lb (2,800 kg)."
+   ],
+   [
+    "Eats",
+    "Leaves, bark and branches, and grass when it is green."
+   ],
+   [
+    "Roams",
+    "In the dry season Etosha's elephants stay within about 2.5 mi (4 km) of water. In the rains they spread out over much larger areas."
+   ],
+   [
+    "Good to know",
+    "Sleeps only about 3 to 5 hours a day. The herd is led by an older female."
+   ]
+  ],
+  "seasons": [
+   [
+    "05-01",
+    "10-31",
+    "Dry season. Elephants drink every day, mostly in the evening and at night."
+   ],
+   [
+    "11-01",
+    "04-30",
+    "Rainy season. Rain fills pools across the park and elephants spread out to new areas. The heaviest rain falls in January and February."
+   ]
+  ]
+ }
+}
