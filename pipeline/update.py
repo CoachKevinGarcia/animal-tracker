@@ -133,6 +133,99 @@ def parse_iso(s):
     try: return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
     except Exception: return None
 
+# ---------------------------------------------------------------- Movebank
+MB = "https://www.movebank.org/movebank/service/public/json"
+MB_UA = "animal-tracker-gift/1.0 (personal non-commercial gift site)"
+_mb_last = 0.0
+MB_TEST = None  # tests swap this for a stand-in
+
+def mb_get(params, timeout=240, tries=3):
+    """Movebank's public feed. One request at a time with a pause: it refuses quick repeats."""
+    global _mb_last
+    if MB_TEST: return MB_TEST(params)
+    if OFFLINE: return None
+    url = MB + "?" + urllib.parse.urlencode(params, doseq=True, quote_via=urllib.parse.quote)
+    for i in range(tries):
+        wait = 6 - (time.time() - _mb_last)
+        if wait > 0: time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": MB_UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read()
+            _mb_last = time.time()
+            if b"rate limiting" in body[:300]:
+                print("  movebank: asked to slow down, waiting 90 s", flush=True); time.sleep(90); continue
+            return json.loads(body)
+        except Exception as e:  # noqa
+            _mb_last = time.time()
+            print("  movebank fetch failed:", repr(e)[:160], flush=True)
+            time.sleep(30 + 45 * i)
+    return None
+
+def mb_locs(study, names, **kw):
+    """{name: [[t_sec, lat, lon], ...]} for the named animals, or None when Movebank did not answer."""
+    j = mb_get(dict({"study_id": study, "individual_local_identifiers": names, "sensor_type": "gps"}, **kw))
+    if not isinstance(j, dict): return None
+    out = {n: [] for n in names}
+    for ind in j.get("individuals", []):
+        lst = out.setdefault(ind.get("individual_local_identifier"), [])
+        for l in ind.get("locations") or []:
+            try: lst.append([l["timestamp"] / 1000.0, float(l["location_lat"]), float(l["location_long"])])
+            except Exception: pass
+    return out
+
+def mb_names(study):
+    j = mb_get({"entity_type": "individual", "study_id": study}, tries=2)
+    return [x.get("local_identifier") for x in j if x.get("local_identifier")] if isinstance(j, list) else []
+
+def mb_tid(study, name):
+    return "mb-%s-%s" % (study, re.sub(r"[^a-z0-9]+", "-", str(name).lower()).strip("-")[:40])
+
+def mb_display(name):
+    """'Louis / DER AU050 (eobs 3264)' is shown as 'Louis'."""
+    return re.sub(r"\s*\+\s*$", "", str(name).split(" / ")[0]).strip() or str(name)
+
+def mb_track(c, name):
+    study = c["study"]
+    tid = mb_tid(study, name)
+    path = os.path.join(DATA, "tracks", tid + ".json")
+    old = jload(path, {})
+    have = old.get("pts") or []
+    start = have[-1][0] - 86400 if have else NOW.timestamp() - c.get("history_days", 45) * 86400
+    life = bool(old.get("life"))
+    if c.get("life_daily") and not life:
+        # once: the whole life at about one fix a day, so years of travel fit in a small file
+        g0 = mb_locs(study, [name], event_reduction_profile="EURING_01")
+        r0 = (g0 or {}).get(name)
+        if r0:
+            first = have[0][0] if have else start
+            have = merge(clean([q for q in r0 if q[0] < first], c["vmax_kmh"], bin_s=3600), have)
+            life = True
+    got = mb_locs(study, [name], timestamp_start=int(start * 1000), timestamp_end=int(NOW.timestamp() * 1000))
+    raw = (got or {}).get(name)
+    if raw:
+        pts = merge([p for p in have if p[0] < start], clean(raw, c["vmax_kmh"], bin_s=c.get("bin_s", 900)))
+    else:
+        pts = have
+        if got is None: print("  movebank gave no answer for", name, "- keeping what we have", flush=True)
+    rec = {"id": tid, "name": mb_display(name), "species": c["species"], "sci": c["sci"], "group": c["group"],
+           "info": {"name": mb_display(name), "tag": str(name)}, "source": c["credit"], "pts": pts}
+    if life: rec["life"] = True
+    jsave(path, rec)
+    return rec
+
+def mb_fresh(c, used, days=5):
+    """Another animal in the same study that reported in the last few days: (name, last_t) or None."""
+    names = [n for n in mb_names(c["study"]) if n not in used and " + " not in n]
+    best = None
+    for i in range(0, min(len(names), 48), 8):
+        got = mb_locs(c["study"], names[i:i + 8], max_events_per_individual=1) or {}
+        for n, pts in got.items():
+            if pts and n in names:
+                t = max(p[0] for p in pts)
+                if NOW.timestamp() - t <= days * 86400 and (best is None or t > best[1]): best = (n, t)
+    return best
+
 # ---------------------------------------------------------------- photos
 def wiki_photo(title, photos):
     """Lead photo of the species' Wikipedia article, saved with its credit."""
@@ -225,6 +318,50 @@ def build_past(cfg_slot, adoption):
     print("past", cfg_slot["slot"], "segments", len(segs), "total days", start, "first:", [(s["tag"], s["days"], s["per_day"]) for s in segs[:5]])
     return out
 
+def build_past_mb(c):
+    """Past animals from a Movebank study: each animal's longest unbroken stretch, one after another."""
+    out_path = os.path.join(DATA, "past", c["slot"] + ".json")
+    prev = jload(out_path)
+    if prev and prev.get("key") == c["key"] and prev.get("v") == 4 and prev.get("segments"): return prev
+    names = c.get("animals") or mb_names(c["study"])
+    segs, total = [], 0
+    for n in names[:c.get("max_animals", 12)]:
+        got = mb_locs(c["study"], [n])
+        raw = (got or {}).get(n)
+        if not raw:
+            print("  past", c["slot"], "nothing for", n, flush=True); continue
+        pts = clean(raw, c["vmax_kmh"], bin_s=c.get("bin_s", 3600))
+        if len(pts) < 30: continue
+        runs, cur = [], [pts[0]]
+        for q in pts[1:]:
+            if q[0] - cur[-1][0] > c.get("max_gap_days", 4) * 86400: runs.append(cur); cur = []
+            cur.append(q)
+        runs.append(cur)
+        run = max(runs, key=lambda r: r[-1][0] - r[0][0])
+        day0 = int(run[0][0] // 86400 * 86400) + 86400
+        run = [q for q in run if q[0] >= day0]
+        if len(run) < 30: continue
+        days = int((run[-1][0] - day0) // 86400)
+        if days < c.get("min_days", 14): continue
+        days = min(days, c.get("max_days_each", 400))
+        run = [q for q in run if q[0] < day0 + days * 86400]
+        segs.append({"tag": mb_display(n), "sex": "", "stage": "", "rec_start": dt.datetime.fromtimestamp(day0, dt.timezone.utc).strftime("%Y-%m-%d"), "days": days,
+                     "pts": [[int(q[0] - day0), q[1], q[2]] for q in run], "per_day": round(len(run) / days, 1)})
+        total += days
+        print("  past", c["slot"], mb_display(n), "days", days, "points", len(run), flush=True)
+        if total >= c.get("max_days", 1500): break
+    if not segs:
+        print("  past", c["slot"], "has no usable tracks yet", flush=True)
+        return prev or {"v": 4, "slot": c["slot"], "key": c["key"], "species": c["species"], "sci": c["sci"], "total_days": 0, "segments": []}
+    segs.sort(key=lambda s: -(s["days"] * min(s["per_day"], 6)))
+    start = 0
+    for sg in segs:
+        sg["start_day"] = start; start += sg["days"]
+    out = {"v": 4, "slot": c["slot"], "key": c["key"], "species": c["species"], "sci": c["sci"], "total_days": start, "segments": segs}
+    jsave(out_path, out)
+    print("past", c["slot"], "segments", len(segs), "total days", start)
+    return out
+
 # ---------------------------------------------------------------- main
 def main():
     cfg = jload(os.path.join(ROOT, "pipeline", "config.json"))
@@ -239,10 +376,12 @@ def main():
     used.update(c["id"] for c in cfg["live"])
     live_out = []
     for c in cfg["live"]:
-        slot = state["slots"].setdefault(c["slot"], {"current": {"source": c["source"], "id": c["id"], "since": max(adoption, today) if today > adoption else adoption}, "history": [], "events": []})
+        src = c["source"]
+        slot = state["slots"].setdefault(c["slot"], {"current": {"source": src, "id": c["id"], "since": max(adoption, today) if today > adoption else adoption}, "history": [], "events": []})
         cur = slot["current"]
 
         def pull(aid):
+            if src == "movebank": return mb_track(c, aid)
             raw = oc_track(aid)
             path = os.path.join(DATA, "tracks", "oc-%d.json" % aid)
             old = jload(path, {})
@@ -255,35 +394,58 @@ def main():
             jsave(path, rec)
             return rec
 
-        rec = pull(cur["id"])
-        last_t = rec["pts"][-1][0] if rec["pts"] else 0
-        silent = (NOW.timestamp() - last_t) / 86400 if last_t else 9999
-        print(c["slot"], rec["name"], "points", len(rec["pts"]), "silent days", round(silent, 1), flush=True)
-        if silent > cfg["silent_days"] and listing:
+        def another():
+            """A fresh animal of the same kind for this slot: (id, name) or None."""
+            if src == "movebank":
+                f = mb_fresh(c, used)
+                return (f[0], mb_display(f[0])) if f else None
+            if not listing: return None
             want = (listing.get(cur["id"]) or rec["info"]).get("species"); cat = (listing.get(cur["id"]) or rec["info"]).get("cat")
             def fresh(a):
                 t = parse_iso(a.get("last_move") or ""); return t is not None and (NOW - t).days <= 5 and a["id"] not in used
             cands = [a for a in listing.values() if fresh(a) and a.get("species") == want] or [a for a in listing.values() if fresh(a) and a.get("cat") == cat]
-            if cands:
-                new = max(cands, key=lambda a: a["last_move"])
-                slot["history"].append({"id": cur["id"], "track": rec["id"], "name": rec["name"], "species": rec["species"], "from": cur["since"], "to": today})
-                slot["events"].append({"n": len(slot["events"]) + 1, "date": today, "from": rec["name"], "to": new["name"]})
-                slot["current"] = cur = {"source": "ocearch", "id": new["id"], "since": today}
-                used.add(new["id"])
-                rec = pull(new["id"])
-                print("  swapped to", rec["name"], flush=True)
+            if not cands: return None
+            new = max(cands, key=lambda a: a["last_move"])
+            return (new["id"], new["name"])
+
+        try:
+            rec = pull(cur["id"])
+            last_t = rec["pts"][-1][0] if rec["pts"] else 0
+            silent = (NOW.timestamp() - last_t) / 86400 if last_t else 9999
+            print(c["slot"], rec["name"], "points", len(rec["pts"]), "silent days", round(silent, 1), flush=True)
+            if silent > cfg["silent_days"]:
+                new = another()
+                if new:
+                    slot["history"].append({"id": cur["id"], "track": rec["id"], "name": rec["name"], "species": rec["species"], "from": cur["since"], "to": today})
+                    slot["events"].append({"n": len(slot["events"]) + 1, "date": today, "from": rec["name"], "to": new[1]})
+                    slot["current"] = cur = {"source": src, "id": new[0], "since": today}
+                    used.add(new[0])
+                    rec = pull(new[0])
+                    print("  swapped to", rec["name"], flush=True)
+        except Exception as e:  # one animal's trouble must not stop the others
+            print("  ", c["slot"], "failed:", repr(e)[:200], flush=True)
+            prev = next((x for x in (jload(os.path.join(DATA, "manifest.json"), {}) or {}).get("live", []) if x.get("slot") == c["slot"]), None)
+            if prev: live_out.append(prev)
+            continue
+        if not rec["pts"] and src == "movebank":
+            print("  ", c["slot"], "has no track yet; leaving it off the page this time", flush=True)
+            continue
         photo = wiki_photo(cfg["wiki"].get(rec["sci"], rec["species"]), photos) if rec["sci"] or rec["species"] else None
         live_out.append({"slot": c["slot"], "group": c["group"], "track": rec["id"], "name": rec["name"], "species": rec["species"], "sci": rec["sci"],
                          "info": rec["info"], "since": cur["since"], "last": rec["pts"][-1] if rec["pts"] else None, "photo": photo,
-                         "history": slot["history"], "events": slot["events"], "source": rec["source"]})
+                         "history": slot["history"], "events": slot["events"], "source": rec["source"], "land": bool(c.get("land"))})
         time.sleep(1)
     past_out = []
     for c in cfg["past"]:
-        p = build_past(c, adoption)
+        try:
+            p = build_past_mb(c) if c.get("source") == "movebank" else build_past(c, adoption)
+        except Exception as e:  # noqa
+            print("  past", c["slot"], "failed:", repr(e)[:200], flush=True); continue
+        if not p.get("segments"): continue
         photo = wiki_photo(c.get("wiki", c["species"]), photos)
         past_out.append({"slot": c["slot"], "species": c["species"], "sci": c["sci"], "file": "past/%s.json" % c["slot"], "total_days": p["total_days"],
                          "segments": [{"tag": s["tag"], "sex": s.get("sex", ""), "stage": s.get("stage", ""), "rec_start": s["rec_start"], "days": s["days"], "start_day": s["start_day"]} for s in p["segments"]],
-                         "photo": photo, "source": "NOAA Animal Telemetry Network"})
+                         "photo": photo, "source": c.get("credit", "NOAA Animal Telemetry Network"), "land": bool(c.get("land"))})
     jsave(os.path.join(DATA, "state.json"), state)
     jsave(os.path.join(DATA, "manifest.json"), {"generated": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "adoption_date": adoption, "silent_days": cfg["silent_days"],
                                                 "live": live_out, "past": past_out, "photos": photos})

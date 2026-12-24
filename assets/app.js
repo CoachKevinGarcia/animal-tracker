@@ -69,7 +69,7 @@
       kind: 'live', slot: e.slot, key: track.id, defName: track.name || e.name, species: track.species || e.species, sci: track.sci || e.sci,
       info: track.info || e.info || {}, photo: e.photo, source: e.source, group: e.group, pts: track.pts || [],
       since: parseYMD(hist ? hist.from : e.since), until: hist ? addDays(parseYMD(hist.to), 1) : null,
-      entry: e, historic: !!hist, events: hist ? [] : (e.events || []), stopKm: 1.5, sea: true,
+      entry: e, historic: !!hist, events: hist ? [] : (e.events || []), stopKm: 1.5, sea: !e.land,
       realT: (t) => t, recDay: () => null,
     };
     if (sub.until) sub.pts = sub.pts.filter((p) => p[0] < sub.until);
@@ -95,7 +95,7 @@
       kind: 'past', slot: p.slot, key: `past:${p.slot}:${seg.tag}`, defName: p.species, species: p.species, sci: p.sci,
       info: {}, photo: p.photo, source: p.source, group: p.species, pts,
       since: startLocal, until: addDays(startLocal, seg.days), entry: p, file, segIdx, seg, historic: !!historic,
-      events: segIdx > 0 && !historic ? [{ n: segIdx }] : [], stopKm: 1.5, sea: true,
+      events: segIdx > 0 && !historic ? [{ n: segIdx }] : [], stopKm: 1.5, sea: !p.land,
       realT: (t) => { const ds = dayStart(t); return recStart + dayDiff(startLocal, ds) * DAY + (t - ds); },
       recDay: (ds) => recStart + dayDiff(startLocal, ds) * DAY,
       recStart, recEnd: recStart + seg.days * DAY,

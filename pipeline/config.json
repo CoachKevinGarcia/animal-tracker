@@ -5,7 +5,10 @@
     {"slot": "turtle-1", "group": "Sea turtle", "source": "ocearch", "id": 3665775, "vmax_kmh": 10},
     {"slot": "turtle-2", "group": "Sea turtle", "source": "ocearch", "id": 3552505, "vmax_kmh": 10},
     {"slot": "shark-1", "group": "Shark", "source": "ocearch", "id": 544541, "vmax_kmh": 15},
-    {"slot": "shark-2", "group": "Shark", "source": "ocearch", "id": 2344847, "vmax_kmh": 15}
+    {"slot": "shark-2", "group": "Shark", "source": "ocearch", "id": 2344847, "vmax_kmh": 15},
+    {"slot": "eagle-1", "group": "Bald eagle", "source": "movebank", "study": 430263960, "id": "BAEA24-70", "species": "Bald eagle", "sci": "Haliaeetus leucocephalus", "credit": "Bald Eagle Tracking Alliance, via Movebank", "vmax_kmh": 140, "history_days": 900, "land": true},
+    {"slot": "eagle-2", "group": "Bald eagle", "source": "movebank", "study": 430263960, "id": "BAEA24-69", "species": "Bald eagle", "sci": "Haliaeetus leucocephalus", "credit": "Bald Eagle Tracking Alliance, via Movebank", "vmax_kmh": 140, "history_days": 900, "land": true},
+    {"slot": "stork-1", "group": "White stork", "source": "movebank", "study": 21231406, "id": "Louis / DER AU050 (eobs 3264)", "species": "White stork", "sci": "Ciconia ciconia", "credit": "Max Planck Institute of Animal Behavior, via Movebank", "vmax_kmh": 120, "history_days": 60, "life_daily": true, "land": true}
   ],
   "past": [
     {"slot": "seal", "species": "Bearded seal", "sci": "Erignathus barbatus", "source": "atn", "key": "bearded-seal", "vmax_kmh": 12, "wiki": "Bearded seal"},
@@ -18,6 +21,8 @@
     "Carcharodon carcharias": "Great white shark",
     "Galeocerdo cuvier": "Tiger shark",
     "Carcharhinus obscurus": "Dusky shark",
-    "Carcharias taurus": "Sand tiger shark"
+    "Carcharias taurus": "Sand tiger shark",
+    "Haliaeetus leucocephalus": "Bald eagle",
+    "Ciconia ciconia": "White stork"
   }
 }
