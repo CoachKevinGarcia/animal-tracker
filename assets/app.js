@@ -463,6 +463,61 @@
 
   /* ---------------- globe ---------------- */
   let globe = null, shade = null;
+  /* every animal has its own colour on the globe, for its badge and its path, and a small picture of its kind.
+     In a picture, {c} stands for the badge colour (details cut out of the dark shape). */
+  const COLORS = { 'turtle-1': '#b6f24a', 'turtle-2': '#c7a6ff', 'shark-1': '#4dd8ff', 'shark-2': '#ffffff', 'eagle-1': '#ffc233', 'eagle-2': '#ff8a5c', 'stork-1': '#ff8fdc',
+    seal: '#4dd8ff', whale: '#c7a6ff', baboon: '#b6f24a', jaguar: '#ffc233', elephant: '#ff8a5c' };
+  const SPARE = ['#ffc233', '#4dd8ff', '#b6f24a', '#ff8a5c', '#c7a6ff', '#ff8fdc', '#ffffff'];
+  const colorOf = (s) => COLORS[s.slot] || SPARE[Math.max(0, S.subjects[s.kind].findIndex((x) => x.slot === s.slot)) % SPARE.length];
+  const KINDS = [['turtle', /turtle/i], ['shark', /shark/i], ['whale', /whale|dolphin/i], ['seal', /seal/i], ['eagle', /eagle/i], ['stork', /stork/i], ['elephant', /elephant/i], ['jaguar', /jaguar/i], ['baboon', /baboon/i]];
+  const glyphOf = (s, color) => { const k = KINDS.find((x) => x[1].test((s.group || '') + ' ' + (s.species || ''))); return k ? GLYPHS[k[0]].replace(/\{c\}/g, color) : ''; };
+  const GLYPHS = {
+      "turtle": "<ellipse cx=\"16\" cy=\"17.2\" rx=\"7.4\" ry=\"8.8\"/><ellipse cx=\"16\" cy=\"6.4\" rx=\"2.7\" ry=\"3.3\"/><path d=\"M9.6 12.2C5.6 8.6 2.4 10.4 1.6 15.2c3-1.8 5.4-1.2 7.4.6ZM22.4 12.2c4-3.6 7.2-1.8 8 3-3-1.8-5.4-1.2-7.4.6ZM10.4 24c-2.6 1.6-4 3.8-3.6 6.4 2.6-.8 4.6-2.4 5.8-4.6ZM21.6 24c2.6 1.6 4 3.8 3.6 6.4-2.6-.8-4.6-2.4-5.8-4.6ZM15 25.6l1 4 1-4Z\"/><path d=\"M16 10.6l3.6 2.6v4.6L16 20.4l-3.6-2.6v-4.6ZM16 20.4v4.4M12.4 13.2l-3-1.4M19.6 13.2l3-1.4M12.4 17.8l-3.2 1.6M19.6 17.8l3.2 1.6\" fill=\"none\" stroke=\"{c}\" stroke-width=\"0.9\"/>",
+      "shark": "<path d=\"M30.4 16.2C26.4 13.2 21.4 12 18 12L15.2 5.6c-1 2.4-1.8 4.6-2.2 6.8-2.8.6-5.4 1.8-7.4 3.2L1.8 8.6c1 3.2 1.6 5.8 1.8 8.4L1.4 23.4c2.6-1.4 4.4-2.8 5.6-4.6 3 1.2 5.8 1.8 8.4 1.8L13.8 25c2.8-.8 4.8-2.4 6.2-4.6 4-.4 7.8-1.8 10.4-4.2Z\"/><path d=\"M22.6 14.4v3.4M24.2 14.6v3.2M25.8 15v2.6\" fill=\"none\" stroke=\"{c}\" stroke-width=\"0.7\"/>",
+      "whale": "<path d=\"M30.6 17.4c-.2-3.6-4.6-5.8-10-5.8l-2.8-4.4c.2 2.2-.6 3.8-2 4.8-4.4.6-8 2.4-10.6 5-1.2-1.6-2.8-2.4-4.6-2.4 1.4 1.6 2 3.2 1.8 4.6-.2 1.4-.8 2.6-1.8 3.8 2.4-.2 4.4-1.4 5.8-3.2 3.6 1.6 8.2 2.2 12 1.6l.8 3.4c1.8-.9 2.9-2.3 3.4-4 4-.4 7.8-1.4 8-3.4Z\"/><circle cx=\"27\" cy=\"15.8\" r=\"0.7\" fill=\"{c}\"/>",
+      "seal": "<path d=\"M29.4 9.8c.3 2.4-1 4.6-3.2 5.7-1 3.8-5 7.2-11 7.7-4 .3-7.6-.500-10.2-2.2l-3.8 2.6 1.6-3.6-2-3.2 4.6 1.2c3.6-1.7 7.6-1.8 11.6-2.2 3-.4 4.5-3 5.5-5.5.900-2.5 3.5-3.5 5.3-2.7.900.5 1.4 1.2 1.6 2.2Z\"/><path d=\"M17.4 22.6l-2.4 4.8 5.8-2 .2-3.4Z\"/><circle cx=\"26.8\" cy=\"9.6\" r=\"0.7\" fill=\"{c}\"/>",
+      "eagle": "<path d=\"M16 4.6c1.3 0 1.9 1.3 1.7 2.8l-.2 2c3.7-1 8.7-1.5 13.9 0l-1.7 2.1 1.7 1-2.2 1.5 1.1 1.5-2.7.7c-3.5.3-7 .6-9.3 2l1.9 7.5c-2.7 1.1-5.7 1.1-8.4 0l1.9-7.5c-2.3-1.4-5.8-1.7-9.3-2l-2.7-.7 1.1-1.5L.6 12.5l1.7-1L.6 9.4c5.2-1.5 10.2-1 13.9 0l-.2-2c-.2-1.5.4-2.8 1.7-2.8Z\"/><path d=\"M14.4 7.4h3.2\" fill=\"none\" stroke=\"{c}\" stroke-width=\"0.8\"/>",
+      "stork": "<ellipse cx=\"12.6\" cy=\"14.4\" rx=\"7.2\" ry=\"4.5\" transform=\"rotate(-14 12.6 14.4)\"/><path d=\"M16.2 12.8c1.5-3 2.2-5.6 2.4-8.2l2.8.2c-.2 3.3-.9 6.3-2.2 9ZM5.8 14.6 1.8 20l7.6-1.8Z\"/><circle cx=\"20.3\" cy=\"4.2\" r=\"2.2\"/><path d=\"M21.8 3 31 5.9 21.8 5.7Z\"/><path d=\"M12.4 18.2h1.2l.3 10.6h2v1.2h-4.4v-1.2h1.2ZM15.4 18l1.2-.2 1.3 6.2-1.2 4.8h2.2V30h-4.2v-1.2h.9l1.1-4.8Z\"/>",
+      "elephant": "<path d=\"M5 12.2C5 7.6 9 6 14 6c3.6 0 6 .4 7.6 1.5 3.4-1 6.6 1.2 6.6 5.3 0 3.4.6 6.4.4 9.8-.1 1.9 1.1 2.3 1.9 1.3l.9 1.5c-1.5 2.2-5 1.8-5.2-1.9-.1-3-.4-5-1.2-6.5-.8 1.5-2 2.6-3.4 3v7.5h-4.2v-6c-2 .7-4.4.7-6.4 0v6H6.8v-8c-1.2-2-1.8-4.5-1.8-7.3Z\"/><path d=\"M5.2 10.8c-1.9 1.6-2.3 4.2-1.9 6.8l1.1-.2c-.2-2.1.2-3.9 1.2-4.9Z\"/><path d=\"M17.4 8.8c3-.5 5 1.5 4.8 4.4-.2 3-2.3 4.6-4.5 4-1-2.5-1-5.9-.3-8.4Z\" fill=\"none\" stroke=\"{c}\" stroke-width=\"0.9\"/><circle cx=\"24.8\" cy=\"11.4\" r=\"0.6\" fill=\"{c}\"/>",
+      "jaguar": "<path d=\"M30.2 11l-.7 1.7c-.8 1-2 1.3-3.2 1.3-.6 1.2-1.2 2.4-1.6 3.6l1 9h-2.3l-1.4-6.8c-2.5.8-6.5.8-9.2.2l-.6 6.6H9.9l-.4-5.6c-1-1.4-1.6-3-1.6-4.6-2 1-3.9 3-4.7 5.6-.3 1-1.7.8-1.5-.4.7-3.4 3.3-6.4 6.7-7.6 3.6-1.6 8.6-1.8 12.6-1.4 1.6-1.6 3.4-3 5-3.6l.4-1.4 1.2 1.2c1.2.4 2 1.2 2.6 2.2Z\"/><g fill=\"{c}\"><circle cx=\"12.6\" cy=\"15.4\" r=\"0.8\"/><circle cx=\"16\" cy=\"16.8\" r=\"0.8\"/><circle cx=\"19.4\" cy=\"15.2\" r=\"0.8\"/><circle cx=\"10.6\" cy=\"17.8\" r=\"0.7\"/><circle cx=\"22.4\" cy=\"16.8\" r=\"0.7\"/><circle cx=\"14\" cy=\"18.6\" r=\"0.6\"/><circle cx=\"27.4\" cy=\"10.8\" r=\"0.5\"/></g>",
+      "baboon": "<path d=\"M29.8 13.6l-.6 2-2.8.6c-.4 1-1 2-1.6 2.8l.6 7.6h-2.2L22 20.8c-3-.6-6.4-1-9.4-.4l-.2 6.2h-2.2l-.8-6c-1-1.5-1.4-3.1-1.2-4.7-.8-1.8-1.4-3.8-1.6-5.8-.1-1.4-1.4-1.6-1.8-.4-.4 2-1 4.4-1.8 6.6l-1-.4c.8-2.6 1.4-5.2 1.8-7.2.600-2.6 4-2.4 4.2.8.2 2 .800 3.6 1.8 4.6 3.2-1.4 7.2-2.4 10.8-2.6 1-1.8 2.8-3.2 4.8-3.2 1.6 0 2.6 1.2 2.6 2.6Z\"/><circle cx=\"26.4\" cy=\"11.4\" r=\"0.55\" fill=\"{c}\"/>"
+  };
+
+  /* badges that would sit on top of each other are nudged apart; the nudge shrinks to nothing as the globe is zoomed in */
+  const PIN_GAP = 42;
+  function applyPin(d) {
+    if (!d.el || d.ox == null) return;
+    d.el.style.setProperty('--ox', d.ox.toFixed(1) + 'px'); d.el.style.setProperty('--oy', d.oy.toFixed(1) + 'px');
+    d.el.classList.toggle('up', !!d.up);
+  }
+  function spreadPins() {
+    const pins = S.pins || []; if (!globe || !pins.length) return;
+    const alt = +globe.pointOfView().altitude || 2, H = $('#globe').clientHeight || 500;
+    const pxKm = H / (0.9326 * (1 + alt)) / 6371, n = pins.length;
+    // where pin b sits from pin a on the screen, roughly, in pixels (only trusted for neighbours)
+    const gap = (a, b) => { const la = rad((a.lat + b.lat) / 2); return [(unwrap(b.lng, a.lng) - a.lng) * 111.2 * Math.cos(la) * pxKm, -(b.lat - a.lat) * 111.2 * pxKm]; };
+    const o = pins.map(() => [0, 0]), near = [];
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const g = gap(pins[i], pins[j]); if (Math.hypot(g[0], g[1]) < 4 * PIN_GAP) near.push([i, j, g]); }
+    for (let it = 0; it < 60; it++) {
+      for (const [i, j, g] of near) {
+        let dx = g[0] + o[j][0] - o[i][0], dy = g[1] + o[j][1] - o[i][1], d = Math.hypot(dx, dy);
+        if (d >= PIN_GAP) continue;
+        if (d < 0.5) { dx = 1; dy = 0; d = 1; }
+        const push = (PIN_GAP - d) / 2 * 0.6;
+        o[i][0] -= dx / d * push; o[i][1] -= dy / d * push; o[j][0] += dx / d * push; o[j][1] += dy / d * push;
+      }
+    }
+    pins.forEach((p, i) => { p.ox = Math.max(-70, Math.min(70, o[i][0])); p.oy = Math.max(-70, Math.min(70, o[i][1])); p.vote = 0; });
+    // a name goes above its badge when a neighbour sits below it (or, side by side, for the one on the right)
+    for (const [i, j, g] of near) {
+      const dx = g[0] + pins[j].ox - pins[i].ox, dy = g[1] + pins[j].oy - pins[i].oy;
+      if (Math.abs(dx) > 100 || Math.abs(dy) > 70) continue;
+      const v = dy > 12 ? 1 : dy < -12 ? -1 : dx > 0 ? -1 : 1;
+      pins[i].vote += v; pins[j].vote -= v;
+    }
+    pins.forEach((p) => { p.up = p.vote > 0; });
+    pins.forEach(applyPin);
+  }
   function centroid(list) {
     let x = 0, y = 0, z = 0;
     for (const [la, lo] of list) { x += Math.cos(rad(la)) * Math.cos(rad(lo)); y += Math.cos(rad(la)) * Math.sin(rad(lo)); z += Math.sin(rad(la)); }
@@ -488,15 +543,19 @@
         .htmlLat('lat').htmlLng('lng').htmlAltitude(0.012)
         .htmlElement((d) => {
           const b = document.createElement('button');
-          b.type = 'button'; b.className = 'pin' + (d.up ? ' up' : ''); b.setAttribute('aria-label', d.name);
-          b.innerHTML = `<i></i><b>${esc(d.name)}</b>`;
+          b.type = 'button'; b.className = 'pin'; b.setAttribute('aria-label', d.name);
+          b.style.setProperty('--c', d.color);
+          b.innerHTML = `<i>${d.glyph ? `<svg viewBox="0 0 32 32" aria-hidden="true">${d.glyph}</svg>` : ''}</i><b>${esc(d.name)}</b>`;
           b.addEventListener('click', () => select(d.sub));
+          d.el = b; applyPin(d);
           return b;
         })
         .htmlElementVisibilityModifier((node, visible) => { node.style.opacity = visible ? 1 : 0; node.style.pointerEvents = visible ? 'auto' : 'none'; })
         .pathPoints('pts').pathPointLat((p) => p[0]).pathPointLng((p) => p[1]).pathPointAlt(0.004)
-        .pathColor(() => 'rgba(255,194,51,0.85)').pathStroke(1.6).pathDashLength(1).pathDashGap(0).pathTransitionDuration(0);
+        .pathColor((d) => d.color || '#ffc233').pathStroke(1.6).pathDashLength(1).pathDashGap(0).pathTransitionDuration(0);
       const c = globe.controls(); c.autoRotate = false; c.minDistance = 115; c.maxDistance = 520; c.enablePan = false;
+      let queued = false;
+      if (c.addEventListener) c.addEventListener('change', () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; try { spreadPins(); } catch (e) { /* badges stay where they are */ } }); });
       const fit = () => globe.width(el.clientWidth).height(el.clientHeight);
       new ResizeObserver(fit).observe(el); fit();
       globe.onGlobeReady(() => { try { shadeGlobe(); } catch (e) { console.warn('day/night shading off', e); } });
@@ -533,13 +592,13 @@
     if (!globe) return;
     const subs = S.subjects[S.mode].filter((s) => s.pts.length);
     const now = pastNow();
-    const pins = subs.map((s) => { const p = posAt(s, s.kind === 'past' ? now : lastT(s)); return { lat: p[0], lng: p[1], name: nameOf(s), sub: s }; });
-    // labels of animals that sit close together take turns below and above their dot
-    pins.forEach((p, i) => { p.up = pins.slice(0, i).some((q) => !q.up && km([p.lat, p.lng], [q.lat, q.lng]) < 700); });
+    const pins = subs.map((s) => { const p = posAt(s, s.kind === 'past' ? now : lastT(s)), color = colorOf(s); return { lat: p[0], lng: p[1], name: nameOf(s), sub: s, color, glyph: glyphOf(s, color) }; });
+    S.pins = pins;
+    try { spreadPins(); } catch (e) { console.warn('badges not spread', e); }
     globe.htmlElementsData(pins);
     globe.pathsData(subs.map((s) => {
       const end = s.kind === 'past' ? now : lastT(s);
-      return { pts: s.pts.filter((p) => p[0] > end - 30 * DAY && p[0] <= end).map((p) => [p[1], p[2]]) };
+      return { pts: s.pts.filter((p) => p[0] > end - 30 * DAY && p[0] <= end).map((p) => [p[1], p[2]]), color: colorOf(s) };
     }).filter((p) => p.pts.length > 1));
     if (pins.length && fly !== false) {
       const c = centroid(pins.map((p) => [p.lat, p.lng]));

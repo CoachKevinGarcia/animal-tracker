@@ -122,12 +122,13 @@ dd small { display: block; color: var(--mist); font-size: 0.94rem; }
 #map { background: #0a1f2c; }
 #app[data-view="map"] #globe { visibility: hidden; }
 
-.pin::before { content: ""; position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; }
+.pin::before { content: ""; position: absolute; left: 50%; top: 50%; width: 48px; height: 48px; margin: -24px 0 0 -24px; border-radius: 50%; translate: var(--ox, 0px) var(--oy, 0px); }
 .pin { position: relative; background: none; border: 0; padding: 0; font: inherit; transform: translate(-50%, -50%); pointer-events: auto; cursor: pointer; display: grid; justify-items: center; transition: opacity 0.2s; }
-.pin i { width: 16px; height: 16px; border-radius: 50%; background: var(--buoy); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(255, 194, 51, 0.3); }
-.pin b { position: absolute; top: 22px; white-space: nowrap; font: 600 1.05rem var(--display); color: #fff; text-shadow: 0 1px 3px #000, 0 0 12px #000; }
-.pin.up b { top: auto; bottom: 22px; }
-.pin:hover i { background: #fff; }
+.pin i { display: grid; place-items: center; width: 34px; height: 34px; box-sizing: content-box; border-radius: 50%; background: var(--c, var(--buoy)); border: 2.5px solid #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55); translate: var(--ox, 0px) var(--oy, 0px); }
+.pin i svg { display: block; width: 24px; height: 24px; fill: #071824; }
+.pin b { position: absolute; top: 42px; white-space: nowrap; font: 600 1.05rem var(--display); color: #fff; text-shadow: 0 1px 3px #000, 0 0 12px #000; translate: var(--ox, 0px) var(--oy, 0px); }
+.pin.up b { top: auto; bottom: 42px; }
+.pin:hover i { filter: brightness(1.12); }
 
 #deck { position: absolute; left: 20px; right: 20px; bottom: 20px; z-index: 500; background: rgba(7, 24, 36, 0.92); border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px 16px; backdrop-filter: blur(6px); max-width: 860px; margin: 0 auto; }
 .spans { position: absolute; top: 14px; right: 18px; display: inline-grid; grid-auto-flow: column; background: var(--abyss); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
