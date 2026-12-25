@@ -388,7 +388,12 @@
     const show = (w) => {
       if (token !== wxToken) return;
       if (!w) { $('#wx').textContent = '\u2014'; return; }
-      if (w.offset != null) { S.offset = w.offset; renderTime(); }
+      if (w.offset != null) {
+        S.offset = w.offset;
+        // the zone at a live animal's newest position, for its clock right now
+        if (sub.kind === 'live' && !sub.historic && (S.cday || S.day) === sub.days[sub.days.length - 1]) sub.zone = w.offset;
+        renderTime();
+      }
       if (w.hi == null) { $('#wx').textContent = '\u2014'; return; }
       const c = (f) => Math.round((f - 32) * 5 / 9);
       $('#wx').innerHTML = `${esc(WMO[w.code] || '')}${WMO[w.code] ? ', ' : ''}high ${Math.round(w.hi)}\u00b0F (${c(w.hi)}\u00b0C), low ${Math.round(w.lo)}\u00b0F (${c(w.lo)}\u00b0C)` +
@@ -853,11 +858,20 @@
       done.setLatLngs(pts);
     }
     $('#place').innerHTML = placeHTML(pos[0], pos[1]);
-    const off = S.offset || 0, hrs = off / 3600;
-    const local = new Date((s.realT(t) + off) * 1000).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' });
-    $('#ltime').innerHTML = `${local}<small>UTC${hrs < 0 ? '\u2212' : '+'}${Math.abs(hrs) % 1 ? Math.abs(hrs).toFixed(1) : Math.abs(hrs)}</small>`;
+    S.shownT = t; renderLocal();
     queueHere();
   }
+
+  /* Local time: for a live animal, the clock right now where it is (its newest position), whatever the play bar shows;
+     for a recorded journey, the animal's clock at the play bar's moment */
+  function renderLocal() {
+    const s = S.sel; if (!s || !S.track) return;
+    const now = s.kind === 'live' && !s.historic, last = s.pts[s.pts.length - 1];
+    const off = now ? (s.zone != null ? s.zone : last ? Math.round(last[2] / 15) * 3600 : 0) : (S.offset || 0), hrs = off / 3600;
+    const local = new Date(((now ? NOW() : s.realT(S.shownT)) + off) * 1000).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit', timeZone: 'UTC' });
+    $('#ltime').innerHTML = `${local}<small>UTC${hrs < 0 ? '\u2212' : '+'}${Math.abs(hrs) % 1 ? Math.abs(hrs).toFixed(1) : Math.abs(hrs)}</small>`;
+  }
+  setInterval(() => { try { if (S.sel && S.sel.kind === 'live' && !S.sel.historic) renderLocal(); } catch (e) { /* the row keeps its last reading */ } }, 20000);
 
   /* ---------------- actions ---------------- */
   function setMode(mode) {
@@ -891,7 +905,7 @@
     stop();
     S.sel = null;
     app.dataset.view = 'globe';
-    $('#map').hidden = true; $('#deck').hidden = true; $('#detail').hidden = true; $('#roster').hidden = false;
+    $('#map').hidden = true; $('#deck').hidden = true; $('#detail').hidden = true; $('#back').hidden = true; $('#roster').hidden = false;
     if (globe) { globe.resumeAnimation(); drawGlobe(false); }
   }
 
@@ -904,7 +918,7 @@
     if (sub.kind === 'past' && !sub.historic) { const le = sub.days.filter((d) => d <= today); if (le.length) day = le[le.length - 1]; }
     S.day = day;
     S.t = sub.kind === 'past' && !sub.historic && day === today ? Math.min(pastNow(), addDays(day, 1)) : addDays(day, 1);
-    $('#roster').hidden = true; $('#detail').hidden = false;
+    $('#roster').hidden = true; $('#detail').hidden = false; $('#back').hidden = false;
     renderDetail();
     $('#side').scrollTop = 0;
     if (window.innerWidth <= 860) window.scrollTo(0, 0);   // on a phone the list sits below the globe: bring the map back into view

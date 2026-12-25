@@ -34,7 +34,9 @@ button, input { font: inherit; color: inherit; }
 
 /* ---------- side panel ---------- */
 #side { background: var(--deep); border-right: 1px solid var(--line); overflow-y: auto; display: flex; flex-direction: column; }
-#top { padding: 28px 28px 20px; }
+#top { position: relative; padding: 28px 28px 20px; }
+/* the way back to all animals sits at the top right of the screen, level with the title */
+#back { position: absolute; top: 24px; right: 20px; margin: 0; }
 #title { font: 600 2rem/1.1 var(--display); margin: 0 0 20px; letter-spacing: -0.01em; }
 
 .modes { display: inline-grid; grid-auto-flow: column; background: var(--abyss); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
@@ -211,6 +213,7 @@ dialog button { justify-self: start; }
   #app { display: flex; flex-direction: column; height: auto; min-height: 100dvh; background: var(--deep); }
   #side { display: contents; }
   #top { order: 0; padding: max(18px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 14px max(20px, env(safe-area-inset-left)); }
+  #back { top: calc(max(18px, env(safe-area-inset-top)) - 8px); right: max(12px, env(safe-area-inset-right)); }
   #stage { order: 1; height: 66dvh; min-height: 440px; flex: none; }
   #roster { order: 2; padding: 12px 8px 16px; }
   #detail { order: 2; padding: 16px 20px 20px; }
@@ -228,7 +231,9 @@ dialog button { justify-self: start; }
 
 /* ---------- tablets held upright: map on top, the list and the details in two columns ---------- */
 @media (min-width: 620px) and (max-width: 860px) {
-  #top { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 20px; }
+  #top { display: grid; grid-template-columns: 1fr auto auto; align-items: center; column-gap: 16px; }
+  #back { position: static; grid-column: 2; }
+  .modes { grid-column: 3; }
   #title { margin: 0; }
   #note, #aheadrow { grid-column: 1 / -1; }
   #stage { height: 58dvh; }
@@ -236,7 +241,6 @@ dialog button { justify-self: start; }
   #since { grid-column: 1 / -1; }
   #detail { columns: 2; column-gap: 36px; padding: 16px 24px 24px; }
   #detail > * { break-inside: avoid; }
-  #back { display: flex; width: max-content; column-span: all; }
   .daylabel { font-size: 1.3rem; }
   #recdate { font-size: 0.94rem; }
 }
