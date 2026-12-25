@@ -633,6 +633,7 @@
       b.type = 'button'; b.className = 'animal';
       const ph = s.photo && M.photos[s.photo];
       const nm = nameOf(s);
+      b.style.setProperty('--c', colorOf(s));
       b.innerHTML = (ph ? `<img class="pic" src="data/${esc(ph.file)}" alt="">` : `<span class="pic" aria-hidden="true">${esc(nm.slice(0, 1))}</span>`) +
         `<span><b>${esc(nm)}${isFav(s) ? STAR : ''}</b><span>${esc(nm === s.species ? s.sci : s.species)}</span>` +
         (rc && s.moved != null ? `<em>${s.fresh ? distText(s.moved) : esc(rc.none)}</em>` : '') + '</span>';
@@ -802,16 +803,17 @@
       mapRef = tr.pts.length ? tr.pts[0][2] : 0;
       const trail = s.pts.slice(lb(s.pts, w0 - 6 * DAY), lb(s.pts, w0) + 1);
       if (trail.length > 1) L.polyline(trail.map(LL), { color: '#ffffff', weight: 2, opacity: 0.4, interactive: false }).addTo(layer);
-      if (tr.pts.length > 1) L.polyline(tr.pts.map(LL), { color: '#ffc233', weight: 3, opacity: 0.5, dashArray: '2 7', interactive: false }).addTo(layer);
-      done = L.polyline([], { color: '#ffc233', weight: 4, opacity: 1, interactive: false }).addTo(layer);
+      const col = colorOf(s), pic = glyphOf(s, col);    // the animal's own colour and picture, as on the globe
+      if (tr.pts.length > 1) L.polyline(tr.pts.map(LL), { color: col, weight: 3, opacity: 0.55, dashArray: '2 7', interactive: false }).addTo(layer);
+      done = L.polyline([], { color: col, weight: 4, opacity: 1, interactive: false }).addTo(layer);
       if (tr.fixes.length <= 300) for (const p of tr.fixes) L.circleMarker(LL(p), { radius: 3.5, color: '#071824', weight: 1, fillColor: '#ffffff', fillOpacity: 1 }).bindTooltip(wide ? `${fmtShort(p[0])}, ${fmtClock(p[0])}` : fmtClock(p[0]), { className: 'lbl', direction: 'top' }).addTo(layer);
       for (const x of stops) L.circleMarker([x.lat, unwrap(x.lon, mapRef)], { radius: wide ? 9 : 13, color: '#f0674f', weight: wide ? 2 : 3, fillColor: '#f0674f', fillOpacity: 0.25 }).bindTooltip(`Rested ${dur(x.t1 - x.t0)}`, { className: 'lbl', direction: 'bottom', offset: [0, 14], permanent: !wide && stops.length === 1 }).addTo(layer);
       favSpots(s).forEach((x, i) => {
         x.mark = L.marker([x.lat, unwrap(x.lon, mapRef)], { icon: L.divIcon({ className: '', html: `<div class="spot">${i + 1}</div>`, iconSize: [26, 26], iconAnchor: [13, 13] }), zIndexOffset: 500 })
           .bindTooltip(`${x.visits.toLocaleString()} visits`, { className: 'lbl', direction: 'top', offset: [0, -12] }).addTo(layer);
       });
-      here = L.marker([0, 0], { icon: L.divIcon({ className: '', html: '<div class="here"></div>', iconSize: [22, 22], iconAnchor: [11, 11] }), interactive: false, zIndexOffset: 1000 }).addTo(layer);
-      here.bindTooltip(nameOf(s), { className: 'lbl', direction: 'top', offset: [0, -12], permanent: true });
+      here = L.marker([0, 0], { icon: L.divIcon({ className: '', html: `<div class="here" style="--c:${col}">${pic ? `<svg viewBox="0 0 32 32" aria-hidden="true">${pic}</svg>` : ''}</div>`, iconSize: [39, 39], iconAnchor: [19.5, 19.5] }), interactive: false, zIndexOffset: 1000 }).addTo(layer);
+      here.bindTooltip(nameOf(s), { className: 'lbl', direction: 'top', offset: [0, -22], permanent: true });
       if (refit !== false && tr.pts.length) {
         const b = L.latLngBounds(tr.pts.map(LL));
         const small = window.innerWidth <= 860;
